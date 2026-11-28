@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:40:13.945005+00:00",
+  "generated_at": "2026-11-28T18:26:37.720360+00:00",
   "taxonomy": {
     "version": 2,
     "axes": {
@@ -764,14 +764,6 @@
       "lng": -122.40371,
       "neighborhood": "financial-district-south-beach"
     },
-    "amelie": {
-      "name": "Amélie",
-      "region": "sf",
-      "address": "1754 Polk Street, San Francisco, CA 94109",
-      "lat": 37.7931,
-      "lng": -122.42108,
-      "neighborhood": "russian-hill"
-    },
     "anina": {
       "name": "Anina",
       "region": "sf",
@@ -1464,14 +1456,6 @@
       "lng": -122.40997,
       "neighborhood": "soma"
     },
-    "ghirardelli-square": {
-      "name": "Ghirardelli Square",
-      "region": "sf",
-      "address": "900 North Point Street, San Francisco, CA 94109",
-      "lat": 37.80611,
-      "lng": -122.42234,
-      "neighborhood": "russian-hill"
-    },
     "gilman-brewing-company": {
       "name": "Gilman Brewing Company",
       "region": "eastbay",
@@ -1910,14 +1894,6 @@
       "lat": 37.74357,
       "lng": -122.48005,
       "neighborhood": "sunset-parkside"
-    },
-    "mechanics-institute-library-and-chess-room": {
-      "name": "Mechanics' Institute Library and Chess Room",
-      "region": "sf",
-      "address": "57 Post Street, San Francisco, CA 94104",
-      "lat": 37.78885,
-      "lng": -122.40304,
-      "neighborhood": "financial-district-south-beach"
     },
     "medicine-for-nightmares": {
       "name": "Medicine for Nightmares",
@@ -3087,14 +3063,6 @@
       "lng": -122.39806,
       "neighborhood": "soma"
     },
-    "thrive-city": {
-      "name": "Thrive City",
-      "region": "sf",
-      "address": "1 Warriors Way, San Francisco, CA 94158",
-      "lat": 37.7679,
-      "lng": -122.38742,
-      "neighborhood": "mission-bay"
-    },
     "timeout-tavern": {
       "name": "TimeOut Tavern",
       "region": "sf",
@@ -3276,2352 +3244,6 @@
     }
   },
   "events": [
-    {
-      "id": "e8e24db0-ab2e-4ed2-8f38-24fc36f10063",
-      "title": "Late Night Set: Max Ehrhardt",
-      "start_time": "2026-11-27T08:00:00+00:00",
-      "location": "The Dawn Club, San Francisco",
-      "url": "https://www.dawnclub.com/music/31p80rou0psrpeqnfyebdbqhxi5pur-nb2e7-lx5tp-95jp7-as53t-lyn2y-264yh-tkczb-2f68l-3l6pt-hl7el-j3wfp-cg6ay",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1746395242400-1VSR2YA7MF7WL7FJBYBT/Max+Ehrhardt+Promo+%281%29.JPG",
-      "sources": [
-        "The Dawn Club"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "unknown",
-      "venue": "dawn-club",
-      "region": "sf",
-      "summary": "Max Ehrhardt is a Oakland based trumpet player and educator dedicated to spreading music and creativity into the Bay-Area community.",
-      "more": true
-    },
-    {
-      "id": "e7886de5-bbab-4c08-a53a-25d169e79a52",
-      "title": "Wisdom Healing Qigong with Hiromi Vardy",
-      "start_time": "2026-11-27T17:00:00+00:00",
-      "location": "The Berkeley Alembic (Luna), 2820 Seventh Street, Berkeley, CA",
-      "url": "https://momence.com/s/141891820",
-      "image_url": "https://images.momence.com/h/71603/session-template-banner/325c416a-d168-432f-9c1f-226de5855f93.jpg",
-      "sources": [
-        "The Berkeley Alembic"
-      ],
-      "types": [
-        [
-          "workshop"
-        ]
-      ],
-      "topics": [
-        "wellness"
-      ],
-      "cost": "paid",
-      "venue": "the-alembic",
-      "region": "eastbay",
-      "room": "Luna",
-      "summary": "Experience the deep benefits of Zhineng (Wisdom Healing) Qigong.",
-      "more": true
-    },
-    {
-      "id": "d6073655-520a-467a-85c6-79d52d6361a0",
-      "title": "The Banksy Art Exhibit",
-      "start_time": "2026-11-27T19:00:00+00:00",
-      "location": "The Henry J. Underground, Henry J. Kaiser Center for the Arts, 10 10th St, Oakland, CA 94607",
-      "url": "https://ci.ovationtix.com/36995/production/1288809",
-      "image_url": "https://web.ovationtix.com/trs/api/rest/ClientFile(631604)",
-      "sources": [
-        "The Henry J. Kaiser Center for the Arts"
-      ],
-      "types": [
-        [
-          "exhibition"
-        ]
-      ],
-      "topics": [
-        "visual-art"
-      ],
-      "cost": "paid",
-      "venue": "calvin-simmons-theater",
-      "region": "eastbay",
-      "summary": "The Banksy Art Exhibit in The Henry J.",
-      "more": true
-    },
-    {
-      "id": "3fb65127-ff4f-4bd7-a97e-eac8cb18a301",
-      "title": "Teen Scape",
-      "start_time": "2026-11-27T22:00:00+00:00",
-      "location": "Oakland Public Library Lakeview Branch, 550 El Embarcadero, Oakland, CA 94610",
-      "url": "https://oaklandlibrary.bibliocommons.com/events/698a265894297d3600ab11e8",
-      "image_url": "https://oaklandlibrary.bibliocommons.com/events/uploads/images/full/96becac5950914a9caa788502caa812e/TEENSCAPE.jpg",
-      "sources": [
-        "Oakland Public Library"
-      ],
-      "types": [
-        [
-          "social",
-          "mixer-meetup"
-        ]
-      ],
-      "topics": [
-        "family-kids"
-      ],
-      "cost": "free",
-      "venue": "opl-lakeview-branch",
-      "region": "eastbay",
-      "summary": "If you are a teen looking for a place to chill, Lakeview library is the place to go!",
-      "more": true
-    },
-    {
-      "id": "89022024-cc25-4841-b2f1-b6a1da77f3ed",
-      "title": "Peter Pan Goes Wrong",
-      "start_time": "2026-11-27T22:00:00+00:00",
-      "location": "San Francisco Playhouse, 450 Post St, San Francisco, CA 94102",
-      "url": "https://sfplayhouse.org/2026-2027-season/peter-pan-goes-wrong/",
-      "image_url": "https://sfplayhouse.org/wp-content/uploads/2022/03/A-Chorus-Line-1.jpg",
-      "sources": [
-        "San Francisco Playhouse"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater",
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "san-francisco-playhouse",
-      "region": "sf",
-      "summary": "The Cornley Polytechnic Drama Society is back, and this time they’re taking on Peter Pan .",
-      "more": true
-    },
-    {
-      "id": "f09fdfc1-c3cb-40ca-b9ed-7351fdc7fede",
-      "title": "Group Coaching & Peer Support for Founders, Creators & Business Builders: Navigating Uncertainty & Relationships",
-      "start_time": "2026-11-27T22:00:00+00:00",
-      "location": "550 Laguna St, San Francisco + North Studio",
-      "url": "https://luma.com/the-bb87",
-      "image_url": "https://images.lumacdn.com/gallery-images/x1/11a76033-3f05-479f-97e3-7a140bf272ff",
-      "sources": [
-        "The Commons (SF)"
-      ],
-      "types": [
-        [
-          "workshop"
-        ],
-        [
-          "social",
-          "mixer-meetup"
-        ]
-      ],
-      "topics": [
-        "business",
-        "education"
-      ],
-      "cost": "unknown",
-      "venue": "550-laguna-st",
-      "region": "sf"
-    },
-    {
-      "id": "da1525ac-d77e-4b88-af5c-ad76c3b9158b",
-      "title": "You Can See Everything",
-      "start_time": "2026-11-27T23:30:00+00:00",
-      "location": "Balboa Theatre, 3630 Balboa St, San Francisco, CA 94121",
-      "url": "https://www.balboamovies.com/calendar-of-events/you-can-see-everything-november-27",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/616e038bb792dc0e9cf1381e/1790642319301-FF4KC7OFKZMGO5XC88CR/you+can+see+everything.jpg",
-      "sources": [
-        "Balboa Theatre"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film",
-        "documentary"
-      ],
-      "cost": "paid",
-      "venue": "balboa-theatre",
-      "region": "sf",
-      "summary": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move.",
-      "more": true
-    },
-    {
-      "id": "08600a10-5706-49dc-a168-01b65924bfd4",
-      "title": "Club Kid",
-      "start_time": "2026-11-28T00:00:00+00:00",
-      "location": "Balboa Theatre, 3630 Balboa St, San Francisco, CA 94121",
-      "url": "https://www.balboamovies.com/calendar-of-events/club-kid-november-27",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/616e038bb792dc0e9cf1381e/1794339323262-4HMDJZ6NMF5D35AG9XUI/Club+Kid.jpg",
-      "sources": [
-        "Balboa Theatre"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film",
-        "family-kids"
-      ],
-      "cost": "unknown",
-      "venue": "balboa-theatre",
-      "region": "sf",
-      "summary": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "more": true
-    },
-    {
-      "id": "bf21bcb1-cc53-4fa8-bdfe-88fa32f90eba",
-      "title": "Thrive City Tree Lighting Ceremony",
-      "start_time": "2026-11-28T00:00:00+00:00",
-      "location": "Thrive City, 1 Warriors Way, San Francisco, CA 94158",
-      "url": "https://partiful.com/e/NLkFF2Rpi0Lpc05BtAQH",
-      "image_url": "https://partiful.imgix.net/external/user/UWqdwVEOgEspoAGNuRyR/5Y5sIh3SFaZcUq_D86Pt_?w=800&fit=clip",
-      "sources": [
-        "Partiful"
-      ],
-      "types": [
-        [
-          "social"
-        ],
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "music",
-        "family-kids"
-      ],
-      "cost": "free",
-      "venue": "thrive-city",
-      "region": "sf",
-      "summary": "The Bay Area's tallest holiday tree lights up with soul performances by Goapele and the California Honeydrops.",
-      "more": true
-    },
-    {
-      "id": "1cff36f5-f3d8-445b-b2b5-2afe409a8262",
-      "title": "Ghirardelli Square Tree Lighting",
-      "start_time": "2026-11-28T00:30:00+00:00",
-      "location": "Ghirardelli Square, 900 N Point St, San Francisco, CA 94109",
-      "url": "https://partiful.com/e/BwiPEUdJyrre6Ph1bXWS",
-      "image_url": "https://partiful.imgix.net/external/user/UWqdwVEOgEspoAGNuRyR/nALj7N7hsXL70ETEfEqEl?w=800&fit=clip",
-      "sources": [
-        "Partiful"
-      ],
-      "types": [
-        [
-          "social"
-        ],
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "family-kids"
-      ],
-      "cost": "free",
-      "venue": "ghirardelli-square",
-      "region": "sf",
-      "summary": "Santa lights the Square at Ghirardelli Square on Friday, November 27, the day after Thanksgiving, with the grand lighting of the 46-foot Christmas tree at 4:45pm.",
-      "more": true
-    },
-    {
-      "id": "ba26604a-69df-4bd6-976f-18217448213d",
-      "title": "DJ/Dance Party at Paris 75",
-      "start_time": "2026-11-28T00:30:00+00:00",
-      "location": "Paris 75, 515 Broadway, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/paris-75",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "dance-party",
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "paris-75",
-      "region": "sf",
-      "summary": "DJ/Dance Party at Paris 75.",
-      "more": true
-    },
-    {
-      "id": "2d83e924-8b6f-4a4e-af36-f174d1a4542f",
-      "title": "Zhang Yimou’s Raise the Red Lantern (4K Restoration)",
-      "start_time": "2026-11-28T01:00:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/film/raise-the-red-lantern/",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/10/5-3.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "Co-presented by Bay Area Chinese Culture Salon and Amoment Books.",
-      "more": true
-    },
-    {
-      "id": "4a1fdcbe-8383-4879-9706-1b86311731be",
-      "title": "Tech Support Hour",
-      "start_time": "2026-11-28T01:00:00+00:00",
-      "location": "Mechanics' Institute, 57 Post St, San Francisco, CA 94104",
-      "url": "https://www.milibrary.org/events/38873",
-      "image_url": null,
-      "sources": [
-        "Mechanics' Institute"
-      ],
-      "types": [
-        [
-          "workshop"
-        ]
-      ],
-      "topics": [
-        "tech",
-        "education"
-      ],
-      "cost": "free",
-      "venue": "mechanics-institute-library-and-chess-room",
-      "region": "sf",
-      "summary": "Drop-in tech support in the Chess Annex"
-    },
-    {
-      "id": "d2a1759e-938e-4728-9156-78f8d4a63116",
-      "title": "Illuminate SF Festival of Light",
-      "start_time": "2026-11-28T01:00:00+00:00",
-      "location": "San Francisco, CA",
-      "url": "https://partiful.com/e/Coy8OM4HYWP8SZWgZv2F",
-      "image_url": "https://partiful.imgix.net/external/user/UWqdwVEOgEspoAGNuRyR/kmxkKjZSovugKP-iAnbNf?w=800&fit=clip",
-      "sources": [
-        "Partiful"
-      ],
-      "types": [
-        [
-          "exhibition"
-        ]
-      ],
-      "topics": [
-        "visual-art"
-      ],
-      "cost": "free",
-      "venue": null,
-      "region": "sf",
-      "summary": "More than 60 permanent and temporary light-art installations glow across downtown, the Embarcadero, SoMa, Civic Center, and beyond.",
-      "more": true
-    },
-    {
-      "id": "c5311008-bc2e-4c86-8ddc-36600116ce88",
-      "title": "You Can See Everything",
-      "start_time": "2026-11-28T01:05:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/?post_type=wp_theatre_prod&p=34332",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/11/4-1.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "documentary"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move.",
-      "more": true
-    },
-    {
-      "id": "36d5cad2-cd59-4423-8916-5985e7cdfa6b",
-      "title": "La Bola Negra",
-      "start_time": "2026-11-28T01:25:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/film/la-bola-negra/",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/10/1-23.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish",
-      "more": true
-    },
-    {
-      "id": "a178847a-0d5a-46f3-8710-c929bd4b37b7",
-      "title": "The History of Concrete",
-      "start_time": "2026-11-28T01:30:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/09/1-31.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film",
-        "documentary"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet.",
-      "more": true
-    },
-    {
-      "id": "2e0e954f-6ea2-4e55-bdd0-998c7f3c368d",
-      "title": "RuPaul's Drag Race Viewing Party at Beaux",
-      "start_time": "2026-11-28T02:00:00+00:00",
-      "location": "Beaux, 2344 Market Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/beaux",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "drag",
-        "lgbtq",
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "beaux",
-      "region": "sf",
-      "summary": "RuPaul's Drag Race Viewing Party at Beaux.",
-      "more": true
-    },
-    {
-      "id": "78d08e55-c1da-4b72-9c2f-4d3b305a3777",
-      "title": "Live Jazz at Mr. Tipple's Recording Studio",
-      "start_time": "2026-11-28T02:00:00+00:00",
-      "location": "Mr. Tipple's Recording Studio, 39 Fell St, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/mr-tipples-recording-studio",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "free",
-      "venue": "mr-tipples-recording-studio",
-      "region": "sf",
-      "summary": "Live Jazz at Mr.",
-      "more": true
-    },
-    {
-      "id": "e2da5363-1c6e-4735-b979-ea7220e4b6a0",
-      "title": "Hipsteria Live - Swing Jazz at Etcetera Wine Bar",
-      "start_time": "2026-11-28T02:00:00+00:00",
-      "location": "Etcetera Wine Bar, 795 Valencia Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/etcetera-wine-bar",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ],
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "jazz",
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "etcetera-wine-bar",
-      "region": "sf",
-      "summary": "Hipsteria Live - Swing Jazz at Etcetera Wine Bar.",
-      "more": true
-    },
-    {
-      "id": "08ad5a68-5835-4e52-bc4e-abf00f207adc",
-      "title": "Karaoke at Festa Wine & Cocktail Lounge - Karaoke",
-      "start_time": "2026-11-28T02:30:00+00:00",
-      "location": "Festa Wine & Cocktail Lounge - Karaoke, 1825 Post Street, San Francisco, 94115, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/festa-wine-cocktail-lounge-karaoke",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "karaoke"
-      ],
-      "cost": "unknown",
-      "venue": "festa-wine-cocktail-lounge",
-      "region": "sf",
-      "room": "Karaoke",
-      "summary": "Karaoke at Festa Wine & Cocktail Lounge - Karaoke.",
-      "more": true
-    },
-    {
-      "id": "36b80b22-598a-48bc-9b8b-bd08ef2ad097",
-      "title": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech",
-      "start_time": "2026-11-28T02:30:00+00:00",
-      "location": "San Francisco Magic Theater @ the Marrakech, 419 O'Farrell Street, San Francisco, 94102, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/san-francisco-magic-theater-the-marrakech",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [],
-      "cost": "unknown",
-      "venue": "san-francisco-magic-theater",
-      "region": "sf",
-      "room": "the Marrakech",
-      "summary": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech.",
-      "more": true
-    },
-    {
-      "id": "e042e73c-8413-447a-916e-6f6e877937cb",
-      "title": "Blue Moon Marquee Trio",
-      "start_time": "2026-11-28T02:30:00+00:00",
-      "location": "Biscuits & Blues, 401 Mason St, San Francisco, CA 94102",
-      "url": "https://www.biscuitsandblues.com/find-a-show/20261127bluemoonmarquee",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/6689c36c4afcd30b4b37d2bb/1791424914098-OQKREENT51YTL1XYQZ93/bluemoonmarquee.jpg",
-      "sources": [
-        "Biscuits & Blues"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "blues"
-      ],
-      "cost": "paid",
-      "venue": "biscuits-blues",
-      "region": "sf",
-      "summary": "Live at Biscuits and Blues Blue Moon Marquee Trio Dinner, drinks, 100-seat room Early show 6:30 PM Doors 5:15 PM Late show 9:00 PM Doors 8:30 PM From $33.77 incl. fees · goes up",
-      "more": true
-    },
-    {
-      "id": "1575b9af-34fa-46d4-8b73-aaf09bcdff19",
-      "title": "Preacher Lawson",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Cobb's Comedy Club, 915 Columbus Ave, San Francisco, CA 94133",
-      "url": "https://www.ticketmaster.com/preacher-lawson-san-francisco-california-11-27-2026/event/1C006528490A9F7E",
-      "image_url": "https://s1.ticketm.net/dam/a/bcb/bdca4383-77db-4732-874c-8f3ecea28bcb_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "sources": [
-        "Cobb's Comedy Club"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "cobbs-comedy-club",
-      "region": "sf"
-    },
-    {
-      "id": "3ee11e91-ae55-4773-96e9-f45bd846b16d",
-      "title": "Nested Micro",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Berkeley Yoga Center, 2121 Bonar St, Berkeley, CA",
-      "url": "https://bayareafusioncal.com/event/B09UR42I?date=2026-11-27",
-      "image_url": "https://jlnrqvmjswwyufjekiha.supabase.co/storage/v1/object/public/event-images/banners/cea3ab6d-11ab-411b-8472-51ff15bdcc77.png",
-      "sources": [
-        "Bay Area Fusion Calendar"
-      ],
-      "types": [
-        [
-          "social",
-          "dance-social"
-        ]
-      ],
-      "topics": [
-        "zouk",
-        "dance-party"
-      ],
-      "cost": "paid",
-      "venue": "berkeley-yoga-center",
-      "region": "eastbay",
-      "summary": "Nested Micro is an intentional space for Micro Fusion Dancers.",
-      "more": true
-    },
-    {
-      "id": "412f7e7c-815e-4e33-bb4e-f0a6d51f9e6a",
-      "title": "Steve Furey from Netflix's Funny AF",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Punch Line Comedy Club, 444 Battery St, San Francisco, CA 94111",
-      "url": "https://www.ticketmaster.com/steve-furey-from-netflixs-funny-af-san-francisco-california-11-27-2026/event/1C0064BEA5CEB2C8",
-      "image_url": "https://s1.ticketm.net/dam/a/c3d/1410b8e4-9716-4177-be4c-41508c964c3d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "sources": [
-        "Punch Line San Francisco"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "punch-line-comedy-club",
-      "region": "sf"
-    },
-    {
-      "id": "413658e9-ab35-4bdf-a5d0-4c648db4c839",
-      "title": "Redwood Room After Dark Live Jazz at The Redwood Room",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "The Redwood Room, 495 Geary St, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-redwood-room",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "unknown",
-      "venue": "the-redwood-room",
-      "region": "sf",
-      "summary": "Redwood Room After Dark Live Jazz at The Redwood Room.",
-      "more": true
-    },
-    {
-      "id": "4619beab-9bc0-46d9-b8e2-ac86705fbda9",
-      "title": "Black Ass Weekend: Black Queer Burlesque + Drag at Oasis SF",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Oasis SF, 298 11th St, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/oasis-sf",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ],
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "drag",
-        "club-night",
-        "lgbtq",
-        "dance-party"
-      ],
-      "cost": "paid",
-      "venue": "oasis",
-      "region": "sf",
-      "summary": "Black Ass Weekend: Black Queer Burlesque + Drag at Oasis SF.",
-      "more": true
-    },
-    {
-      "id": "58d2b053-a976-4010-a054-d6e0107cc203",
-      "title": "“Emily Day & Cosmo Alleycats”",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Keys Jazz Bistro, 498 Broadway, San Francisco, CA",
-      "url": "https://keysjazzbistro.com/event/emily-day-cosmo-alleycats-8/",
-      "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/06/Promo-1-Emily-Day-DRC-2026-HIRES.jpeg?fit=5651%2C7911&ssl=1",
-      "sources": [
-        "Keys Jazz Bistro"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "unknown",
-      "venue": "keys-jazz-bistro",
-      "region": "sf",
-      "summary": "Cosmo Alleycats presents \"Old Sweet Songs\", a show celebrating enduring melodies, a bygone style of songwriting, and original songs that contend for placement in the Great",
-      "more": true
-    },
-    {
-      "id": "646b8e50-e106-4a41-9743-713456f93a06",
-      "title": "Friday Night Open Mic Comedy at Question Mark Tavern",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Question Mark Tavern, 312 Harriet Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/question-mark-tavern",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social"
-        ],
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "free",
-      "venue": "question-mark-tavern",
-      "region": "sf",
-      "summary": "Friday Night Open Mic Comedy at Question Mark Tavern.",
-      "more": true
-    },
-    {
-      "id": "6558c8b7-8085-491d-9f93-96123f29a40f",
-      "title": "Thankful, A Comedy Show Starring Sinbad",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Calvin Simmons Theater, Henry J. Kaiser Center for the Arts, 10 10th St, Oakland, CA 94607",
-      "url": "https://ci.ovationtix.com/36995/production/1292123",
-      "image_url": "https://web.ovationtix.com/trs/api/rest/ClientFile(635407)",
-      "sources": [
-        "The Henry J. Kaiser Center for the Arts"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "calvin-simmons-theater",
-      "region": "eastbay",
-      "summary": "Tickets On Sale Tuesday, September 29th at 10:00 AM This Thanksgiving, the Bay Area Black Comedy Competition and Festival and DNA Media Group present \"Thankful,\" a special",
-      "more": true
-    },
-    {
-      "id": "6c33e2db-d14f-42b1-ad00-ec51b9c9b3ad",
-      "title": "Weekly Trivia at Mission Bowling Club",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Mission Bowling Club, 3176 17th Street, San Francisco, 94110, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/mission-bowling-club",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "mixer-meetup"
-        ]
-      ],
-      "topics": [
-        "trivia"
-      ],
-      "cost": "unknown",
-      "venue": "mission-bowling-club",
-      "region": "sf",
-      "summary": "Weekly Trivia at Mission Bowling Club.",
-      "more": true
-    },
-    {
-      "id": "94758baa-19db-4285-a828-4afeda4bdefe",
-      "title": "OVERDRIVE",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "The Faight Collective, 475 Haight St, San Francisco, CA 94117",
-      "url": "https://www.eventbrite.com/e/overdrive-presents-nukumori-friends-sf-tickets-2004570107152",
-      "image_url": "https://cdn.sanity.io/images/3l1powkg/production/69e4eeeb050d9dc4d189464b66f4d62099fb7336-1080x1350.png?w=800&fit=max&auto=format",
-      "sources": [
-        "The Faight Collective"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "electronic"
-      ],
-      "cost": "paid",
-      "venue": "the-faight-collective",
-      "region": "sf",
-      "summary": "OVERDRIVE PRESENTS NUKUMORI & FRIENDS SF A night of UK garage and breaks at The Faight featuring Nukumori b2b Tripleset, Impresa (FKA Rydr), Prinsesa, and Cali Cartier.",
-      "more": true
-    },
-    {
-      "id": "9aa37315-880e-4373-8ed6-83be197dfca7",
-      "title": "[ESC]AVATION with DJ Alice Stribling (Free)",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "El Rio, 3158 Mission St, San Francisco, CA",
-      "url": "https://tockify.com/elriosf2/detail/4415/1795834800000",
-      "image_url": "https://d3flpus5evl89n.cloudfront.net/5ecdc94bdf82fe44f68247b5/6aeb6154581a5a50255a71ad/square_272x272.jpg",
-      "sources": [
-        "El Rio"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "electronic",
-        "lgbtq",
-        "latino"
-      ],
-      "cost": "free",
-      "venue": "el-rio",
-      "region": "sf",
-      "summary": "[𝙀𝙎𝘾]𝘼𝙑𝘼𝙏𝙄𝙊𝙉 is back!",
-      "more": true
-    },
-    {
-      "id": "9d24b208-85d6-4623-a4ab-13d04d3c1e83",
-      "title": "Golden Gate Comedy Night at The Function SF: Comedy Club & Cocktail Lounge",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "The Function SF: Comedy Club & Cocktail Lounge, 1414 Market Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-function-sf-comedy-club-cocktail-lounge",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": "the-function-sf-comedy-club-cocktail-lounge",
-      "region": "sf",
-      "summary": "Golden Gate Comedy Night at The Function SF: Comedy Club & Cocktail Lounge.",
-      "more": true
-    },
-    {
-      "id": "cd0933b5-8aed-472c-950d-3818569592a8",
-      "title": "A Journey for the Senses",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "550 Laguna St, San Francisco + Full Studio",
-      "url": "https://luma.com/the-phnw",
-      "image_url": "https://images.lumacdn.com/uploads/5z/1704cff3-a00a-4ab0-9b0c-a3da80bda883.jpg",
-      "sources": [
-        "The Commons (SF)"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "electronic",
-        "club-night"
-      ],
-      "cost": "unknown",
-      "venue": "550-laguna-st",
-      "region": "sf",
-      "summary": "🌿 About the Event Staying local this thanksgiving... But still in the mood for a journey? Join me at the Commons on the day after Thanksgiving to embark on a journey of the",
-      "more": true
-    },
-    {
-      "id": "e3ce1ef2-b6e0-4f6d-9f64-e5c76f05e212",
-      "title": "Other Dimensions in Sound presents Exquisite Corpse(Isabel Arizmendi-guitar, Edan-soprano sax & efx)",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Medicine for Nightmares, 3036 24th St, San Francisco, CA 94110",
-      "url": "https://medicinefornightmares.com/events/7g3tzty3t36ktnwndwdmdz9fp6akn3",
-      "image_url": null,
-      "sources": [
-        "Medicine for Nightmares"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "music",
-        "latino"
-      ],
-      "cost": "unknown",
-      "venue": "medicine-for-nightmares",
-      "region": "sf",
-      "summary": "Other Dimensions in Sound is our Friday music series curated and hosted by Boohaabian multi reed player extraordinare David Boyce.",
-      "more": true
-    },
-    {
-      "id": "f77aa5e8-9a39-4c84-b364-396348fbce47",
-      "title": "Trivia at Bar & Bean Fusion",
-      "start_time": "2026-11-28T03:00:00+00:00",
-      "location": "Bar & Bean Fusion, 1 Polk St, San Francisco, CA, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/bar-bean-fusion",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "games-hobby"
-        ]
-      ],
-      "topics": [
-        "trivia"
-      ],
-      "cost": "unknown",
-      "venue": "bar-bean-fusion",
-      "region": "sf",
-      "summary": "Trivia at Bar & Bean Fusion.",
-      "more": true
-    },
-    {
-      "id": "02665515-d6d6-4976-a7bc-08174e23104a",
-      "title": "Macy Blackman & the Mighty Fines",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "Bird & Beckett Books & Records, 653 Chenery Street, San Francisco",
-      "url": "https://birdbeckett.com/event/macy-blackman_2026-11-27/",
-      "image_url": null,
-      "sources": [
-        "Bird & Beckett"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "paid",
-      "venue": "bird-and-beckett",
-      "region": "sf",
-      "summary": "Macy Blackman, piano/vocals; Snakebite, saxophone; Bing Nathan, bass; Larry Vann, drums $25 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733"
-    },
-    {
-      "id": "179fa034-27d4-4c31-8aa8-2b0a1e1ac8a9",
-      "title": "The Last Waltz",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "Balboa Theatre, 3630 Balboa St, San Francisco, CA 94121",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-last-waltz-november-27",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/616e038bb792dc0e9cf1381e/1794509807283-2J4FV3N1DDFXBGS3YH0T/The+Last+Waltz.jpg",
-      "sources": [
-        "Balboa Theatre"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film",
-        "rock-indie"
-      ],
-      "cost": "paid",
-      "venue": "balboa-theatre",
-      "region": "sf",
-      "summary": "More than just one of the greatest concert films ever made, The Last Waltz is an at once ecstatic and elegiac summation of a vital era in American rock music.",
-      "more": true
-    },
-    {
-      "id": "321327c4-f934-4a71-9052-a0c600d97c75",
-      "title": "Fridays Live at SFJAZZ",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "SFJAZZ, 201 Franklin Street, San Francisco, 94102, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/sfjazz",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "unknown",
-      "venue": "sfjazz-center",
-      "region": "sf",
-      "summary": "Fridays Live at SFJAZZ.",
-      "more": true
-    },
-    {
-      "id": "491ff517-4191-45bf-b7d8-1e50498af2aa",
-      "title": "Jason Marsalis Quartet",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "SFJAZZ Center — Miner Auditorium",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/jason-marsalis-quartet-w-vanisha-gould/",
-      "image_url": "https://www.sfjazz.org/media/1pweudai/s2627_hero_jasonmarsalisquartet.jpg?rxy=0.5072366825394201,0.2655268208407079&v=1dced24fe9dc3f0",
-      "sources": [
-        "SFJAZZ Center"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "unknown",
-      "venue": "sfjazz-center",
-      "region": "sf",
-      "room": "Miner Auditorium",
-      "summary": "with Vanisha Gould Vibraphonist Jason Marsalis knows a brilliant young musician when he hears one.",
-      "more": true
-    },
-    {
-      "id": "66d93e7d-29be-49f1-baad-4ea4c50aab6e",
-      "title": "HOOK",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "Davies Symphony Hall, San Francisco, CA",
-      "url": "https://sfwarmemorial.org/event-detail/?eventId=123968",
-      "image_url": "https://sfwarmemorial.org/wp-content/themes/hello-theme-child-master/calendar/venue-images/davies-symphony-hall.jpg",
-      "sources": [
-        "Herbst / Davies (SF War Memorial)"
-      ],
-      "types": [
-        [
-          "screening"
-        ],
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "film",
-        "classical"
-      ],
-      "cost": "paid",
-      "venue": "louise-m-davies-symphony-hall",
-      "region": "sf",
-      "summary": "San Francisco Symphony · Lights, Camera, Music!: Watch Steven Spielberg’s Hook on the big screen at Davies Symphony Hall as John Williams’s score is performed live by the SF",
-      "more": true
-    },
-    {
-      "id": "8ab785cc-0d9e-4912-861c-46f0f311dd22",
-      "title": "MC5: A True Testimonial (Presented by CHUCK PROPHET'S CINEMA DISCOTHEQUE)",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "4-Star Theater, 2200 Clement St, San Francisco, CA 94121",
-      "url": "https://www.4-star-movies.com/calendar-of-events/mc5-chuck-prophet",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/616e05b9520d8e7b1cd0a788/1793256352467-VHKHZ6OB23NM4LVKDQ5M/mc5.png",
-      "sources": [
-        "4-Star Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "documentary",
-        "rock-indie"
-      ],
-      "cost": "paid",
-      "venue": "4-star-theater",
-      "region": "sf",
-      "summary": "CHUCK PROPHET’S CINEMA DISCOTHEQUE presents: MC5: A TRUE TESTIMONIAL This documentary, made over a period of eight years, tells the remarkable story of an extremely influential",
-      "more": true
-    },
-    {
-      "id": "ae53fd97-1162-44eb-9f0e-ea39ff97f1a2",
-      "title": "She Se Puede",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "Oakland Theater Project at FLAX art & design, 1501 Martin Luther King Jr Way, Oakland, CA 94612",
-      "url": "https://ci.ovationtix.com/35459/production/1267301",
-      "image_url": "https://web.ovationtix.com/trs/api/rest/ClientFile(636374)",
-      "sources": [
-        "Oakland Theater Project"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater",
-        "latino"
-      ],
-      "cost": "paid",
-      "venue": "flax-art-and-design",
-      "region": "eastbay",
-      "summary": "World Premiere She Se Puede (a chorus of Huertas) by Lisa Ramirez directed by Karina Gutiérrez Dates : Nov 20–Dec 6 Times: Thu–Sat + Sunday Nov 22 @ 7:30 p.m. Sunday Nov 29 + Dec",
-      "more": true
-    },
-    {
-      "id": "cdf9aadf-8379-4136-96d8-6d267a781726",
-      "title": "Mellow Nights at The Mellow Haight",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "The Mellow Haight, 1401 Haight Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-mellow-haight",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night"
-      ],
-      "cost": "unknown",
-      "venue": "the-mellow-haight",
-      "region": "sf",
-      "summary": "Mellow Nights at The Mellow Haight.",
-      "more": true
-    },
-    {
-      "id": "e2c6719f-b4d5-4d29-9a54-c88974f6b100",
-      "title": "LABA's NAME GAME",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "Berkeley",
-      "url": "https://themarsh.org/shows_and_events/elissa-strauss-name-game/",
-      "image_url": "https://themarsh.org/wp-content/uploads/2026/09/Elissa-Strauss-NAME-GAME-Banner.png",
-      "sources": [
-        "The Marsh"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater",
-        "jewish",
-        "spoken-word"
-      ],
-      "cost": "paid",
-      "venue": null,
-      "region": "eastbay",
-      "summary": "(Please do not bring infants to the show) What’s in a Jewish name?",
-      "more": true
-    },
-    {
-      "id": "f4b16516-c092-463e-9bff-119049c81adb",
-      "title": "Janet Thornburg's COGNITIVE DIVINE",
-      "start_time": "2026-11-28T03:30:00+00:00",
-      "location": "San Francisco",
-      "url": "https://themarsh.org/shows_and_events/janet-thornburgs-cognitive-divine/",
-      "image_url": "https://themarsh.org/wp-content/uploads/2026/09/Cognitive-Divine-BANNER-1.png",
-      "sources": [
-        "The Marsh"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater",
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": null,
-      "region": "sf",
-      "summary": "(Please do not bring infants to the show) You think it’s hard to herd cats?",
-      "more": true
-    },
-    {
-      "id": "dc01fcb4-e64b-487e-9bfe-590468626b62",
-      "title": "La Bola Negra",
-      "start_time": "2026-11-28T03:40:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/film/la-bola-negra/",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/10/1-23.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "From Cannes-winning directors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—La Bola Negra follows three generations of men across pivotal moments in Spanish",
-      "more": true
-    },
-    {
-      "id": "a8e417e7-78c2-4ef4-9b7d-8e66b5a61ac7",
-      "title": "On the Road (En el Camino)",
-      "start_time": "2026-11-28T03:45:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/film/on-the-road-en-el-camino/",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/10/1-21.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "Veneno’, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers.",
-      "more": true
-    },
-    {
-      "id": "bf17f605-bb1c-4424-befa-4ea2233d422f",
-      "title": "Stand-Up Comedy Show (Early) at Cheaper Than Therapy",
-      "start_time": "2026-11-28T03:45:00+00:00",
-      "location": "Cheaper Than Therapy, 533 Sutter Street, San Francisco, 94102, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/cheaper-than-therapy",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": "cheaper-than-therapy",
-      "region": "sf",
-      "summary": "Stand-Up Comedy Show (Early) at Cheaper Than Therapy.",
-      "more": true
-    },
-    {
-      "id": "0dec94f3-1a6a-4383-9fdc-bb56763a42bc",
-      "title": "Friendsgiving: The Afterparty",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Amelie, 1754 Polk St, San Francisco, CA 94109",
-      "url": "https://partiful.com/e/MIwvN8RfsbZTQuf9xZA2",
-      "image_url": "https://partiful.imgix.net/external/user/PPq0IWJroncXHCmQTARn99JXGLu1/x20OeiQEzr9F-rQElDysw?w=800&fit=clip",
-      "sources": [
-        "Partiful"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "dance-party"
-      ],
-      "cost": "unknown",
-      "venue": "amelie",
-      "region": "sf",
-      "summary": "Friendsgiving: The Afterparty 🍷❤️‍🔥 You survived the family dinner.",
-      "more": true
-    },
-    {
-      "id": "646f2aab-0eb6-421b-8ce1-65826ebe6482",
-      "title": "John Proctor Is the Villain",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "A.C.T., 415 Geary St, San Francisco, CA 94102",
-      "url": "https://www.act-sf.org/whats-on/2026-27-season/john-proctor-is-the-villain",
-      "image_url": "https://res.cloudinary.com/a-c-t/image/upload/c_fill,g_auto,h_1200,w_900/f_auto/q_auto/v1773098596/Uploads/Season_Pages/26-27_Season/John%20Proctor/780x1042_thumbnail_image_John_Proctor_is_the_Villain_V1?_a=BAAAV6DQ",
-      "sources": [
-        "A.C.T. (American Conservatory Theater)"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater"
-      ],
-      "cost": "unknown",
-      "venue": "a-c-t",
-      "region": "sf",
-      "summary": "In a one-stoplight town in Georgia, in a high school AP English class, five young women begin questioning the stories and the heroes they’ve been taught to believe in, against a",
-      "more": true
-    },
-    {
-      "id": "743ff884-ab72-4368-8883-ed7a15b063e5",
-      "title": "Peter Pan Goes Wrong",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "San Francisco Playhouse, 450 Post St, San Francisco, CA 94102",
-      "url": "https://sfplayhouse.org/2026-2027-season/peter-pan-goes-wrong/",
-      "image_url": "https://sfplayhouse.org/wp-content/uploads/2022/03/A-Chorus-Line-1.jpg",
-      "sources": [
-        "San Francisco Playhouse"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater",
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "san-francisco-playhouse",
-      "region": "sf",
-      "summary": "The Cornley Polytechnic Drama Society is back, and this time they’re taking on Peter Pan .",
-      "more": true
-    },
-    {
-      "id": "841a1770-d48d-43e4-ac23-20c2221b0a02",
-      "title": "SHEILA E.",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Yoshi's, 510 Embarcadero West, Oakland, CA 94607",
-      "url": "https://yoshis.com/events/buy-tickets/sheila-e-10/detail",
-      "image_url": "https://yoshis.com/userfiles/events/images/3056/sheila-e.-approved-photo-2-4-copy.jpeg",
-      "sources": [
-        "Yoshi's"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "soul-funk"
-      ],
-      "cost": "paid",
-      "venue": "yoshis-oakland",
-      "region": "eastbay",
-      "summary": "Queen of Percussion · One of life’s constants for Sheila E.",
-      "more": true
-    },
-    {
-      "id": "8853faa0-837f-4454-9be1-65eb2c703ef4",
-      "title": "Live Music at Lion's Den Lounge and Bar",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Lion's Den Lounge and Bar, 57 Wentworth Place, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/lions-den-lounge-and-bar",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "music"
-      ],
-      "cost": "unknown",
-      "venue": "lions-den-bar-lounge",
-      "region": "sf",
-      "summary": "Live Music at Lion's Den Lounge and Bar.",
-      "more": true
-    },
-    {
-      "id": "8a5693ae-d453-48a9-abb5-5c9712c0f1b6",
-      "title": "Karaoke Lounge at Pandora Karaoke & Bar",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Pandora Karaoke & Bar, 50 Mason Street, San Francisco, 94102, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/pandora-karaoke-bar",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "karaoke"
-      ],
-      "cost": "unknown",
-      "venue": "pandora-karaoke-bar",
-      "region": "sf",
-      "summary": "Karaoke Lounge at Pandora Karaoke & Bar.",
-      "more": true
-    },
-    {
-      "id": "8ccae7c1-46ea-4af7-b540-71100b2aa2a4",
-      "title": "Covenant",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Berkeley Rep, 2025 Addison St, Berkeley, CA 94704",
-      "url": "https://www.berkeleyrep.org/shows/covenant-c7h1",
-      "image_url": "https://img.berkeleyrep.org/dvd1kcMmksqZSuHD0UyDxX7HXijMRCOdwwJdRQY6uyw/c:2220:1254:nowe:648:336/s:690:390:1/aHR0cHM6Ly93d3cuYmVya2VsZXlyZXAub3JnLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcwODEyX29yaWcuanBn",
-      "sources": [
-        "Berkeley Repertory Theatre"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater",
-        "blues"
-      ],
-      "cost": "paid",
-      "venue": "berkeley-rep",
-      "region": "eastbay",
-      "summary": "Fri, Nov 6, 2026 – Sun, Dec 13, 2026 · In a small Georgia town, a blues star’s suspicious rise to fame and a desperate woman’s dream of escape unleash a series of secrets in a",
-      "more": true
-    },
-    {
-      "id": "92c38931-9024-4588-b265-9a32961c93e0",
-      "title": "Oaklando",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "The Dawn Club, San Francisco",
-      "url": "https://www.dawnclub.com/music/oaklando-latin-wednesdays-6k4cm-dm8gp-e8kzc-slen5-w6zr9-zt9hj-nkzfm-8e3gw-65a6g-3thg3-dm8ef-wrjkx",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1708127155823-PAUUT8OOSPKVCJHQXAO7/Oaklando+Promo.JPG",
-      "sources": [
-        "The Dawn Club"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz",
-        "world-music",
-        "soul-funk"
-      ],
-      "cost": "unknown",
-      "venue": "dawn-club",
-      "region": "sf"
-    },
-    {
-      "id": "9df1283c-d92a-4107-8dc8-896cecf59310",
-      "title": "Liberation",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Berkeley Rep, 2025 Addison St, Berkeley, CA 94704",
-      "url": "https://www.berkeleyrep.org/shows/liberation-trlc",
-      "image_url": "https://img.berkeleyrep.org/5x3nCN3VVcOBfzRBGvLGBVi7mNvx3iP1jo-kumvz9ew/c:2532:1431:nowe:468:360/s:690:390:1/aHR0cHM6Ly93d3cuYmVya2VsZXlyZXAub3JnLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcwODExX29yaWcuanBn",
-      "sources": [
-        "Berkeley Repertory Theatre"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater"
-      ],
-      "cost": "paid",
-      "venue": "berkeley-rep",
-      "region": "eastbay",
-      "summary": "Fri, Oct 23, 2026 – Sun, Nov 29, 2026 · A daughter digs into her mother’s unfinished feminist revolution in this bitingly funny, intensely relevant play on freedom and inheritance."
-    },
-    {
-      "id": "b2d78ede-b874-434d-953a-feb63480073b",
-      "title": "Comedy at Mr. Mahjong's",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Mr. Mahjong's, 260 Kearny Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/mr-mahjongs",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": "mr-mahjong",
-      "region": "sf",
-      "summary": "Comedy at Mr.",
-      "more": true
-    },
-    {
-      "id": "e7768fb3-e7df-443e-9b83-71f24180f76d",
-      "title": "RuPaul's Drag Race Viewing Party at Beaux",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Beaux, 2344 Market Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/beaux",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "drag",
-        "lgbtq",
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "beaux",
-      "region": "sf",
-      "summary": "RuPaul's Drag Race Viewing Party at Beaux.",
-      "more": true
-    },
-    {
-      "id": "f3ea91bd-e262-4bd2-8e80-60e3dfe4f93d",
-      "title": "EMMA RUTH RUNDLE",
-      "start_time": "2026-11-28T04:00:00+00:00",
-      "location": "Great American Music Hall, 859 O'Farrell St, San Francisco, CA 94109",
-      "url": "https://wl.seetickets.us/event/emma-ruth-rundle/699875?afflky=GreatAmericanMusicHall",
-      "image_url": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMzJiM2FlMTQtYzM2ZC00YjNhLWI0YzEtMzIyMmE3MGE0YTA4IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo2MDB9LCJqcGVnIjp7InF1YWxpdHkiOjYwfSwicG5nIjp7ImNvbXByZXNzaW9uTGV2ZWwiOjksInF1YWxpdHkiOjYwfSwid2VicCI6eyJxdWFsaXR5Ijo2MH19fQ==",
-      "sources": [
-        "Great American Music Hall"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "rock-indie",
-        "folk-americana"
-      ],
-      "cost": "unknown",
-      "venue": "great-american-music-hall",
-      "region": "sf",
-      "summary": "with Cinder Well · Singer/Songwriter"
-    },
-    {
-      "id": "38a37d3e-7dbf-4440-ae63-52ac9451819f",
-      "title": "Firefighters Holiday Ball",
-      "start_time": "2026-11-28T04:30:00+00:00",
-      "location": "Bimbo's 365 Club, 1025 Columbus Ave, San Francisco, CA 94133",
-      "url": "https://bimbos365club.com/tm-event/firefighters-holiday-ball/",
-      "image_url": "https://i.ticketweb.com/i/00/13/04/23/84_Edp.jpg?v=6",
-      "sources": [
-        "Bimbo's 365 Club"
-      ],
-      "types": [
-        [
-          "social",
-          "gala-fundraiser"
-        ]
-      ],
-      "topics": [
-        "soul-funk"
-      ],
-      "cost": "paid",
-      "venue": "bimbos-365-club",
-      "region": "sf",
-      "summary": "with Wonderbread 5 , Eddie & The Fog · General Admission - $60 Benefits the SFFD local 798 toy program."
-    },
-    {
-      "id": "a4dfac01-ceb9-4156-8036-1bd2bfe72863",
-      "title": "Johnny Mnemonic: In Black and White",
-      "start_time": "2026-11-28T04:40:00+00:00",
-      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
-      "url": "https://roxie.com/?post_type=wp_theatre_prod&p=33702",
-      "image_url": "https://roxie.com/wp-content/uploads/2026/10/Untitled-design-2.jpg",
-      "sources": [
-        "Roxie Theater"
-      ],
-      "types": [
-        [
-          "screening"
-        ]
-      ],
-      "topics": [
-        "film"
-      ],
-      "cost": "unknown",
-      "venue": "roxie-theater",
-      "region": "sf",
-      "summary": "Robert Longo’s JOHNNY MNEMONIC: IN BLACK & WHITE strips the cyberpunk thriller down to its starkest elements, turning its corporate dystopia, overloaded data networks, and",
-      "more": true
-    },
-    {
-      "id": "04eb9bbb-5a09-44fa-a495-e274919df11b",
-      "title": "Rush Hour Comedy Night at The Function SF: Comedy Club & Cocktail Lounge",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "The Function SF: Comedy Club & Cocktail Lounge, 1414 Market Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-function-sf-comedy-club-cocktail-lounge",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": "the-function-sf-comedy-club-cocktail-lounge",
-      "region": "sf",
-      "summary": "Rush Hour Comedy Night at The Function SF: Comedy Club & Cocktail Lounge.",
-      "more": true
-    },
-    {
-      "id": "09dec665-c1c9-4ee4-b2e0-acdaa4162fdc",
-      "title": "LEISURE at Cat Club",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Cat Club, 1190 Folsom St, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/cat-club",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night"
-      ],
-      "cost": "unknown",
-      "venue": "cat-club",
-      "region": "sf",
-      "summary": "LEISURE at Cat Club.",
-      "more": true
-    },
-    {
-      "id": "265066a2-9a6f-45a5-9773-ee2fc12dbe5c",
-      "title": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "San Francisco Magic Theater @ the Marrakech, 419 O'Farrell Street, San Francisco, 94102, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/san-francisco-magic-theater-the-marrakech",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [],
-      "cost": "unknown",
-      "venue": "san-francisco-magic-theater",
-      "region": "sf",
-      "room": "the Marrakech",
-      "summary": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech.",
-      "more": true
-    },
-    {
-      "id": "29a9e7a8-9e75-4c3b-b4ac-78711d036eb1",
-      "title": "O'Flynn",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "The Independent, 628 Divisadero St, San Francisco, CA 94117",
-      "url": "https://www.theindependentsf.com/tm-event/oflynn/",
-      "image_url": "https://i.ticketweb.com/i/00/13/64/08/03_Listings.jpg?v=8",
-      "sources": [
-        "The Independent"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "electronic"
-      ],
-      "cost": "unknown",
-      "venue": "the-independent",
-      "region": "sf",
-      "summary": "O’Flynn has become a household producer and DJ name within the UK electronic dance scene since his debut in 2015.",
-      "more": true
-    },
-    {
-      "id": "33dfd237-edff-4a24-a791-f35198795db4",
-      "title": "DJ / Dancing at The Cafe",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "The Cafe, 2369 Market St, San Francisco, CA, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-cafe",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "dance-party"
-      ],
-      "cost": "free",
-      "venue": "the-caf",
-      "region": "sf",
-      "summary": "DJ / Dancing at The Cafe.",
-      "more": true
-    },
-    {
-      "id": "53f6e307-9304-47d9-ad2e-10a55b315e15",
-      "title": "Spin And Destroy and Work In Progress Presents: BLACKOUT ft WATERSPIRIT",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "F8, 1192 Folsom, San Francisco",
-      "url": "https://www.feightsf.com/new-events/spin-and-destroy-and-work-in-progress-presents-blackout-ft-waterspirit",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/5ade5a27266c079e2ebfecd4/1795391924561-EKSSIBWN19DL8L7VCN15/ezgif.com-webp-to-jpg-converter+-+2026-11-22T155746.822.jpg",
-      "sources": [
-        "F8"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "electronic"
-      ],
-      "cost": "paid",
-      "venue": "f8-nightclub",
-      "region": "sf",
-      "summary": "TICKETS"
-    },
-    {
-      "id": "62a83e9a-3dd8-4b2b-b2e9-c9cd5afcbce2",
-      "title": "Live DJ at Roxy's Nightclub at Rick & Roxy's",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Rick & Roxy's, 2131 Lombard Street, San Francisco, 94123, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/rick-roxys",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "rick-roxys",
-      "region": "sf",
-      "summary": "Live DJ at Roxy's Nightclub at Rick & Roxy's.",
-      "more": true
-    },
-    {
-      "id": "93674a40-0e9f-4518-8ca2-5ddec37d8c8d",
-      "title": "SF Neo-Futurists' The Infinite Wrench",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "447 Minna St, 447 Minna Street, San Francisco, CA 94103, San Francisco, CA",
-      "url": "https://www.eventbrite.com/e/sf-neo-futurists-the-infinite-wrench-tickets-482054827967",
-      "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1174366802%2F104588763117%2F1%2Foriginal.20260108-234659?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.602&fp-y=0.508&s=42ed61f56a4afb5e7c8949e716365833",
-      "sources": [
-        "SF Neo-Futurists"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "theater"
-      ],
-      "cost": "paid",
-      "venue": "447-minna",
-      "region": "sf",
-      "summary": "30 original plays in 60 minutes, featuring the personal, the political, and the profoundly WTF · See the Best Theater Company (Best of The Bay, 48Hills) do the show that's one of",
-      "more": true
-    },
-    {
-      "id": "9a3f2926-7305-4bd5-a2e6-c4c1d749a3f8",
-      "title": "Howard Wiley",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Keys Jazz Bistro, 498 Broadway, San Francisco, CA",
-      "url": "https://keysjazzbistro.com/event/howard-wiley-6/",
-      "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/10/howard-wiley.jpg?fit=341%2C512&ssl=1",
-      "sources": [
-        "Keys Jazz Bistro"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz",
-        "soul-funk"
-      ],
-      "cost": "unknown",
-      "venue": "keys-jazz-bistro",
-      "region": "sf",
-      "summary": "Howard Wiley presents a celebration of soul-jazz, funk, gospel, and R&B steeped in West Coast flavor, combining Wiley’s hard-driving originals with a funkified selection of",
-      "more": true
-    },
-    {
-      "id": "9c5b91af-b2d8-4c25-b759-d6766b1eb3e8",
-      "title": "Live Music: DJs at Mr. Mahjong's",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Mr. Mahjong's, 260 Kearny Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/mr-mahjongs",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "mr-mahjong",
-      "region": "sf",
-      "summary": "Live Music: DJs at Mr.",
-      "more": true
-    },
-    {
-      "id": "9f66ba52-2607-46dc-9f9c-44e37d1bff16",
-      "title": "Karaoke at Silver Cloud Restaurant & Karaoke Bar",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Silver Cloud Restaurant & Karaoke Bar, 1994 Lombard Street, San Francisco, 94123, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/silver-cloud-restaurant-karaoke-bar",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "karaoke"
-      ],
-      "cost": "free",
-      "venue": "silver-cloud-restaurant-karaoke-bar",
-      "region": "sf",
-      "summary": "Karaoke at Silver Cloud Restaurant & Karaoke Bar.",
-      "more": true
-    },
-    {
-      "id": "bcffbc0d-d1c1-42ca-8e2a-2d7ae88c17bc",
-      "title": "Beauxtorious (Drag Race Afterparty) at Beaux",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Beaux, 2344 Market Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/beaux",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "drag",
-        "club-night"
-      ],
-      "cost": "unknown",
-      "venue": "beaux",
-      "region": "sf",
-      "summary": "Beauxtorious (Drag Race Afterparty) at Beaux.",
-      "more": true
-    },
-    {
-      "id": "bfa020be-eadf-427d-a474-edadfa08a50c",
-      "title": "PUMPS at The Stud",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "The Stud, 1123 Folsom St, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-stud",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "lgbtq"
-      ],
-      "cost": "unknown",
-      "venue": "the-stud",
-      "region": "sf",
-      "summary": "PUMPS at The Stud.",
-      "more": true
-    },
-    {
-      "id": "d15960f8-6b42-4eba-b9c4-e4a05d67e376",
-      "title": "Live Jazz at Mr. Tipple's Recording Studio",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "Mr. Tipple's Recording Studio, 39 Fell St, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/mr-tipples-recording-studio",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "free",
-      "venue": "mr-tipples-recording-studio",
-      "region": "sf",
-      "summary": "Live Jazz at Mr.",
-      "more": true
-    },
-    {
-      "id": "db771886-3d81-4819-bd97-397fb06548f7",
-      "title": "O’Flynn | Live @ The Independent, San Francisco",
-      "start_time": "2026-11-28T05:00:00+00:00",
-      "location": "The Independent, 628 Divisadero St, San Francisco, CA 94117",
-      "url": "https://partiful.com/e/cN30FcvGFclirt4Fpfjt",
-      "image_url": "https://partiful.imgix.net/external/user/hxU3aQOeyY1uEF4KK9Bc/S4UiSqEPjG-r6WYkXx9DX?w=800&fit=clip",
-      "sources": [
-        "Partiful"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "electronic"
-      ],
-      "cost": "paid",
-      "venue": "the-independent",
-      "region": "sf",
-      "summary": "O’Flynn live at The Independent in San Francisco on Friday, November 27.",
-      "more": true
-    },
-    {
-      "id": "5bc0506b-b938-4546-b9cf-838ffc582613",
-      "title": "Steve Furey from Netflix's Funny AF",
-      "start_time": "2026-11-28T05:15:00+00:00",
-      "location": "Punch Line Comedy Club, 444 Battery St, San Francisco, CA 94111",
-      "url": "https://www.ticketmaster.com/steve-furey-from-netflixs-funny-af-san-francisco-california-11-27-2026/event/1C0064BEA5D2B2D3",
-      "image_url": "https://s1.ticketm.net/dam/a/c3d/1410b8e4-9716-4177-be4c-41508c964c3d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "sources": [
-        "Punch Line San Francisco"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "punch-line-comedy-club",
-      "region": "sf"
-    },
-    {
-      "id": "31b16093-c0d3-4b9c-9445-04a8c74831bf",
-      "title": "Lewis Belt",
-      "start_time": "2026-11-28T05:30:00+00:00",
-      "location": "Cobb's Comedy Club, 915 Columbus Ave, San Francisco, CA 94133",
-      "url": "https://www.ticketmaster.com/lewis-belt-san-francisco-california-11-27-2026/event/1C006521F55C908E",
-      "image_url": "https://s1.ticketm.net/dam/a/bd0/9cb96883-a359-4871-818a-8fdfaf104bd0_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "sources": [
-        "Cobb's Comedy Club"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": "cobbs-comedy-club",
-      "region": "sf"
-    },
-    {
-      "id": "357c08d1-98b5-4db4-b4d6-a20bc8c5cb96",
-      "title": "Salsa Night with Live Band: Andy Y Su Orquesta Callao at The Cigar Bar & Grill",
-      "start_time": "2026-11-28T05:30:00+00:00",
-      "location": "The Cigar Bar & Grill, 850 Montgomery Street, San Francisco, CA, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-cigar-bar-grill",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ],
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "salsa",
-        "club-night"
-      ],
-      "cost": "unknown",
-      "venue": "the-cigar-bar-grill",
-      "region": "sf",
-      "summary": "Salsa Night with Live Band: Andy Y Su Orquesta Callao at The Cigar Bar & Grill.",
-      "more": true
-    },
-    {
-      "id": "754d219a-7607-4d8c-a721-e9b02ca40d4f",
-      "title": "DJ Roby’s On The Catwalk @robyburgos",
-      "start_time": "2026-11-28T05:30:00+00:00",
-      "location": "The Riptide, 3639 Taraval St, San Francisco, CA 94116, USA",
-      "url": "https://www.riptidesf.com/",
-      "image_url": null,
-      "sources": [
-        "The Riptide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "electronic"
-      ],
-      "cost": "free",
-      "venue": "the-riptide",
-      "region": "sf",
-      "summary": "Electro / Ital-Disco / 80s / 90s / Indie / Mashups and more!"
-    },
-    {
-      "id": "abb9f6f5-8407-4f0f-9b2c-e3db7979d855",
-      "title": "Jason Marsalis Quartet",
-      "start_time": "2026-11-28T05:30:00+00:00",
-      "location": "SFJAZZ Center — Miner Auditorium",
-      "url": "https://www.sfjazz.org/tickets/productions/26-27/jason-marsalis-quartet-w-vanisha-gould/",
-      "image_url": "https://www.sfjazz.org/media/1pweudai/s2627_hero_jasonmarsalisquartet.jpg?rxy=0.5072366825394201,0.2655268208407079&v=1dced24fe9dc3f0",
-      "sources": [
-        "SFJAZZ Center"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz"
-      ],
-      "cost": "unknown",
-      "venue": "sfjazz-center",
-      "region": "sf",
-      "room": "Miner Auditorium"
-    },
-    {
-      "id": "313245b7-76a8-4417-b26e-70a37cc7eb77",
-      "title": "Stand-Up Comedy Show (Late) at Cheaper Than Therapy",
-      "start_time": "2026-11-28T05:45:00+00:00",
-      "location": "Cheaper Than Therapy, 533 Sutter Street, San Francisco, 94102, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/cheaper-than-therapy",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "unknown",
-      "venue": "cheaper-than-therapy",
-      "region": "sf",
-      "summary": "Stand-Up Comedy Show (Late) at Cheaper Than Therapy.",
-      "more": true
-    },
-    {
-      "id": "0c599329-9ca9-471c-ae4b-388b8daa7da3",
-      "title": "Ritmo Latino at City Nights",
-      "start_time": "2026-11-28T06:00:00+00:00",
-      "location": "City Nights, 715 Harrison Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/city-nights",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "salsa",
-        "club-night",
-        "latino"
-      ],
-      "cost": "free",
-      "venue": "city-nights",
-      "region": "sf",
-      "summary": "Ritmo Latino at City Nights.",
-      "more": true
-    },
-    {
-      "id": "3ba5e518-fe8b-428f-a3b8-170ca52fbe32",
-      "title": "M.A.D. (Madarae After Dark) at 46 Minna",
-      "start_time": "2026-11-28T06:00:00+00:00",
-      "location": "46 Minna, 46 Minna Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/46-minna",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "electronic",
-        "dance-party"
-      ],
-      "cost": "free",
-      "venue": "madarae",
-      "region": "sf",
-      "summary": "M.A.D. (Madarae After Dark) at 46 Minna. Fridays at 10:00 PM. Intimate nightclub; DJs spinning house, electronic, and open-format; touring artists and Bay Area favorites; dancing",
-      "more": true
-    },
-    {
-      "id": "5fdf2776-f101-4818-9148-dd7be19c8403",
-      "title": "Live DJs at Soundtrack",
-      "start_time": "2026-11-28T06:00:00+00:00",
-      "location": "Soundtrack, 3192 16th Street, San Francisco, 94103, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/soundtrack",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night",
-        "hiphop-rnb",
-        "electronic"
-      ],
-      "cost": "free",
-      "venue": "soundtrack",
-      "region": "sf",
-      "summary": "Live DJs at Soundtrack.",
-      "more": true
-    },
-    {
-      "id": "b3f1ef1b-37f9-4c39-b291-409da5cc57f9",
-      "title": "SHEILA E.",
-      "start_time": "2026-11-28T06:00:00+00:00",
-      "location": "Yoshi's, 510 Embarcadero West, Oakland, CA 94607",
-      "url": "https://yoshis.com/events/buy-tickets/sheila-e-10/detail",
-      "image_url": "https://yoshis.com/userfiles/events/images/3056/sheila-e.-approved-photo-2-4-copy.jpeg",
-      "sources": [
-        "Yoshi's"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "soul-funk"
-      ],
-      "cost": "paid",
-      "venue": "yoshis-oakland",
-      "region": "eastbay",
-      "summary": "Queen of Percussion · One of life’s constants for Sheila E.",
-      "more": true
-    },
-    {
-      "id": "c77e5ab9-6872-463c-a32c-d85a3d8826ce",
-      "title": "Friday Night at Temple Nightclub San Francisco",
-      "start_time": "2026-11-28T06:00:00+00:00",
-      "location": "Temple Nightclub San Francisco, 540 Howard Street, San Francisco, 94105, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/temple-nightclub-san-francisco",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night"
-      ],
-      "cost": "unknown",
-      "venue": "temple-nightclub-san-francisco",
-      "region": "sf",
-      "summary": "Friday Night at Temple Nightclub San Francisco.",
-      "more": true
-    },
-    {
-      "id": "1b29477f-e5b0-477c-b6aa-12c0b0d4c05d",
-      "title": "Friday Night Mic - $10 Late Night Laughs at The Function SF: Comedy Club & Cocktail Lounge",
-      "start_time": "2026-11-28T06:30:00+00:00",
-      "location": "The Function SF: Comedy Club & Cocktail Lounge, 1414 Market Street, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/the-function-sf-comedy-club-cocktail-lounge",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "comedy"
-      ],
-      "cost": "paid",
-      "venue": "the-function-sf-comedy-club-cocktail-lounge",
-      "region": "sf",
-      "summary": "Friday Night Mic - $10 Late Night Laughs at The Function SF: Comedy Club & Cocktail Lounge.",
-      "more": true
-    },
-    {
-      "id": "a99522d6-bc51-4476-99a5-4c6f7d77aa88",
-      "title": "Cristian Eck",
-      "start_time": "2026-11-28T06:30:00+00:00",
-      "location": "Keys Jazz Bistro, 498 Broadway, San Francisco, CA",
-      "url": "https://keysjazzbistro.com/event/cristian-eck-3/",
-      "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/10/IMG_2486.jpeg?fit=4240%2C2384&ssl=1",
-      "sources": [
-        "Keys Jazz Bistro"
-      ],
-      "types": [
-        [
-          "performance"
-        ]
-      ],
-      "topics": [
-        "jazz",
-        "blues",
-        "soul-funk"
-      ],
-      "cost": "unknown",
-      "venue": "keys-jazz-bistro",
-      "region": "sf",
-      "summary": "Guitarist Vocalist multi-instrumentalist Christian Eck providing entertainment in the direction of his mental wanderings.",
-      "more": true
-    },
-    {
-      "id": "96c30797-e162-472d-9012-966a73c85382",
-      "title": "Live DJ at Lion's Den Lounge and Bar",
-      "start_time": "2026-11-28T07:00:00+00:00",
-      "location": "Lion's Den Lounge and Bar, 57 Wentworth Place, San Francisco, CA",
-      "url": "https://www.sfbarguide.com/bar/lions-den-lounge-and-bar",
-      "image_url": null,
-      "sources": [
-        "SF Bar Guide"
-      ],
-      "types": [
-        [
-          "social",
-          "party-club"
-        ]
-      ],
-      "topics": [
-        "club-night"
-      ],
-      "cost": "free",
-      "venue": "lions-den-bar-lounge",
-      "region": "sf",
-      "summary": "Live DJ at Lion's Den Lounge and Bar.",
-      "more": true
-    },
     {
       "id": "42fcb686-8b81-410e-b653-fa0d92817de8",
       "title": "The Rocky Horror Picture Show",
@@ -5874,6 +3496,30 @@
       "venue": "4-star-theater",
       "region": "sf",
       "summary": "From the legendary Studio Ghibli, creators of Spirited Away and My Neighbor Totoro , and Academy Award-winning director Hayao Miyazaki, comes a heartwarming family adventure.",
+      "more": true
+    },
+    {
+      "id": "aa66c2ee-7a79-437e-9d24-7d7d9ffc7844",
+      "title": "The Banksy Art Exhibit",
+      "start_time": "2026-11-28T18:00:00+00:00",
+      "location": "The Henry J. Underground, Henry J. Kaiser Center for the Arts, 10 10th St, Oakland, CA 94607",
+      "url": "https://ci.ovationtix.com/36995/production/1288809",
+      "image_url": "https://web.ovationtix.com/trs/api/rest/ClientFile(631604)",
+      "sources": [
+        "The Henry J. Kaiser Center for the Arts"
+      ],
+      "types": [
+        [
+          "exhibition"
+        ]
+      ],
+      "topics": [
+        "visual-art"
+      ],
+      "cost": "paid",
+      "venue": "calvin-simmons-theater",
+      "region": "eastbay",
+      "summary": "The Banksy Art Exhibit in The Henry J.",
       "more": true
     },
     {
@@ -8475,6 +6121,30 @@
       "venue": "silver-cloud-restaurant-karaoke-bar",
       "region": "sf",
       "summary": "Karaoke at Silver Cloud Restaurant & Karaoke Bar.",
+      "more": true
+    },
+    {
+      "id": "6655dc24-e7c0-4c09-9f11-0cca712dbab3",
+      "title": "SF Neo-Futurists' The Infinite Wrench",
+      "start_time": "2026-11-29T05:00:00+00:00",
+      "location": "447 Minna St, 447 Minna Street, San Francisco, CA 94103, San Francisco, CA",
+      "url": "https://www.eventbrite.com/e/sf-neo-futurists-the-infinite-wrench-tickets-482054827967",
+      "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1174366802%2F104588763117%2F1%2Foriginal.20260108-234659?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.602&fp-y=0.508&s=42ed61f56a4afb5e7c8949e716365833",
+      "sources": [
+        "SF Neo-Futurists"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "theater"
+      ],
+      "cost": "paid",
+      "venue": "447-minna",
+      "region": "sf",
+      "summary": "30 original plays in 60 minutes, featuring the personal, the political, and the profoundly WTF · For more ticket options, go to sfneofuturists.org See the Best Theater Company",
       "more": true
     },
     {
@@ -12481,6 +10151,30 @@
       "venue": "oreillys-pub",
       "region": "sf",
       "summary": "Haight Laughsbury Comedy Show at O'Reilly's Pub.",
+      "more": true
+    },
+    {
+      "id": "b6947f56-8d07-4eec-ac8e-6cde680b2fde",
+      "title": "Little Shop of Horrors",
+      "start_time": "2026-12-01T03:30:00+00:00",
+      "location": "Balboa Theatre, 3630 Balboa St, San Francisco, CA 94121",
+      "url": "https://www.balboamovies.com/calendar-of-events/little-shop-of-horrors-november-30",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/616e038bb792dc0e9cf1381e/1795827273987-04XISWWJQY99Z3HFY105/Little+Shop+of+Horrors.jpg",
+      "sources": [
+        "Balboa Theatre"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ],
+      "topics": [
+        "film"
+      ],
+      "cost": "paid",
+      "venue": "balboa-theatre",
+      "region": "sf",
+      "summary": "Seymour, an orphan and a nerd who works in a run-down flower shop on Skid Row, spends his time doing menial tasks and dreaming of his co-worker, Audrey.",
       "more": true
     },
     {
@@ -18439,6 +16133,31 @@
       "venue": "wild-side-west",
       "region": "sf",
       "summary": "Kitty Tapata's Trivia at Wild Side West.",
+      "more": true
+    },
+    {
+      "id": "f379450b-f693-4b9e-bafd-e743088b3752",
+      "title": "Sheldon Alexander",
+      "start_time": "2026-12-03T04:00:00+00:00",
+      "location": "The Dawn Club, San Francisco",
+      "url": "https://www.dawnclub.com/music/sheldon-alexander-trio-1-dnxr3-28rxg-f29g7-a3936-h2h5z-7erkx-t3rna-9ezay-dnb3t-dm3g8",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1745648839246-0BYUWP5A3P5JQVUGQ1ZA/image+2.JPG",
+      "sources": [
+        "The Dawn Club"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "jazz",
+        "soul-funk"
+      ],
+      "cost": "unknown",
+      "venue": "dawn-club",
+      "region": "sf",
+      "summary": "Sheldon Alexander is a professional drummer, educator, and composer from the bay area that specializes in Jazz, R&B, Funk, Soul and other Afro-Rooted genres.",
       "more": true
     },
     {
@@ -29415,6 +27134,31 @@
       "more": true
     },
     {
+      "id": "0bdf7f6b-1119-4a77-a257-9e50f1b8a37c",
+      "title": "Lee Foss | Live @ Madarae, San Francisco",
+      "start_time": "2026-12-06T05:00:00+00:00",
+      "location": "Madarae, 46 Minna Street, San Francisco, CA 94105",
+      "url": "https://partiful.com/e/BERKQw0EnLLKjYXAIYOK",
+      "image_url": "https://partiful.imgix.net/external/user/hxU3aQOeyY1uEF4KK9Bc/khZbBsZqcGEryzJ71qj-G?w=800&fit=clip",
+      "sources": [
+        "Partiful"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "electronic",
+        "club-night"
+      ],
+      "cost": "paid",
+      "venue": "madarae",
+      "region": "sf",
+      "summary": "Lee Foss live at Madarae in San Francisco on Saturday, December 5.",
+      "more": true
+    },
+    {
       "id": "24155fda-f249-4070-9b5b-df4ffba2685e",
       "title": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech",
       "start_time": "2026-12-06T05:00:00+00:00",
@@ -31895,6 +29639,31 @@
       "more": true
     },
     {
+      "id": "e52dae3c-87ec-4ce7-bb26-d93939e81beb",
+      "title": "The History of Concrete",
+      "start_time": "2026-12-06T23:00:00+00:00",
+      "location": "Roxie Theater, 3117 16th St, San Francisco, CA 94103",
+      "url": "https://roxie.com/film/the-history-of-concrete/",
+      "image_url": "https://roxie.com/wp-content/uploads/2026/09/1-31.jpg",
+      "sources": [
+        "Roxie Theater"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ],
+      "topics": [
+        "film",
+        "documentary"
+      ],
+      "cost": "unknown",
+      "venue": "roxie-theater",
+      "region": "sf",
+      "summary": "Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet.",
+      "more": true
+    },
+    {
       "id": "ea8665bc-0019-47b2-a3ec-d5eb0d27ab39",
       "title": "Social: Speed Friending",
       "start_time": "2026-12-06T23:00:00+00:00",
@@ -33037,6 +30806,30 @@
       "region": "eastbay",
       "summary": "Gracie Abrams live at Oakland Arena in Oakland on Sunday, December 6.",
       "more": true
+    },
+    {
+      "id": "37af82df-572c-4c93-97a5-dd7ebf5b278e",
+      "title": "Popovich Comedy Pet Theater",
+      "start_time": "2026-12-07T04:00:00+00:00",
+      "location": "Great Star Theater, 636 Jackson St, San Francisco, CA 94133",
+      "url": "/popovich-pet-theater/web",
+      "image_url": "https://www.greatstartheater.org/shows/popovich-comedy-pet-theater-2026.jpg",
+      "sources": [
+        "Great Star Theater"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy",
+        "family-kids"
+      ],
+      "cost": "paid",
+      "venue": "great-star-theater",
+      "region": "sf",
+      "summary": "December 6, 2026 · A family-friendly Las Vegas production featuring more than 30 rescued animals performing comedy, juggling, and cirque-style acts."
     },
     {
       "id": "3b31712b-0744-4313-b9c9-e3fa0c6f113b",
@@ -38337,6 +36130,35 @@
       "venue": "make-out-room",
       "region": "sf",
       "summary": "CHERRYBOMB: Woman Crush Wednesday at Make-Out Room.",
+      "more": true
+    },
+    {
+      "id": "1e7e043d-2f6e-4b12-8ddc-3c7870cc93c5",
+      "title": "FOGCUTTER FILM SERIES: VOLUME 27 - The Thin Man (Hosted by Adam Bergeron)",
+      "start_time": "2026-12-10T02:00:00+00:00",
+      "location": "4-Star Theater, 2200 Clement St, San Francisco, CA 94121",
+      "url": "https://www.4-star-movies.com/calendar-of-events/fogcutter-film-series-volume-27-the-thin-man",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/616e05b9520d8e7b1cd0a788/1795874423244-RX5T6TQWNUTBB7HQQ1D2/THIN-MAN_IN-TEXT1520.jpg",
+      "sources": [
+        "4-Star Theater"
+      ],
+      "types": [
+        [
+          "screening"
+        ],
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "film",
+        "club-night"
+      ],
+      "cost": "unknown",
+      "venue": "4-star-theater",
+      "region": "sf",
+      "summary": "FOGCUTTER FILM SERIES VOLUME 27 THE THIN MAN (1934) The Fogcutter Film Series hosted by guest host Adam Bergeron with FREE Whiskey while supplies last!",
       "more": true
     },
     {
@@ -49454,6 +47276,31 @@
       "more": true
     },
     {
+      "id": "67cdf58b-5a76-4a11-a6c3-6357c2cac561",
+      "title": "Natural Orbit Sound System with Tide Swing",
+      "start_time": "2026-12-13T03:00:00+00:00",
+      "location": "The Faight Collective, 475 Haight St, San Francisco, CA 94117",
+      "url": "https://www.eventbrite.com/e/natural-orbit-sound-system-with-tide-swing-tickets-2005563124293",
+      "image_url": "https://cdn.sanity.io/images/3l1powkg/production/dc48986edc2ef4578d2e6829c1326d4f93ae0b93-1200x1500.png?w=800&fit=max&auto=format",
+      "sources": [
+        "The Faight Collective"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night",
+        "electronic"
+      ],
+      "cost": "unknown",
+      "venue": "the-faight-collective",
+      "region": "sf",
+      "summary": "Natural Orbit Sound System is joined by Tide Swing’s r.downstairs and daizz for a night of dub-informed dance music at The Faight. Saturday, December 12, 7–11pm."
+    },
+    {
       "id": "7f6ce1d3-18c0-4604-86f5-a824a88b3ef3",
       "title": "Jackie Gage: A Nat King Cole Christmas",
       "start_time": "2026-12-13T03:00:00+00:00",
@@ -56250,6 +54097,36 @@
       "more": true
     },
     {
+      "id": "94c201cb-db84-4681-bb79-7846af0c801f",
+      "title": "Springsteen: Deliver Me From Nowhere (Presented by CHUCK PROPHET'S CINEMA DISCOTEQUE plus Q&A with Author Warren Zanes)",
+      "start_time": "2026-12-16T03:00:00+00:00",
+      "location": "4-Star Theater, 2200 Clement St, San Francisco, CA 94121",
+      "url": "https://www.4-star-movies.com/calendar-of-events/chuck-springsteen",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/616e05b9520d8e7b1cd0a788/1795875829625-ZIEQYFVO61UY8JHYMOJ7/nebraska.jpg",
+      "sources": [
+        "4-Star Theater"
+      ],
+      "types": [
+        [
+          "screening"
+        ],
+        [
+          "talk",
+          "reading"
+        ]
+      ],
+      "topics": [
+        "film",
+        "music",
+        "books-authors"
+      ],
+      "cost": "unknown",
+      "venue": "4-star-theater",
+      "region": "sf",
+      "summary": "Chuck Prophet’s Cinema Discoteque presents: SPRINGSTEEN: DELIVER ME FROM NOWHERE From 20th Century Studios, “Springsteen: Deliver Me from Nowhere” chronicles the making of Bruce",
+      "more": true
+    },
+    {
       "id": "997426e8-2c02-43ab-ac90-042fe0b46825",
       "title": "The El Niño, Explained",
       "start_time": "2026-12-16T03:00:00+00:00",
@@ -56402,6 +54279,30 @@
       "region": "sf",
       "summary": "Join poets Karol Olesiak and Taneesh Kaur for an evening of poetry exploring disability, ecological crisis, militarism, memory, and the possibilities of resistance and",
       "more": true
+    },
+    {
+      "id": "f95be977-20ca-40b9-8d03-14b4208e05f6",
+      "title": "Letter Writing Night hosted by Prison Radio",
+      "start_time": "2026-12-16T03:00:00+00:00",
+      "location": "Medicine for Nightmares, 3036 24th St, San Francisco, CA 94110",
+      "url": "https://medicinefornightmares.com/events/letter-writing-night-hosted-by-prison-radio",
+      "image_url": null,
+      "sources": [
+        "Medicine for Nightmares"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ],
+      "topics": [
+        "writing",
+        "latino"
+      ],
+      "cost": "free",
+      "venue": "medicine-for-nightmares",
+      "region": "sf"
     },
     {
       "id": "003d2928-e465-4586-a8c2-c64a9f8f3c05",
@@ -61900,6 +59801,30 @@
       "venue": "lions-den-bar-lounge",
       "region": "sf",
       "summary": "Live Music at Lion's Den Lounge and Bar.",
+      "more": true
+    },
+    {
+      "id": "928d5682-3622-4938-90e6-8d45e725f184",
+      "title": "LIVE MUSIC: Shane Butler, The Fresh & Onlys (Acoustic Duo), R.E. Seraphin",
+      "start_time": "2026-12-18T04:00:00+00:00",
+      "location": "4-Star Theater, 2200 Clement St, San Francisco, CA 94121",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-shane-butler",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/616e05b9520d8e7b1cd0a788/1795876511565-Y2MKFXN0MP5NIMW2DVC2/LeadImage01_ShanePressPhoto_001_CooperKenward.jpg",
+      "sources": [
+        "4-Star Theater"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "rock-indie"
+      ],
+      "cost": "unknown",
+      "venue": "4-star-theater",
+      "region": "sf",
+      "summary": "Shane Butler Shane Butler (Olden Yolk, Quilt) announces his debut solo album, Heavy Debt , out 4th December via his own imprint, Peal Music .",
       "more": true
     },
     {
@@ -69975,6 +67900,31 @@
       "more": true
     },
     {
+      "id": "0767055f-a3d8-41f3-b59e-bd013eefa80a",
+      "title": "Peace Out on World Meditation Day",
+      "start_time": "2026-12-22T03:00:00+00:00",
+      "location": "550 Laguna St, San Francisco + Full Studio",
+      "url": "https://luma.com/the-b7z0",
+      "image_url": "https://images.lumacdn.com/uploads/3e/278b4a90-fbff-4739-acb2-b68bb340a92f.png",
+      "sources": [
+        "The Commons (SF)"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ],
+      "topics": [
+        "wellness"
+      ],
+      "cost": "free",
+      "venue": "550-laguna-st",
+      "region": "sf",
+      "summary": "Peace Out ✌️ Less stress.",
+      "more": true
+    },
+    {
       "id": "11efd4c2-ab05-438e-b20d-619f024ea7fd",
       "title": "Bingo at Fly Bar",
       "start_time": "2026-12-22T03:00:00+00:00",
@@ -76176,6 +74126,135 @@
       "more": true
     },
     {
+      "id": "b4d011f6-bfbe-480e-97b2-0d37eac97073",
+      "title": "DJ/Dance Party at Paris 75",
+      "start_time": "2026-12-26T00:30:00+00:00",
+      "location": "Paris 75, 515 Broadway, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/paris-75",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "dance-party",
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "paris-75",
+      "region": "sf",
+      "summary": "DJ/Dance Party at Paris 75.",
+      "more": true
+    },
+    {
+      "id": "94a39a40-15da-4676-82b5-1bd9ac2308c2",
+      "title": "Live Jazz at Mr. Tipple's Recording Studio",
+      "start_time": "2026-12-26T02:00:00+00:00",
+      "location": "Mr. Tipple's Recording Studio, 39 Fell St, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/mr-tipples-recording-studio",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "jazz"
+      ],
+      "cost": "free",
+      "venue": "mr-tipples-recording-studio",
+      "region": "sf",
+      "summary": "Live Jazz at Mr.",
+      "more": true
+    },
+    {
+      "id": "c1c8583e-ab3a-494f-9761-bce8f5feddbd",
+      "title": "RuPaul's Drag Race Viewing Party at Beaux",
+      "start_time": "2026-12-26T02:00:00+00:00",
+      "location": "Beaux, 2344 Market Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/beaux",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "drag",
+        "lgbtq",
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "beaux",
+      "region": "sf",
+      "summary": "RuPaul's Drag Race Viewing Party at Beaux.",
+      "more": true
+    },
+    {
+      "id": "cf895be0-66ab-4f38-a305-d3fd0fc90cae",
+      "title": "Hipsteria Live - Swing Jazz at Etcetera Wine Bar",
+      "start_time": "2026-12-26T02:00:00+00:00",
+      "location": "Etcetera Wine Bar, 795 Valencia Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/etcetera-wine-bar",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ],
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "jazz",
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "etcetera-wine-bar",
+      "region": "sf",
+      "summary": "Hipsteria Live - Swing Jazz at Etcetera Wine Bar.",
+      "more": true
+    },
+    {
+      "id": "378fff41-7221-4a2a-a4e2-e637b9dce5ba",
+      "title": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech",
+      "start_time": "2026-12-26T02:30:00+00:00",
+      "location": "San Francisco Magic Theater @ the Marrakech, 419 O'Farrell Street, San Francisco, 94102, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/san-francisco-magic-theater-the-marrakech",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [],
+      "cost": "unknown",
+      "venue": "san-francisco-magic-theater",
+      "region": "sf",
+      "room": "the Marrakech",
+      "summary": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech.",
+      "more": true
+    },
+    {
       "id": "8611ac43-6407-45e7-9d8a-43f69e525b91",
       "title": "A Merry Soulful Christmas with Tia Carroll",
       "start_time": "2026-12-26T02:30:00+00:00",
@@ -76198,6 +74277,81 @@
       "venue": "biscuits-blues",
       "region": "sf",
       "summary": "A Merry Soulful Christmas with Tia Carroll Experience world-class blues, dinner, and drinks — all in one intimate setting.",
+      "more": true
+    },
+    {
+      "id": "cc3e355a-16d7-4cbd-b270-2e635f5545ba",
+      "title": "Karaoke at Festa Wine & Cocktail Lounge - Karaoke",
+      "start_time": "2026-12-26T02:30:00+00:00",
+      "location": "Festa Wine & Cocktail Lounge - Karaoke, 1825 Post Street, San Francisco, 94115, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/festa-wine-cocktail-lounge-karaoke",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "karaoke"
+      ],
+      "cost": "unknown",
+      "venue": "festa-wine-cocktail-lounge",
+      "region": "sf",
+      "room": "Karaoke",
+      "summary": "Karaoke at Festa Wine & Cocktail Lounge - Karaoke.",
+      "more": true
+    },
+    {
+      "id": "01dc772b-5239-4bac-8ab5-be52e0930cbc",
+      "title": "Redwood Room After Dark Live Jazz at The Redwood Room",
+      "start_time": "2026-12-26T03:00:00+00:00",
+      "location": "The Redwood Room, 495 Geary St, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-redwood-room",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "jazz"
+      ],
+      "cost": "unknown",
+      "venue": "the-redwood-room",
+      "region": "sf",
+      "summary": "Redwood Room After Dark Live Jazz at The Redwood Room.",
+      "more": true
+    },
+    {
+      "id": "2d7a021d-4d26-4a1d-ad78-c4687ccd5171",
+      "title": "Weekly Trivia at Mission Bowling Club",
+      "start_time": "2026-12-26T03:00:00+00:00",
+      "location": "Mission Bowling Club, 3176 17th Street, San Francisco, 94110, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/mission-bowling-club",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ],
+      "topics": [
+        "trivia"
+      ],
+      "cost": "unknown",
+      "venue": "mission-bowling-club",
+      "region": "sf",
+      "summary": "Weekly Trivia at Mission Bowling Club.",
       "more": true
     },
     {
@@ -76227,6 +74381,505 @@
       "more": true
     },
     {
+      "id": "a167f612-8ee5-4d10-8799-b6ad4993752c",
+      "title": "Friday Night Open Mic Comedy at Question Mark Tavern",
+      "start_time": "2026-12-26T03:00:00+00:00",
+      "location": "Question Mark Tavern, 312 Harriet Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/question-mark-tavern",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social"
+        ],
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "free",
+      "venue": "question-mark-tavern",
+      "region": "sf",
+      "summary": "Friday Night Open Mic Comedy at Question Mark Tavern.",
+      "more": true
+    },
+    {
+      "id": "ba6e4c2b-bcd8-4d77-af6d-d298539da4cf",
+      "title": "Trivia at Bar & Bean Fusion",
+      "start_time": "2026-12-26T03:00:00+00:00",
+      "location": "Bar & Bean Fusion, 1 Polk St, San Francisco, CA, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/bar-bean-fusion",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "games-hobby"
+        ]
+      ],
+      "topics": [
+        "trivia"
+      ],
+      "cost": "unknown",
+      "venue": "bar-bean-fusion",
+      "region": "sf",
+      "summary": "Trivia at Bar & Bean Fusion.",
+      "more": true
+    },
+    {
+      "id": "d0a087ac-9a56-49b8-944d-96b7db367a26",
+      "title": "Golden Gate Comedy Night at The Function SF: Comedy Club & Cocktail Lounge",
+      "start_time": "2026-12-26T03:00:00+00:00",
+      "location": "The Function SF: Comedy Club & Cocktail Lounge, 1414 Market Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-function-sf-comedy-club-cocktail-lounge",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "unknown",
+      "venue": "the-function-sf-comedy-club-cocktail-lounge",
+      "region": "sf",
+      "summary": "Golden Gate Comedy Night at The Function SF: Comedy Club & Cocktail Lounge.",
+      "more": true
+    },
+    {
+      "id": "1007b0d3-5c48-4117-93f3-2c62cc4921d7",
+      "title": "Fridays Live at SFJAZZ",
+      "start_time": "2026-12-26T03:30:00+00:00",
+      "location": "SFJAZZ, 201 Franklin Street, San Francisco, 94102, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/sfjazz",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "jazz"
+      ],
+      "cost": "unknown",
+      "venue": "sfjazz-center",
+      "region": "sf",
+      "summary": "Fridays Live at SFJAZZ.",
+      "more": true
+    },
+    {
+      "id": "5081d28d-e643-4adf-973e-c1baf4f76ec5",
+      "title": "Mellow Nights at The Mellow Haight",
+      "start_time": "2026-12-26T03:30:00+00:00",
+      "location": "The Mellow Haight, 1401 Haight Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-mellow-haight",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night"
+      ],
+      "cost": "unknown",
+      "venue": "the-mellow-haight",
+      "region": "sf",
+      "summary": "Mellow Nights at The Mellow Haight.",
+      "more": true
+    },
+    {
+      "id": "c02726b6-d8a0-47c0-8811-af0d17137841",
+      "title": "Stand-Up Comedy Show (Early) at Cheaper Than Therapy",
+      "start_time": "2026-12-26T03:45:00+00:00",
+      "location": "Cheaper Than Therapy, 533 Sutter Street, San Francisco, 94102, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/cheaper-than-therapy",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "unknown",
+      "venue": "cheaper-than-therapy",
+      "region": "sf",
+      "summary": "Stand-Up Comedy Show (Early) at Cheaper Than Therapy.",
+      "more": true
+    },
+    {
+      "id": "7282333a-b502-409e-bafa-9a4ac6617271",
+      "title": "Comedy at Mr. Mahjong's",
+      "start_time": "2026-12-26T04:00:00+00:00",
+      "location": "Mr. Mahjong's, 260 Kearny Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/mr-mahjongs",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "unknown",
+      "venue": "mr-mahjong",
+      "region": "sf",
+      "summary": "Comedy at Mr.",
+      "more": true
+    },
+    {
+      "id": "925e9a34-18f5-4d5c-92c3-c5aa56cc2781",
+      "title": "RuPaul's Drag Race Viewing Party at Beaux",
+      "start_time": "2026-12-26T04:00:00+00:00",
+      "location": "Beaux, 2344 Market Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/beaux",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "drag",
+        "lgbtq",
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "beaux",
+      "region": "sf",
+      "summary": "RuPaul's Drag Race Viewing Party at Beaux.",
+      "more": true
+    },
+    {
+      "id": "de03ec6a-d282-488c-b809-31b2beee25b3",
+      "title": "Live Music at Lion's Den Lounge and Bar",
+      "start_time": "2026-12-26T04:00:00+00:00",
+      "location": "Lion's Den Lounge and Bar, 57 Wentworth Place, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/lions-den-lounge-and-bar",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "music"
+      ],
+      "cost": "unknown",
+      "venue": "lions-den-bar-lounge",
+      "region": "sf",
+      "summary": "Live Music at Lion's Den Lounge and Bar.",
+      "more": true
+    },
+    {
+      "id": "e486ab71-466e-4993-af3d-2d21b8fbb5d1",
+      "title": "Karaoke Lounge at Pandora Karaoke & Bar",
+      "start_time": "2026-12-26T04:00:00+00:00",
+      "location": "Pandora Karaoke & Bar, 50 Mason Street, San Francisco, 94102, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/pandora-karaoke-bar",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "karaoke"
+      ],
+      "cost": "unknown",
+      "venue": "pandora-karaoke-bar",
+      "region": "sf",
+      "summary": "Karaoke Lounge at Pandora Karaoke & Bar.",
+      "more": true
+    },
+    {
+      "id": "156c829f-db8e-4479-958c-160ed9432886",
+      "title": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "San Francisco Magic Theater @ the Marrakech, 419 O'Farrell Street, San Francisco, 94102, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/san-francisco-magic-theater-the-marrakech",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [],
+      "cost": "unknown",
+      "venue": "san-francisco-magic-theater",
+      "region": "sf",
+      "room": "the Marrakech",
+      "summary": "San Francisco Magic Theater Live Show at San Francisco Magic Theater @ the Marrakech.",
+      "more": true
+    },
+    {
+      "id": "55f4fa3a-ffff-46a9-9814-7bde32f982e0",
+      "title": "LEISURE at Cat Club",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "Cat Club, 1190 Folsom St, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/cat-club",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night"
+      ],
+      "cost": "unknown",
+      "venue": "cat-club",
+      "region": "sf",
+      "summary": "LEISURE at Cat Club.",
+      "more": true
+    },
+    {
+      "id": "6e16fdbd-b045-4bab-a422-8071c9f23110",
+      "title": "Beauxtorious (Drag Race Afterparty) at Beaux",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "Beaux, 2344 Market Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/beaux",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "drag",
+        "club-night"
+      ],
+      "cost": "unknown",
+      "venue": "beaux",
+      "region": "sf",
+      "summary": "Beauxtorious (Drag Race Afterparty) at Beaux.",
+      "more": true
+    },
+    {
+      "id": "7e10aa67-7cd6-4e24-b454-32d18e64302c",
+      "title": "Live Music: DJs at Mr. Mahjong's",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "Mr. Mahjong's, 260 Kearny Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/mr-mahjongs",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "mr-mahjong",
+      "region": "sf",
+      "summary": "Live Music: DJs at Mr.",
+      "more": true
+    },
+    {
+      "id": "a9e37d28-9faf-437f-9a02-4e985c806bd3",
+      "title": "Live Jazz at Mr. Tipple's Recording Studio",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "Mr. Tipple's Recording Studio, 39 Fell St, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/mr-tipples-recording-studio",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "jazz"
+      ],
+      "cost": "free",
+      "venue": "mr-tipples-recording-studio",
+      "region": "sf",
+      "summary": "Live Jazz at Mr.",
+      "more": true
+    },
+    {
+      "id": "aa1603a7-3e45-4158-84f5-0aea680fdf4b",
+      "title": "Live DJ at Roxy's Nightclub at Rick & Roxy's",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "Rick & Roxy's, 2131 Lombard Street, San Francisco, 94123, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/rick-roxys",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "rick-roxys",
+      "region": "sf",
+      "summary": "Live DJ at Roxy's Nightclub at Rick & Roxy's.",
+      "more": true
+    },
+    {
+      "id": "bc715ff2-ea4d-419f-b97f-61a673420abd",
+      "title": "PUMPS at The Stud",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "The Stud, 1123 Folsom St, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-stud",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night",
+        "lgbtq"
+      ],
+      "cost": "unknown",
+      "venue": "the-stud",
+      "region": "sf",
+      "summary": "PUMPS at The Stud.",
+      "more": true
+    },
+    {
+      "id": "c09baa33-88d8-4305-9c9f-2539a8eca8dc",
+      "title": "DJ / Dancing at The Cafe",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "The Cafe, 2369 Market St, San Francisco, CA, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-cafe",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night",
+        "dance-party"
+      ],
+      "cost": "free",
+      "venue": "the-caf",
+      "region": "sf",
+      "summary": "DJ / Dancing at The Cafe.",
+      "more": true
+    },
+    {
+      "id": "ed448db5-e2e6-4d16-8706-5138ca79b111",
+      "title": "Karaoke at Silver Cloud Restaurant & Karaoke Bar",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "Silver Cloud Restaurant & Karaoke Bar, 1994 Lombard Street, San Francisco, 94123, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/silver-cloud-restaurant-karaoke-bar",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "karaoke"
+      ],
+      "cost": "free",
+      "venue": "silver-cloud-restaurant-karaoke-bar",
+      "region": "sf",
+      "summary": "Karaoke at Silver Cloud Restaurant & Karaoke Bar.",
+      "more": true
+    },
+    {
+      "id": "f71f1b13-80e3-42fa-994a-6208267a15ca",
+      "title": "Rush Hour Comedy Night at The Function SF: Comedy Club & Cocktail Lounge",
+      "start_time": "2026-12-26T05:00:00+00:00",
+      "location": "The Function SF: Comedy Club & Cocktail Lounge, 1414 Market Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-function-sf-comedy-club-cocktail-lounge",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "unknown",
+      "venue": "the-function-sf-comedy-club-cocktail-lounge",
+      "region": "sf",
+      "summary": "Rush Hour Comedy Night at The Function SF: Comedy Club & Cocktail Lounge.",
+      "more": true
+    },
+    {
       "id": "750870a8-c5be-4a8d-8074-3a18517c85bd",
       "title": "DJ Roby’s On The Catwalk @robyburgos",
       "start_time": "2026-12-26T05:30:00+00:00",
@@ -76250,6 +74903,185 @@
       "venue": "the-riptide",
       "region": "sf",
       "summary": "Electro / Ital-Disco / 80s / 90s / Indie / Mashups and more!"
+    },
+    {
+      "id": "fe897bc0-b273-45d9-9c13-fb3050be9b2e",
+      "title": "Stand-Up Comedy Show (Late) at Cheaper Than Therapy",
+      "start_time": "2026-12-26T05:45:00+00:00",
+      "location": "Cheaper Than Therapy, 533 Sutter Street, San Francisco, 94102, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/cheaper-than-therapy",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "unknown",
+      "venue": "cheaper-than-therapy",
+      "region": "sf",
+      "summary": "Stand-Up Comedy Show (Late) at Cheaper Than Therapy.",
+      "more": true
+    },
+    {
+      "id": "5a88d1a6-a6ac-4e71-8019-3eae5db94e9a",
+      "title": "Ritmo Latino at City Nights",
+      "start_time": "2026-12-26T06:00:00+00:00",
+      "location": "City Nights, 715 Harrison Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/city-nights",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "salsa",
+        "club-night",
+        "latino"
+      ],
+      "cost": "free",
+      "venue": "city-nights",
+      "region": "sf",
+      "summary": "Ritmo Latino at City Nights.",
+      "more": true
+    },
+    {
+      "id": "b608607f-a00a-480e-9d40-c2d8f9b37a42",
+      "title": "M.A.D. (Madarae After Dark) at 46 Minna",
+      "start_time": "2026-12-26T06:00:00+00:00",
+      "location": "46 Minna, 46 Minna Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/46-minna",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night",
+        "electronic",
+        "dance-party"
+      ],
+      "cost": "free",
+      "venue": "madarae",
+      "region": "sf",
+      "summary": "M.A.D. (Madarae After Dark) at 46 Minna. Fridays at 10:00 PM. Intimate nightclub; DJs spinning house, electronic, and open-format; touring artists and Bay Area favorites; dancing",
+      "more": true
+    },
+    {
+      "id": "ca48a530-8603-47c2-a54c-3cd511b03981",
+      "title": "Live DJs at Soundtrack",
+      "start_time": "2026-12-26T06:00:00+00:00",
+      "location": "Soundtrack, 3192 16th Street, San Francisco, 94103, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/soundtrack",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night",
+        "hiphop-rnb",
+        "electronic"
+      ],
+      "cost": "free",
+      "venue": "soundtrack",
+      "region": "sf",
+      "summary": "Live DJs at Soundtrack.",
+      "more": true
+    },
+    {
+      "id": "fc63e75a-eae2-4000-b336-72c76df42f7f",
+      "title": "Friday Night at Temple Nightclub San Francisco",
+      "start_time": "2026-12-26T06:00:00+00:00",
+      "location": "Temple Nightclub San Francisco, 540 Howard Street, San Francisco, 94105, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/temple-nightclub-san-francisco",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night"
+      ],
+      "cost": "unknown",
+      "venue": "temple-nightclub-san-francisco",
+      "region": "sf",
+      "summary": "Friday Night at Temple Nightclub San Francisco.",
+      "more": true
+    },
+    {
+      "id": "87e180ab-0e08-48dc-bdf4-3126ca932442",
+      "title": "Friday Night Mic - $10 Late Night Laughs at The Function SF: Comedy Club & Cocktail Lounge",
+      "start_time": "2026-12-26T06:30:00+00:00",
+      "location": "The Function SF: Comedy Club & Cocktail Lounge, 1414 Market Street, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/the-function-sf-comedy-club-cocktail-lounge",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "comedy"
+      ],
+      "cost": "paid",
+      "venue": "the-function-sf-comedy-club-cocktail-lounge",
+      "region": "sf",
+      "summary": "Friday Night Mic - $10 Late Night Laughs at The Function SF: Comedy Club & Cocktail Lounge.",
+      "more": true
+    },
+    {
+      "id": "77f52bf6-3926-4a46-ac5b-924a05cee80f",
+      "title": "Live DJ at Lion's Den Lounge and Bar",
+      "start_time": "2026-12-26T07:00:00+00:00",
+      "location": "Lion's Den Lounge and Bar, 57 Wentworth Place, San Francisco, CA",
+      "url": "https://www.sfbarguide.com/bar/lions-den-lounge-and-bar",
+      "image_url": null,
+      "sources": [
+        "SF Bar Guide"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "club-night"
+      ],
+      "cost": "free",
+      "venue": "lions-den-bar-lounge",
+      "region": "sf",
+      "summary": "Live DJ at Lion's Den Lounge and Bar.",
+      "more": true
     },
     {
       "id": "9b526d5b-1219-4d92-9562-03dce7a7c9e4",
@@ -77014,6 +75846,30 @@
       "venue": "biscuits-blues",
       "region": "sf",
       "summary": "Live at Biscuits and Blues At Last!",
+      "more": true
+    },
+    {
+      "id": "c7b8400a-6caf-459b-b978-e23619ee436f",
+      "title": "Fillmore Slim",
+      "start_time": "2026-12-27T02:30:00+00:00",
+      "location": "Biscuits & Blues, 401 Mason St, San Francisco, CA 94102",
+      "url": "https://www.biscuitsandblues.com/find-a-show/20261226fillmoreslim",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/6689c36c4afcd30b4b37d2bb/1791348836177-KRP0EJ070K9VQJ0WXTED/fillmore-slim.jpg",
+      "sources": [
+        "Biscuits & Blues"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "blues"
+      ],
+      "cost": "paid",
+      "venue": "biscuits-blues",
+      "region": "sf",
+      "summary": "Live at Biscuits and Blues Fillmore Slim Dinner, drinks, 100-seat room Early show 6:30 PM Doors 5:15 PM Late show 9:00 PM Doors 8:30 PM From $33.77 incl. fees · goes up on show",
       "more": true
     },
     {
@@ -79855,6 +78711,32 @@
       "venue": "fox-oakland-theater",
       "region": "eastbay",
       "summary": "Two Nights!",
+      "more": true
+    },
+    {
+      "id": "7ec45214-4afd-4f8f-8079-da35c473275b",
+      "title": "wine & whine",
+      "start_time": "2026-12-31T04:00:00+00:00",
+      "location": "Frenchie Wine Bar, 1007 Guerrero St, San Francisco, CA 94110",
+      "url": "https://partiful.com/e/dNrqC5BY2bKv6g6hBlz6",
+      "image_url": "https://assets.partiful.com/posters/wine-hand",
+      "sources": [
+        "Partiful"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ],
+      "topics": [
+        "comedy",
+        "wine"
+      ],
+      "cost": "unknown",
+      "venue": "frenchie-wine-bar",
+      "region": "sf",
+      "summary": "Sip on some expired grape juice & savor some tasty jokes from local Bay Area comedians!",
       "more": true
     },
     {
@@ -102666,6 +101548,28 @@
       "more": true
     },
     {
+      "id": "26f15b57-1aae-445e-8ba2-ed96f18a03cd",
+      "title": "Closed For Private Event",
+      "start_time": "2027-01-31T01:00:00+00:00",
+      "location": "The Dawn Club, San Francisco",
+      "url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-9y9ly-m76lb-tmtys",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704895382-YCS0S9ENZD40XIWCTED7/230527-WJA-DawnClub-043.jpg",
+      "sources": [
+        "The Dawn Club"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "jazz"
+      ],
+      "cost": "unknown",
+      "venue": "dawn-club",
+      "region": "sf"
+    },
+    {
       "id": "d827b6a0-a8fd-4476-b5c1-47e675d7ad35",
       "title": "O69 BINGO! By the fireplace",
       "start_time": "2027-01-31T02:00:00+00:00",
@@ -112578,6 +111482,29 @@
       "cost": "unknown",
       "venue": "august-hall",
       "region": "sf"
+    },
+    {
+      "id": "98a4b257-364b-44cc-bb83-69648978faa4",
+      "title": "@ (Presented by Throwin' Bo's)",
+      "start_time": "2027-02-24T04:00:00+00:00",
+      "location": "Great Star Theater, 636 Jackson St, San Francisco, CA 94133",
+      "url": "/presented-by-throwin-bo-s/web",
+      "image_url": "https://www.greatstartheater.org/shows/presented-by-throwin-bos-2027.jpg",
+      "sources": [
+        "Great Star Theater"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "music"
+      ],
+      "cost": "unknown",
+      "venue": "great-star-theater",
+      "region": "sf",
+      "summary": "February 23, 2027 · Throwin' Bo's presents a live concert featuring @, with Wendy Eisenberg joining the bill for an evening of music at the Great Star Theater."
     },
     {
       "id": "b6e2acdf-4108-4495-9906-99966a0f0dc4",
@@ -156751,6 +155678,61 @@
       "venue": "berkeley-yoga-center",
       "region": "eastbay",
       "summary": "Nested Micro is an intentional space for Micro Fusion Dancers.",
+      "more": true
+    },
+    {
+      "id": "8f61c92b-991c-46af-8f50-2fbaf49705f3",
+      "title": "Lakeview Chess Club",
+      "start_time": "2027-11-27T20:00:00+00:00",
+      "location": "Oakland Public Library Lakeview Branch, 550 El Embarcadero, Oakland, CA 94610",
+      "url": "https://oaklandlibrary.bibliocommons.com/events/6af374ea15292a005cfb874c",
+      "image_url": "https://oaklandlibrary.bibliocommons.com/events/uploads/images/full/a2051864a288bbc17603b58550258a58/ChessClub(760x230px)(1).png",
+      "sources": [
+        "Oakland Public Library"
+      ],
+      "types": [
+        [
+          "social",
+          "games-hobby"
+        ]
+      ],
+      "topics": [
+        "games"
+      ],
+      "cost": "free",
+      "venue": "opl-lakeview-branch",
+      "region": "eastbay",
+      "summary": "Have you ever wanted to learn how to play chess?",
+      "more": true
+    },
+    {
+      "id": "10e78e0c-7cbc-419e-9f38-7364bf76e45b",
+      "title": "The Music of the Word/ La Palabra Musical",
+      "start_time": "2027-11-27T23:00:00+00:00",
+      "location": "Oakland Public Library Fruitvale Branch, 3301 East 12th Street, Oakland, CA 94601",
+      "url": "https://oaklandlibrary.bibliocommons.com/events/69c56976db57df044297954b",
+      "image_url": "https://oaklandlibrary.bibliocommons.com/events/uploads/images/full/d5be04a2f250f15b7482f85417bd7901/TheMusicoftheWordLaPalabraMusicalWeb(760x230px)(1).png",
+      "sources": [
+        "Oakland Public Library"
+      ],
+      "types": [
+        [
+          "social"
+        ],
+        [
+          "performance"
+        ]
+      ],
+      "topics": [
+        "poetry",
+        "spoken-word",
+        "music",
+        "latino"
+      ],
+      "cost": "free",
+      "venue": "opl-fruitvale-branch",
+      "region": "eastbay",
+      "summary": "Join us the 4th Saturday of every Month for THE MUSIC OF THE WORD / (LA PALABRA MUSICAL) in English, Spanish, Spanglish y Lo Que Sea and on ZOOM hosted by Avotcja.",
       "more": true
     }
   ]
