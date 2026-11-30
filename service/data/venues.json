@@ -4382,6 +4382,28 @@
       "region": "sf",
       "status": "auto"
     },
+    "endgames-improv": {
+      "added": "2026-11-30",
+      "address": "2965 Mission Street, San Francisco, CA 94110",
+      "evidence": [
+        "map: Endgames Improv in San Francisco County (building, node/11806415048)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.749679,
+      "lng": -122.418032,
+      "name": "Endgames Improv",
+      "osm": "node/11806415048",
+      "possible_duplicates": [
+        "sin-miedo-gallery",
+        "et-al-gallery-and-bookshop",
+        "2831-mission-st"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "environmental-volunteers-ecocenter": {
       "added": "2026-10-17",
       "address": "2560 Embarcadero Road, Palo Alto, CA 94303",
@@ -10802,6 +10824,25 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "tato": {
+      "added": "2026-11-30",
+      "address": "4608 3rd Street, San Francisco, CA 94124, San Francisco, CA, San Francisco, CA",
+      "evidence": [
+        "map: 4606;4608 in San Francisco County (building, way/288835527)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.736326,
+      "lng": -122.390525,
+      "name": "Tato",
+      "osm": "way/288835527",
+      "possible_duplicates": [
+        "bayview-opera-house-ruth-williams-memorial-theatre"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "teeth": {
       "added": "2026-10-02",
