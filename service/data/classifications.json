@@ -142,6 +142,27 @@
         ]
       ]
     },
+    "4-Star Theater\u001fBabe (plus SF Public Library Story-time)": {
+      "classified_at": "2026-12-02T08:21:07.385530+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "4-Star Theater",
+      "taxonomy_version": 2,
+      "title": "Babe (plus SF Public Library Story-time)",
+      "topics": [
+        "film",
+        "family-kids",
+        "books-authors"
+      ],
+      "types": [
+        [
+          "screening"
+        ],
+        [
+          "social"
+        ]
+      ]
+    },
     "4-Star Theater\u001fBegotten (New Restoration - Presented by TRASH & TREASURES)": {
       "classified_at": "2026-10-29T17:09:35.119347+00:00",
       "cost": "paid",
@@ -708,6 +729,23 @@
         ]
       ]
     },
+    "4-Star Theater\u001fHoliday Stop-motion Animations": {
+      "classified_at": "2026-12-02T08:21:07.402840+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "4-Star Theater",
+      "taxonomy_version": 2,
+      "title": "Holiday Stop-motion Animations",
+      "topics": [
+        "film",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
     "4-Star Theater\u001fHouse": {
       "classified_at": "2026-10-04T15:33:51.407345+00:00",
       "cost": "unknown",
@@ -751,6 +789,23 @@
       "source": "4-Star Theater",
       "taxonomy_version": 2,
       "title": "It's the Great Pumpkin Charlie Brown!",
+      "topics": [
+        "film",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
+    "4-Star Theater\u001fKPop Demon Hunters": {
+      "classified_at": "2026-12-02T08:21:07.423228+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "4-Star Theater",
+      "taxonomy_version": 2,
+      "title": "KPop Demon Hunters",
       "topics": [
         "film",
         "family-kids"
@@ -887,6 +942,23 @@
       "taxonomy_version": 2,
       "title": "LIVE MUSIC: Dagmar Zuniga (Presented by THROWIN' BO'S)",
       "topics": [
+        "music"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "4-Star Theater\u001fLIVE MUSIC: Dead Set 805 (NYE Party!)": {
+      "classified_at": "2026-12-02T08:21:07.412534+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "4-Star Theater",
+      "taxonomy_version": 2,
+      "title": "LIVE MUSIC: Dead Set 805 (NYE Party!)",
+      "topics": [
+        "rock-indie",
         "music"
       ],
       "types": [
@@ -1928,6 +2000,23 @@
       "source": "4-Star Theater",
       "taxonomy_version": 2,
       "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "topics": [
+        "film",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
+    "4-Star Theater\u001fWinter Wonderland Cartoons": {
+      "classified_at": "2026-12-02T08:21:07.360037+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "4-Star Theater",
+      "taxonomy_version": 2,
+      "title": "Winter Wonderland Cartoons",
       "topics": [
         "film",
         "family-kids"
@@ -3897,6 +3986,22 @@
         ]
       ]
     },
+    "August Hall\u001fForrest Nolan": {
+      "classified_at": "2026-12-02T08:21:21.981870+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "August Hall",
+      "taxonomy_version": 2,
+      "title": "Forrest Nolan",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "August Hall\u001fFrench Police": {
       "classified_at": "2026-10-07T20:58:41.174684+00:00",
       "cost": "unknown",
@@ -4741,6 +4846,22 @@
       "source": "August Hall",
       "taxonomy_version": 2,
       "title": "Vessbroz",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "August Hall\u001fYoke Lore - Kisses + Fists Tour": {
+      "classified_at": "2026-12-02T08:21:28.267622+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "August Hall",
+      "taxonomy_version": 2,
+      "title": "Yoke Lore - Kisses + Fists Tour",
       "topics": [
         "rock-indie"
       ],
@@ -5766,6 +5887,22 @@
       "source": "Balboa Theatre",
       "taxonomy_version": 2,
       "title": "Balboa Halloween Mystery Marathon",
+      "topics": [
+        "film"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
+    "Balboa Theatre\u001fBatman Returns": {
+      "classified_at": "2026-12-02T08:21:06.810413+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Balboa Theatre",
+      "taxonomy_version": 2,
+      "title": "Batman Returns",
       "topics": [
         "film"
       ],
@@ -7049,6 +7186,22 @@
       "source": "Balboa Theatre",
       "taxonomy_version": 2,
       "title": "Werwulf",
+      "topics": [
+        "film"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
+    "Balboa Theatre\u001fWhen Harry Met Sally": {
+      "classified_at": "2026-12-02T08:21:07.326124+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Balboa Theatre",
+      "taxonomy_version": 2,
+      "title": "When Harry Met Sally",
       "topics": [
         "film"
       ],
@@ -8408,6 +8561,22 @@
         ]
       ]
     },
+    "Bimbo's 365 Club\u001fNish Kumar: Angry Humor From a Really Nice Guy": {
+      "classified_at": "2026-12-02T08:21:15.924480+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Bimbo's 365 Club",
+      "taxonomy_version": 2,
+      "title": "Nish Kumar: Angry Humor From a Really Nice Guy",
+      "topics": [
+        "comedy"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Bimbo's 365 Club\u001fPokey LaFarge": {
       "classified_at": "2026-10-07T20:58:24.939713+00:00",
       "cost": "unknown",
@@ -8433,6 +8602,22 @@
       "title": "Shaun Cassidy - UNWRAPPED: Songs & Stories For The Holidays",
       "topics": [
         "music"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Bimbo's 365 Club\u001fSnail Mail": {
+      "classified_at": "2026-12-02T08:21:18.597563+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Bimbo's 365 Club",
+      "taxonomy_version": 2,
+      "title": "Snail Mail",
+      "topics": [
+        "rock-indie"
       ],
       "types": [
         [
@@ -10836,6 +11021,23 @@
       "title": "EJ Mathews",
       "topics": [
         "blues"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Biscuits & Blues\u001fEarl Thomas": {
+      "classified_at": "2026-12-02T08:21:08.621768+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Biscuits & Blues",
+      "taxonomy_version": 2,
+      "title": "Earl Thomas",
+      "topics": [
+        "blues",
+        "soul-funk"
       ],
       "types": [
         [
@@ -16074,6 +16276,23 @@
         ]
       ]
     },
+    "Books Inc.\u001fGREGG HURWITZ: Last Man Standing": {
+      "classified_at": "2026-12-02T08:21:08.657377+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Books Inc.",
+      "taxonomy_version": 2,
+      "title": "GREGG HURWITZ: Last Man Standing",
+      "topics": [
+        "books-authors"
+      ],
+      "types": [
+        [
+          "talk",
+          "reading"
+        ]
+      ]
+    },
     "Books Inc.\u001fHAPPY BOOKERS BOOK CLUB: THE EYES ARE THE BEST PART": {
       "classified_at": "2026-10-03T05:08:17.176526+00:00",
       "cost": "unknown",
@@ -20269,6 +20488,24 @@
         "books-authors",
         "fiction",
         "writing"
+      ],
+      "types": [
+        [
+          "talk",
+          "conversation"
+        ]
+      ]
+    },
+    "Clio's Books\u001fBrittany Newell at Clio's": {
+      "classified_at": "2026-12-02T08:21:08.605240+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Clio's Books",
+      "taxonomy_version": 2,
+      "title": "Brittany Newell at Clio's",
+      "topics": [
+        "fiction",
+        "books-authors"
       ],
       "types": [
         [
@@ -25416,6 +25653,25 @@
         ]
       ]
     },
+    "El Rio\u001fHappy Hour with DJ NOSILENCE (Free)": {
+      "classified_at": "2026-12-02T08:21:08.027746+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "El Rio",
+      "taxonomy_version": 2,
+      "title": "Happy Hour with DJ NOSILENCE (Free)",
+      "topics": [
+        "club-night",
+        "lgbtq",
+        "latino"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ]
+    },
     "El Rio\u001fHappy Hour with DJ NoSilence (FREE)": {
       "classified_at": "2026-10-03T04:59:04.349726+00:00",
       "cost": "free",
@@ -27212,6 +27468,24 @@
       "source": "F8",
       "taxonomy_version": 2,
       "title": "program audio: PAURRO b2b Debit b2b erika",
+      "topics": [
+        "club-night",
+        "electronic"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ]
+      ]
+    },
+    "F8\u001fprogram audio: RITCHRD b2b SAMMI": {
+      "classified_at": "2026-12-02T08:21:25.765558+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "F8",
+      "taxonomy_version": 2,
+      "title": "program audio: RITCHRD b2b SAMMI",
       "topics": [
         "club-night",
         "electronic"
@@ -29297,6 +29571,22 @@
         ]
       ]
     },
+    "Frontier Tower\u001fMerry Shipmas · San Francisco": {
+      "classified_at": "2026-12-02T08:21:13.524544+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Frontier Tower",
+      "taxonomy_version": 2,
+      "title": "Merry Shipmas · San Francisco",
+      "topics": [
+        "tech"
+      ],
+      "types": [
+        [
+          "workshop"
+        ]
+      ]
+    },
     "Frontier Tower\u001fNeurotech Startup Village (Part 2) - Members Only": {
       "classified_at": "2026-10-03T05:15:52.538695+00:00",
       "cost": "unknown",
@@ -29645,6 +29935,24 @@
         ]
       ]
     },
+    "Frontier Tower\u001fTownhall - V2": {
+      "classified_at": "2026-12-02T08:21:33.248343+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Frontier Tower",
+      "taxonomy_version": 2,
+      "title": "Townhall - V2",
+      "topics": [
+        "tech",
+        "business"
+      ],
+      "types": [
+        [
+          "talk",
+          "panel"
+        ]
+      ]
+    },
     "Frontier Tower\u001fVenture.Community x Frontier Residency - Open Registration": {
       "classified_at": "2026-10-06T17:02:01.330597+00:00",
       "cost": "free",
@@ -29824,6 +30132,23 @@
       "source": "Frontier Tower",
       "taxonomy_version": 2,
       "title": "Weekly Accountabili-tea Circle: Reflection & Planning #42 - Members Only",
+      "topics": [
+        "wellness"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ]
+    },
+    "Frontier Tower\u001fWeekly Accountabili-tea Circle: Reflection & Planning #44": {
+      "classified_at": "2026-12-02T08:21:08.684459+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Frontier Tower",
+      "taxonomy_version": 2,
+      "title": "Weekly Accountabili-tea Circle: Reflection & Planning #44",
       "topics": [
         "wellness"
       ],
@@ -30678,6 +31003,22 @@
       "title": "Early Show: Joel Kim Booster & Friends",
       "topics": [
         "comedy"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Great American Music Hall\u001fEartheater": {
+      "classified_at": "2026-12-02T08:21:04.962813+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Great American Music Hall",
+      "taxonomy_version": 2,
+      "title": "Eartheater",
+      "topics": [
+        "rock-indie"
       ],
       "types": [
         [
@@ -33330,6 +33671,24 @@
         ]
       ]
     },
+    "Herbst / Davies (SF War Memorial)\u001fA NUTCRACKER DREAM: BRAVO BASH": {
+      "classified_at": "2026-12-02T08:21:06.215914+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "A NUTCRACKER DREAM: BRAVO BASH",
+      "topics": [
+        "dance",
+        "family-kids",
+        "classical"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Herbst / Davies (SF War Memorial)\u001fALL SAN FRANCISCO CONCERT": {
       "classified_at": "2026-09-23T19:55:56.194717+00:00",
       "cost": "free",
@@ -33446,6 +33805,23 @@
         ]
       ]
     },
+    "Herbst / Davies (SF War Memorial)\u001fCONCERT WITH JIEBING CHEN": {
+      "classified_at": "2026-12-02T08:21:06.738273+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "CONCERT WITH JIEBING CHEN",
+      "topics": [
+        "classical",
+        "world-music"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Herbst / Davies (SF War Memorial)\u001fDOCTOR ATOMIC AND MENDELSSOHN VIOLIN CONCERTO": {
       "classified_at": "2026-10-03T05:16:20.819180+00:00",
       "cost": "paid",
@@ -33471,6 +33847,23 @@
       "title": "DVOŘÁK SYMPHONY NO. 8",
       "topics": [
         "classical"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Herbst / Davies (SF War Memorial)\u001fELF—IN CONCERT": {
+      "classified_at": "2026-12-02T08:21:06.784129+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "ELF—IN CONCERT",
+      "topics": [
+        "classical",
+        "family-kids"
       ],
       "types": [
         [
@@ -33529,6 +33922,39 @@
         [
           "social",
           "mixer-meetup"
+        ]
+      ]
+    },
+    "Herbst / Davies (SF War Memorial)\u001fFORMIDABLE! AZNAVOUR": {
+      "classified_at": "2026-12-02T08:21:05.007530+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "FORMIDABLE! AZNAVOUR",
+      "topics": [
+        "music",
+        "theater"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Herbst / Davies (SF War Memorial)\u001fGOLDEN CLASSICAL MUSIC AWARDS": {
+      "classified_at": "2026-12-02T08:21:06.226325+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "GOLDEN CLASSICAL MUSIC AWARDS",
+      "topics": [
+        "classical"
+      ],
+      "types": [
+        [
+          "performance"
         ]
       ]
     },
@@ -33650,6 +34076,24 @@
         ]
       ]
     },
+    "Herbst / Davies (SF War Memorial)\u001fLOST LANDSCAPES 02026 - THE 21st YEAR": {
+      "classified_at": "2026-12-02T08:21:06.187861+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "LOST LANDSCAPES 02026 - THE 21st YEAR",
+      "topics": [
+        "history",
+        "architecture"
+      ],
+      "types": [
+        [
+          "talk",
+          "lecture"
+        ]
+      ]
+    },
     "Herbst / Davies (SF War Memorial)\u001fLUDOVICO EINAUDI: SOLO PIANO": {
       "classified_at": "2026-10-03T05:16:08.791756+00:00",
       "cost": "paid",
@@ -33699,6 +34143,40 @@
         ]
       ]
     },
+    "Herbst / Davies (SF War Memorial)\u001fNUTCRACKER": {
+      "classified_at": "2026-12-02T08:21:06.193822+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "NUTCRACKER",
+      "topics": [
+        "dance",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Herbst / Davies (SF War Memorial)\u001fNUTCRACKER - SENSORY FRIENDLY PERFORMANCE": {
+      "classified_at": "2026-12-02T08:21:06.780763+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "NUTCRACKER - SENSORY FRIENDLY PERFORMANCE",
+      "topics": [
+        "dance",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Herbst / Davies (SF War Memorial)\u001fOPEN REHEARSAL DOCTOR ATOMIC AND MENDELSSOHN VIOLIN CONCERTO": {
       "classified_at": "2026-10-03T05:16:27.981846+00:00",
       "cost": "free",
@@ -33724,6 +34202,23 @@
       "title": "OPENING GALA WITH HILARY HAHN",
       "topics": [
         "classical"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Herbst / Davies (SF War Memorial)\u001fPETER & THE WOLF": {
+      "classified_at": "2026-12-02T08:21:12.371587+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "PETER & THE WOLF",
+      "topics": [
+        "classical",
+        "family-kids"
       ],
       "types": [
         [
@@ -33780,6 +34275,22 @@
         ]
       ]
     },
+    "Herbst / Davies (SF War Memorial)\u001fRISING STARS, A NEW YEAR'S CELEBRATION": {
+      "classified_at": "2026-12-02T08:21:06.756137+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "RISING STARS, A NEW YEAR'S CELEBRATION",
+      "topics": [
+        "classical"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Herbst / Davies (SF War Memorial)\u001fSAN FRANCISCO SYMPHONY YOUTH ORCHESTRA": {
       "classified_at": "2026-11-01T17:01:38.905328+00:00",
       "cost": "unknown",
@@ -33789,6 +34300,22 @@
       "title": "SAN FRANCISCO SYMPHONY YOUTH ORCHESTRA",
       "topics": [
         "classical"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Herbst / Davies (SF War Memorial)\u001fSHEN YUN PERFORMING ARTS": {
+      "classified_at": "2026-12-02T08:21:06.843758+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Herbst / Davies (SF War Memorial)",
+      "taxonomy_version": 2,
+      "title": "SHEN YUN PERFORMING ARTS",
+      "topics": [
+        "dance"
       ],
       "types": [
         [
@@ -38526,6 +39053,24 @@
         ]
       ]
     },
+    "Mechanics' Institute\u001fBerkeley Rep Docent Talk: Covenant": {
+      "classified_at": "2026-12-02T08:21:37.914472+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Berkeley Rep Docent Talk: Covenant",
+      "topics": [
+        "theater",
+        "education"
+      ],
+      "types": [
+        [
+          "talk",
+          "lecture"
+        ]
+      ]
+    },
     "Mechanics' Institute\u001fBerkeley Rep Docent Talk: Liberation": {
       "classified_at": "2026-11-01T17:01:57.672092+00:00",
       "cost": "free",
@@ -38695,6 +39240,21 @@
       "source": "Mechanics' Institute",
       "taxonomy_version": 2,
       "title": "Chess Lecture from IM Ladia Jirasek",
+      "topics": [],
+      "types": [
+        [
+          "talk",
+          "lecture"
+        ]
+      ]
+    },
+    "Mechanics' Institute\u001fChess Lecture from NM Sebby Suarez": {
+      "classified_at": "2026-12-02T08:21:20.489621+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Chess Lecture from NM Sebby Suarez",
       "topics": [],
       "types": [
         [
@@ -38901,6 +39461,22 @@
         ]
       ]
     },
+    "Mechanics' Institute\u001fHow to Research Like a Librarian": {
+      "classified_at": "2026-12-02T08:21:12.803065+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "How to Research Like a Librarian",
+      "topics": [
+        "education"
+      ],
+      "types": [
+        [
+          "workshop"
+        ]
+      ]
+    },
     "Mechanics' Institute\u001fHow to Use AI Safely": {
       "classified_at": "2026-11-02T20:36:15.726354+00:00",
       "cost": "unknown",
@@ -38967,6 +39543,56 @@
         ]
       ]
     },
+    "Mechanics' Institute\u001fLit Lounge (OFF-SITE EVENT)": {
+      "classified_at": "2026-12-02T08:21:11.137718+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Lit Lounge (OFF-SITE EVENT)",
+      "topics": [
+        "books-authors",
+        "spoken-word"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ]
+    },
+    "Mechanics' Institute\u001fMechanics' 1-Day Open Swiss Dec 19 - Limited Capacity": {
+      "classified_at": "2026-12-02T08:21:14.744083+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Mechanics' 1-Day Open Swiss Dec 19 - Limited Capacity",
+      "topics": [
+        "games"
+      ],
+      "types": [
+        [
+          "social",
+          "games-hobby"
+        ]
+      ]
+    },
+    "Mechanics' Institute\u001fMechanics' Institute Members Holiday Gathering": {
+      "classified_at": "2026-12-02T08:21:23.423643+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Mechanics' Institute Members Holiday Gathering",
+      "topics": [],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ]
+    },
     "Mechanics' Institute\u001fMovies at Mechanics' Presents Baby Face (1933)": {
       "classified_at": "2026-11-01T17:01:47.273419+00:00",
       "cost": "unknown",
@@ -39006,6 +39632,22 @@
       "source": "Mechanics' Institute",
       "taxonomy_version": 2,
       "title": "Movies at Mechanics' Presents Ladies They Talk About (1933)",
+      "topics": [
+        "film"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
+    "Mechanics' Institute\u001fMovies at Mechanics' Presents the December Finale: Remember the Night (1940)": {
+      "classified_at": "2026-12-02T08:21:12.173445+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Movies at Mechanics' Presents the December Finale: Remember the Night (1940)",
       "topics": [
         "film"
       ],
@@ -39127,6 +39769,23 @@
         [
           "talk",
           "lecture"
+        ]
+      ]
+    },
+    "Mechanics' Institute\u001fPuzzle Swap at the Pop-Up Library": {
+      "classified_at": "2026-12-02T08:21:17.259385+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Mechanics' Institute",
+      "taxonomy_version": 2,
+      "title": "Puzzle Swap at the Pop-Up Library",
+      "topics": [
+        "games"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
         ]
       ]
     },
@@ -44035,6 +44694,22 @@
         ]
       ]
     },
+    "Oakland Public Library\u001fChair Yoga series at Dimond Branch": {
+      "classified_at": "2026-12-02T08:21:34.979182+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Oakland Public Library",
+      "taxonomy_version": 2,
+      "title": "Chair Yoga series at Dimond Branch",
+      "topics": [
+        "wellness"
+      ],
+      "types": [
+        [
+          "workshop"
+        ]
+      ]
+    },
     "Oakland Public Library\u001fClean Slate & Expungement Information Session": {
       "classified_at": "2026-10-08T01:12:17.393694+00:00",
       "cost": "free",
@@ -45470,6 +46145,22 @@
         ]
       ]
     },
+    "Oakland Public Library\u001fNEW: Stagebridge Presents: Tell (or Discover) Your Story!": {
+      "classified_at": "2026-12-02T08:21:24.110090+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Oakland Public Library",
+      "taxonomy_version": 2,
+      "title": "NEW: Stagebridge Presents: Tell (or Discover) Your Story!",
+      "topics": [
+        "spoken-word"
+      ],
+      "types": [
+        [
+          "workshop"
+        ]
+      ]
+    },
     "Oakland Public Library\u001fNeedlework Circle": {
       "classified_at": "2026-10-08T01:10:46.900604+00:00",
       "cost": "free",
@@ -45753,6 +46444,23 @@
         ]
       ]
     },
+    "Oakland Public Library\u001fSaturday Jazz Concert": {
+      "classified_at": "2026-12-02T08:21:36.976375+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Oakland Public Library",
+      "taxonomy_version": 2,
+      "title": "Saturday Jazz Concert",
+      "topics": [
+        "jazz",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Oakland Public Library\u001fScreen Printing with Chris Granillo": {
       "classified_at": "2026-10-08T01:10:44.737779+00:00",
       "cost": "free",
@@ -45817,6 +46525,22 @@
         [
           "social",
           "language-exchange"
+        ]
+      ]
+    },
+    "Oakland Public Library\u001fStagebridge Presents: Tell (or Discover) Your Story!": {
+      "classified_at": "2026-12-02T08:21:34.257646+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Oakland Public Library",
+      "taxonomy_version": 2,
+      "title": "Stagebridge Presents: Tell (or Discover) Your Story!",
+      "topics": [
+        "spoken-word"
+      ],
+      "types": [
+        [
+          "workshop"
         ]
       ]
     },
@@ -46713,6 +47437,23 @@
         ]
       ]
     },
+    "Oakland Public Library\u001f黑膠唱片・音樂時光：聆聽體驗  Vinyl & Vibes: A Listening Room Experience": {
+      "classified_at": "2026-12-02T08:21:30.783208+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Oakland Public Library",
+      "taxonomy_version": 2,
+      "title": "黑膠唱片・音樂時光：聆聽體驗  Vinyl & Vibes: A Listening Room Experience",
+      "topics": [
+        "music"
+      ],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ]
+    },
     "Oakland Theater Project\u001f2026 Fall Fellowship Showcase": {
       "classified_at": "2026-11-23T22:21:29.116602+00:00",
       "cost": "free",
@@ -47042,6 +47783,23 @@
         [
           "social",
           "food-drink"
+        ]
+      ]
+    },
+    "Oakland United Beerworks\u001fPints and Puzzles": {
+      "classified_at": "2026-12-02T08:21:30.006086+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Oakland United Beerworks",
+      "taxonomy_version": 2,
+      "title": "Pints and Puzzles",
+      "topics": [
+        "games"
+      ],
+      "types": [
+        [
+          "social",
+          "games-hobby"
         ]
       ]
     },
@@ -51202,6 +51960,23 @@
         ]
       ]
     },
+    "Partiful\u001fFrost Children | Live @ Castro Theatre, San Francisco": {
+      "classified_at": "2026-12-02T08:21:08.023022+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Partiful",
+      "taxonomy_version": 2,
+      "title": "Frost Children | Live @ Castro Theatre, San Francisco",
+      "topics": [
+        "electronic",
+        "hiphop-rnb"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Partiful\u001fGUINNESS TOUR 2026": {
       "classified_at": "2026-11-06T17:52:06.403166+00:00",
       "cost": "unknown",
@@ -52094,6 +52869,23 @@
         [
           "social",
           "food-drink"
+        ]
+      ]
+    },
+    "Partiful\u001fIllenium | Live @ Bill Graham Civic Auditorium, San Francisco": {
+      "classified_at": "2026-12-02T08:21:07.943404+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Partiful",
+      "taxonomy_version": 2,
+      "title": "Illenium | Live @ Bill Graham Civic Auditorium, San Francisco",
+      "topics": [
+        "electronic",
+        "pop"
+      ],
+      "types": [
+        [
+          "performance"
         ]
       ]
     },
@@ -54499,6 +55291,21 @@
       "source": "Partiful",
       "taxonomy_version": 2,
       "title": "Pitch SFGATE a news story @ Marina Green Triangle",
+      "topics": [],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ]
+    },
+    "Partiful\u001fPitch-a-Friend Tea House Mixer": {
+      "classified_at": "2026-12-02T08:21:08.781124+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Partiful",
+      "taxonomy_version": 2,
+      "title": "Pitch-a-Friend Tea House Mixer",
       "topics": [],
       "types": [
         [
@@ -57251,6 +58058,22 @@
         ]
       ]
     },
+    "Partiful\u001fZingara | Live @ The Midway, San Francisco": {
+      "classified_at": "2026-12-02T08:21:08.572191+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Partiful",
+      "taxonomy_version": 2,
+      "title": "Zingara | Live @ The Midway, San Francisco",
+      "topics": [
+        "electronic"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "Partiful\u001fZip x SŌHN  |  Fuel your flow pop-up": {
       "classified_at": "2026-11-25T20:12:47.130567+00:00",
       "cost": "free",
@@ -59221,6 +60044,23 @@
       "source": "Presidio Theatre",
       "taxonomy_version": 2,
       "title": "Lúnasa",
+      "topics": [
+        "folk-americana",
+        "world-music"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "Presidio Theatre\u001fLúnasa featuring special guest Daoirí Farrell": {
+      "classified_at": "2026-12-02T08:21:06.149429+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Presidio Theatre",
+      "taxonomy_version": 2,
+      "title": "Lúnasa featuring special guest Daoirí Farrell",
       "topics": [
         "folk-americana",
         "world-music"
@@ -63227,6 +64067,23 @@
         ]
       ]
     },
+    "Roxie Theater\u001fThe Muppet Christmas Carol": {
+      "classified_at": "2026-12-02T08:21:26.848910+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "Roxie Theater",
+      "taxonomy_version": 2,
+      "title": "The Muppet Christmas Carol",
+      "topics": [
+        "film",
+        "family-kids"
+      ],
+      "types": [
+        [
+          "screening"
+        ]
+      ]
+    },
     "Roxie Theater\u001fThe Princess Diaries": {
       "classified_at": "2026-11-24T20:52:20.054039+00:00",
       "cost": "unknown",
@@ -63764,6 +64621,22 @@
           "social",
           "party-club"
         ],
+        [
+          "performance"
+        ]
+      ]
+    },
+    "SF Bar Guide\u001fAdam Mamawala Live at The Faight at The Faight Collective": {
+      "classified_at": "2026-12-02T08:21:07.417510+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "SF Bar Guide",
+      "taxonomy_version": 2,
+      "title": "Adam Mamawala Live at The Faight at The Faight Collective",
+      "topics": [
+        "comedy"
+      ],
+      "types": [
         [
           "performance"
         ]
@@ -65076,6 +65949,23 @@
         [
           "social",
           "games-hobby"
+        ]
+      ]
+    },
+    "SF Bar Guide\u001fGaram Masala Comedy Dating Show: Cuffing Season Coming to SF at The Faight Collective": {
+      "classified_at": "2026-12-02T08:21:07.974567+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "SF Bar Guide",
+      "taxonomy_version": 2,
+      "title": "Garam Masala Comedy Dating Show: Cuffing Season Coming to SF at The Faight Collective",
+      "topics": [
+        "comedy",
+        "asian-american"
+      ],
+      "types": [
+        [
+          "performance"
         ]
       ]
     },
@@ -66571,6 +67461,24 @@
         [
           "social",
           "mixer-meetup"
+        ]
+      ]
+    },
+    "SF Bar Guide\u001fNatural Orbit Sound System with Tide Swing at The Faight Collective": {
+      "classified_at": "2026-12-02T08:21:07.986504+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "SF Bar Guide",
+      "taxonomy_version": 2,
+      "title": "Natural Orbit Sound System with Tide Swing at The Faight Collective",
+      "topics": [
+        "club-night",
+        "electronic"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
         ]
       ]
     },
@@ -76656,6 +77564,22 @@
       "title": "FULL: Workshop: Mexican Tamale Making",
       "topics": [
         "food-drink"
+      ],
+      "types": [
+        [
+          "workshop"
+        ]
+      ]
+    },
+    "San Francisco Public Library\u001fFULL: Workshop: Mexican Terracotta Candles": {
+      "classified_at": "2026-12-02T08:21:06.812121+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "San Francisco Public Library",
+      "taxonomy_version": 2,
+      "title": "FULL: Workshop: Mexican Terracotta Candles",
+      "topics": [
+        "craft"
       ],
       "types": [
         [
@@ -92448,6 +93372,26 @@
         ]
       ]
     },
+    "The Commons (SF)\u001fMoving Stillness: Korean Dance Meditation": {
+      "classified_at": "2026-12-02T08:21:08.079153+00:00",
+      "cost": "free",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Commons (SF)",
+      "taxonomy_version": 2,
+      "title": "Moving Stillness: Korean Dance Meditation",
+      "topics": [
+        "dance",
+        "wellness"
+      ],
+      "types": [
+        [
+          "workshop"
+        ],
+        [
+          "social"
+        ]
+      ]
+    },
     "The Commons (SF)\u001fNew Year, New Alignment: 2027 Astrology Workshop": {
       "classified_at": "2026-10-03T05:11:57.069488+00:00",
       "cost": "unknown",
@@ -93185,6 +94129,23 @@
       "taxonomy_version": 2,
       "title": "Wake Up Sangha",
       "topics": [],
+      "types": [
+        [
+          "social",
+          "mixer-meetup"
+        ]
+      ]
+    },
+    "The Commons (SF)\u001fWe Should Hang": {
+      "classified_at": "2026-12-02T08:21:07.995836+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Commons (SF)",
+      "taxonomy_version": 2,
+      "title": "We Should Hang",
+      "topics": [
+        "wellness"
+      ],
       "types": [
         [
           "social",
@@ -94518,6 +95479,28 @@
         [
           "talk",
           "conversation"
+        ]
+      ]
+    },
+    "The Faight Collective\u001fCut to the Feels: Funky Formal": {
+      "classified_at": "2026-12-02T08:21:08.721610+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Faight Collective",
+      "taxonomy_version": 2,
+      "title": "Cut to the Feels: Funky Formal",
+      "topics": [
+        "club-night",
+        "electronic",
+        "soul-funk"
+      ],
+      "types": [
+        [
+          "social",
+          "party-club"
+        ],
+        [
+          "performance"
         ]
       ]
     },
@@ -96960,6 +97943,24 @@
         ]
       ]
     },
+    "The Independent\u001fDragon Smoke": {
+      "classified_at": "2026-12-02T08:21:05.542455+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Dragon Smoke",
+      "topics": [
+        "soul-funk",
+        "blues",
+        "drag"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fEverclear with American Hi-Fi": {
       "classified_at": "2026-10-03T05:18:47.611855+00:00",
       "cost": "paid",
@@ -96967,6 +97968,22 @@
       "source": "The Independent",
       "taxonomy_version": 2,
       "title": "Everclear with American Hi-Fi",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fFireworks": {
+      "classified_at": "2026-12-02T08:21:05.482011+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Fireworks",
       "topics": [
         "rock-indie"
       ],
@@ -97228,6 +98245,22 @@
         ]
       ]
     },
+    "The Independent\u001fLabiahead - California Tour 2026 - 2 Nights!": {
+      "classified_at": "2026-12-02T08:21:04.885393+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Labiahead - California Tour 2026 - 2 Nights!",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fLexi Jayde": {
       "classified_at": "2026-11-01T17:01:36.464129+00:00",
       "cost": "paid",
@@ -97260,6 +98293,22 @@
         ]
       ]
     },
+    "The Independent\u001fMEEK": {
+      "classified_at": "2026-12-02T08:21:04.893066+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "MEEK",
+      "topics": [
+        "pop"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fMark William Lewis": {
       "classified_at": "2026-11-01T17:01:37.800481+00:00",
       "cost": "unknown",
@@ -97285,6 +98334,22 @@
       "title": "New Constellations",
       "topics": [
         "pop"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fNirosta Steel": {
+      "classified_at": "2026-12-02T08:21:04.931779+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Nirosta Steel",
+      "topics": [
+        "rock-indie"
       ],
       "types": [
         [
@@ -97331,6 +98396,22 @@
       "source": "The Independent",
       "taxonomy_version": 2,
       "title": "Patrick Wolf",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fPetey USA": {
+      "classified_at": "2026-12-02T08:21:04.953085+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Petey USA",
       "topics": [
         "rock-indie"
       ],
@@ -97398,6 +98479,22 @@
       "title": "Raaginder",
       "topics": [
         "world-music"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fRay and Paul": {
+      "classified_at": "2026-12-02T08:21:06.094066+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Ray and Paul",
+      "topics": [
+        "rock-indie"
       ],
       "types": [
         [
@@ -97522,6 +98619,22 @@
         ]
       ]
     },
+    "The Independent\u001fSwervedriver raise at 35": {
+      "classified_at": "2026-12-02T08:21:05.568694+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Swervedriver raise at 35",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fTHAO": {
       "classified_at": "2026-11-01T17:01:36.589910+00:00",
       "cost": "paid",
@@ -97529,6 +98642,22 @@
       "source": "The Independent",
       "taxonomy_version": 2,
       "title": "THAO",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fTHE BOBBY LEES": {
+      "classified_at": "2026-12-02T08:21:05.532121+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "THE BOBBY LEES",
       "topics": [
         "rock-indie"
       ],
@@ -97555,6 +98684,22 @@
         ]
       ]
     },
+    "The Independent\u001fThe Buttertones": {
+      "classified_at": "2026-12-02T08:21:04.901813+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "The Buttertones",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fThe Emo Night Tour": {
       "classified_at": "2026-10-03T05:18:51.413660+00:00",
       "cost": "unknown",
@@ -97573,6 +98718,22 @@
         ]
       ]
     },
+    "The Independent\u001fThe Polish Ambassador": {
+      "classified_at": "2026-12-02T08:21:04.875673+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "The Polish Ambassador",
+      "topics": [
+        "electronic"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fThe Wldlfe": {
       "classified_at": "2026-10-03T05:18:54.968047+00:00",
       "cost": "unknown",
@@ -97582,6 +98743,22 @@
       "title": "The Wldlfe",
       "topics": [
         "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fThievery Corporation": {
+      "classified_at": "2026-12-02T08:21:06.146869+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Thievery Corporation",
+      "topics": [
+        "electronic"
       ],
       "types": [
         [
@@ -97687,6 +98864,38 @@
         ]
       ]
     },
+    "The Independent\u001fWilli Carlisle": {
+      "classified_at": "2026-12-02T08:21:05.621951+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Willi Carlisle",
+      "topics": [
+        "folk-americana"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fWishy": {
+      "classified_at": "2026-12-02T08:21:05.513776+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "Wishy",
+      "topics": [
+        "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001fdublon": {
       "classified_at": "2026-10-03T05:18:37.566298+00:00",
       "cost": "unknown",
@@ -97703,6 +98912,23 @@
         ]
       ]
     },
+    "The Independent\u001ffeeble little horse": {
+      "classified_at": "2026-12-02T08:21:05.588456+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "feeble little horse",
+      "topics": [
+        "rock-indie",
+        "electronic"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
     "The Independent\u001frusowsky": {
       "classified_at": "2026-10-03T05:18:24.730334+00:00",
       "cost": "unknown",
@@ -97712,6 +98938,23 @@
       "title": "rusowsky",
       "topics": [
         "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Independent\u001fthe olllam": {
+      "classified_at": "2026-12-02T08:21:05.627921+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Independent",
+      "taxonomy_version": 2,
+      "title": "the olllam",
+      "topics": [
+        "folk-americana",
+        "jazz"
       ],
       "types": [
         [
@@ -99948,6 +101191,29 @@
         ]
       ]
     },
+    "The UC Theatre\u001fElectric Feels: Indie Rock + Electronic Dance Party": {
+      "classified_at": "2026-12-02T08:21:19.373329+00:00",
+      "cost": "unknown",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The UC Theatre",
+      "taxonomy_version": 2,
+      "title": "Electric Feels: Indie Rock + Electronic Dance Party",
+      "topics": [
+        "rock-indie",
+        "electronic",
+        "dance-party",
+        "club-night"
+      ],
+      "types": [
+        [
+          "performance"
+        ],
+        [
+          "social",
+          "party-club"
+        ]
+      ]
+    },
     "The UC Theatre\u001fElephant Revival": {
       "classified_at": "2026-10-07T21:01:06.272048+00:00",
       "cost": "unknown",
@@ -100182,6 +101448,22 @@
       "title": "Plini - An Unnameable Desire North American Tour",
       "topics": [
         "rock-indie"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The UC Theatre\u001fPower Trip": {
+      "classified_at": "2026-12-02T08:21:31.584574+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The UC Theatre",
+      "taxonomy_version": 2,
+      "title": "Power Trip",
+      "topics": [
+        "punk-metal"
       ],
       "types": [
         [
@@ -100472,6 +101754,22 @@
       "title": "Goldenvoice Presents Buena Vista Orchestra",
       "topics": [
         "world-music"
+      ],
+      "types": [
+        [
+          "performance"
+        ]
+      ]
+    },
+    "The Warfield\u001fGoldenvoice Presents Celebrating 25 Years of Their Debut Album — Performed in Full elbow - Asleep In The Back 25th Anniversary Tour": {
+      "classified_at": "2026-12-02T08:21:06.119847+00:00",
+      "cost": "paid",
+      "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "source": "The Warfield",
+      "taxonomy_version": 2,
+      "title": "Goldenvoice Presents Celebrating 25 Years of Their Debut Album — Performed in Full elbow - Asleep In The Back 25th Anniversary Tour",
+      "topics": [
+        "rock-indie"
       ],
       "types": [
         [
