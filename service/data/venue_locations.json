@@ -237,7 +237,7 @@
           "url": "https://partiful.com/e/ySWqxNHmAptnZZjRplcr"
         },
         "first_seen": "2026-11-18",
-        "last_tried": "2026-11-25",
+        "last_tried": "2026-12-02",
         "reason": "map result 'Diamond Street & 29th Street' doesn't match the name or street number",
         "sources": [
           "Partiful"
@@ -247,9 +247,9 @@
           "kind": "venue",
           "map": {
             "label": "Diamond Street & 29th Street",
-            "lat": 37.743293,
-            "lng": -122.435681,
-            "osm": "node/6389800603"
+            "lat": 37.743065,
+            "lng": -122.435487,
+            "osm": "node/6389800602"
           },
           "name": "29th St & Diamond St",
           "street_address": "29th Street and Diamond Street"
@@ -995,7 +995,7 @@
           "url": "https://partiful.com/e/4uaYV0Ze1tUNjlT0TK8k"
         },
         "first_seen": "2026-10-28",
-        "last_tried": "2026-11-25",
+        "last_tried": "2026-12-02",
         "reason": "no map result in the Bay Area",
         "sources": [
           "Partiful"
@@ -2111,7 +2111,7 @@
           "url": "https://partiful.com/e/l5kWbYNRoxuIdixy6Z89"
         },
         "first_seen": "2026-11-18",
-        "last_tried": "2026-11-25",
+        "last_tried": "2026-12-02",
         "reason": "text says Larkspur (Marin County), map result 'Outerknown' is in Santa Clara County",
         "sources": [
           "Partiful"
@@ -2909,6 +2909,9 @@
       "venue": "the-dubliner"
     },
     "the faight collective, 473a haight st, san francisco, ca": {
+      "venue": "the-faight-collective"
+    },
+    "the faight collective, 473a haight street, san francisco, ca": {
       "venue": "the-faight-collective"
     },
     "the faight collective, 475 haight st, san francisco, ca": {
