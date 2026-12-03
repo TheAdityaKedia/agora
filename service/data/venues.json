@@ -1178,6 +1178,29 @@
       "region": "peninsula",
       "status": "verified"
     },
+    "3370-19th-st": {
+      "added": "2026-12-03",
+      "address": "3370 19th St, San Francisco, CA 94110",
+      "evidence": [
+        "map: 3368;3370 in San Francisco County (building, way/260165383)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.760464,
+      "lng": -122.418644,
+      "name": "3370 19th St",
+      "osm": "way/260165383",
+      "possible_duplicates": [
+        "teeth",
+        "noisebridge",
+        "joey-the-cat",
+        "hedge-coffee",
+        "etcetera-wine-bar"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "34-s-b-st": {
       "added": "2026-10-02",
       "address": "34 South B Street, San Mateo, CA 94401",
@@ -1289,6 +1312,25 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "4055-telegraph-ave": {
+      "added": "2026-12-03",
+      "address": "4055 Telegraph Avenue, Oakland, CA 94609",
+      "evidence": [
+        "map: 4055 in Alameda County (building, way/475341580)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.829731,
+      "lng": -122.264671,
+      "name": "4055 Telegraph Ave",
+      "osm": "way/475341580",
+      "possible_duplicates": [
+        "temescal-brewing"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
     },
     "4114-judah-st": {
       "added": "2026-10-16",
@@ -1644,6 +1686,22 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "844-alvarado-st": {
+      "added": "2026-12-03",
+      "address": "844 Alvarado Street, San Leandro, CA 94577",
+      "evidence": [
+        "map: 844 in Alameda County (building, way/514206320)",
+        "text: San Leandro",
+        "street number matches"
+      ],
+      "lat": 37.725941,
+      "lng": -122.165518,
+      "name": "844 Alvarado St",
+      "osm": "way/514206320",
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "847-sansome-st": {
@@ -3156,6 +3214,27 @@
       "region": "sf",
       "status": "auto"
     },
+    "brunos": {
+      "added": "2026-12-03",
+      "address": "2389 Mission Street, San Francisco, CA 94110",
+      "evidence": [
+        "map: 2389 in San Francisco County (building, way/260152122)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.758946,
+      "lng": -122.418813,
+      "name": "Bruno's",
+      "osm": "way/260152122",
+      "possible_duplicates": [
+        "teeth",
+        "3370-19th-st",
+        "828-valencia-st"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "buzzworks": {
       "added": "2026-10-07",
       "address": "365 11th Street, San Francisco, CA 94103",
@@ -3539,6 +3618,20 @@
       "region": "sf",
       "status": "auto"
     },
+    "claude-ln": {
+      "added": "2026-12-03",
+      "address": "",
+      "evidence": [
+        "map: Claude Lane in San Francisco County (street, way/8917334)",
+        "text: San Francisco"
+      ],
+      "lat": 37.790253,
+      "lng": -122.404328,
+      "name": "Claude Ln",
+      "precision": "street",
+      "region": "sf",
+      "status": "auto"
+    },
     "clios-books": {
       "added": "2026-10-02",
       "address": "353 Grand Avenue, Oakland, CA 94612",
@@ -3554,6 +3647,30 @@
       "precision": "building",
       "region": "eastbay",
       "status": "verified"
+    },
+    "club-waziema": {
+      "added": "2026-12-03",
+      "address": "543 Divisadero Street, San Francisco, CA 94117",
+      "evidence": [
+        "map: Club Waziema in San Francisco County (building, node/2653002566)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.774628,
+      "lng": -122.4379,
+      "name": "Club Waziema",
+      "osm": "node/2653002566",
+      "possible_duplicates": [
+        "madrone-art-bar",
+        "1250-fell-st",
+        "the-independent",
+        "425-broderick-st",
+        "fly-bar-restaurant"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "cobbs-comedy-club": {
       "added": "2026-10-05",
@@ -3873,6 +3990,20 @@
       "osm": "way/866214461",
       "precision": "building",
       "region": "eastbay",
+      "status": "auto"
+    },
+    "de-leon-studio": {
+      "added": "2026-12-03",
+      "address": "391 Ashton Ave, San Francisco, CA 94112",
+      "evidence": [
+        "map: Ashton Avenue in San Francisco County (street, way/8916802)",
+        "text: San Francisco"
+      ],
+      "lat": 37.720289,
+      "lng": -122.462267,
+      "name": "De León Studio",
+      "precision": "street",
+      "region": "sf",
       "status": "auto"
     },
     "dear-john": {
@@ -4537,6 +4668,25 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "f45-training-north-beach": {
+      "added": "2026-12-03",
+      "address": "350 Bay Street, San Francisco, CA 94133",
+      "evidence": [
+        "map: Subway in San Francisco County (building, node/10809666624)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.806221,
+      "lng": -122.412718,
+      "name": "F45 Training North Beach",
+      "osm": "node/10809666624",
+      "possible_duplicates": [
+        "sweeties-art-bar"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "f8-nightclub": {
       "added": "2026-10-05",
@@ -6057,6 +6207,20 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "jettison-creative": {
+      "added": "2026-12-03",
+      "address": "47 Jeff Adachi Way, San Francisco, CA 94103",
+      "evidence": [
+        "map: Jeff Adachi Way in San Francisco County (street, way/8916215)",
+        "text: San Francisco"
+      ],
+      "lat": 37.774099,
+      "lng": -122.403458,
+      "name": "Jettison Creative",
+      "precision": "street",
+      "region": "sf",
+      "status": "auto"
     },
     "joey-the-cat": {
       "added": "2026-10-28",
@@ -7609,6 +7773,36 @@
       "region": "sf",
       "status": "auto"
     },
+    "mother": {
+      "added": "2026-12-03",
+      "address": "3079 16th Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: Mother in San Francisco County (building, node/10555829843)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.764816,
+      "lng": -122.421334,
+      "name": "Mother",
+      "osm": "node/10555829843",
+      "possible_duplicates": [
+        "lore-speakeasy-and-escape-room",
+        "muddy-waters-coffee-lounge",
+        "mannys",
+        "blondies",
+        "roxie-theater",
+        "455-valencia-st",
+        "dalva",
+        "eclectic-box",
+        "the-drawing-room-annex",
+        "kilowatt",
+        "clarion-alley-mural-project",
+        "soundtrack"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "mothership": {
       "added": "2026-10-02",
       "address": "3152 Mission Street, San Francisco, CA 94110",
@@ -8023,6 +8217,27 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "nomadic-bookshop": {
+      "added": "2026-12-03",
+      "address": "326 23rd Street, Oakland, CA 94612",
+      "evidence": [
+        "map: Nomadic Bookshop in Alameda County (building, node/311252286)",
+        "text: Oakland",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.812033,
+      "lng": -122.264923,
+      "name": "Nomadic Bookshop",
+      "osm": "node/311252286",
+      "possible_duplicates": [
+        "2270-broadway",
+        "drakes-dealership"
+      ],
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "north-beach": {
@@ -9941,6 +10156,22 @@
       "region": "northbay",
       "status": "auto"
     },
+    "scarlett-cocktail-room-and-lounge": {
+      "added": "2026-12-03",
+      "address": "20490 Saratoga-Los Gatos Road, Saratoga, CA 95070",
+      "evidence": [
+        "map: Bell Tower Bistro & Patisserie in Santa Clara County (building, node/2662202711)",
+        "text: Saratoga",
+        "street number matches"
+      ],
+      "lat": 37.258329,
+      "lng": -122.031663,
+      "name": "Scarlett Cocktail Room and Lounge",
+      "osm": "node/2662202711",
+      "precision": "building",
+      "region": "southbay",
+      "status": "auto"
+    },
     "scopo-divino": {
       "added": "2026-10-03",
       "address": "2800 California Street, San Francisco, CA 94115",
@@ -10517,6 +10748,23 @@
       "region": "sf",
       "status": "verified"
     },
+    "stay-gold-deli": {
+      "added": "2026-12-03",
+      "address": "2635 San Pablo Avenue, Oakland, CA 94607",
+      "evidence": [
+        "map: Stay Gold Deli in Alameda County (building, way/438869168)",
+        "text: Oakland",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.817722,
+      "lng": -122.27588,
+      "name": "Stay Gold Deli",
+      "osm": "way/438869168",
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "sticky-art-lab": {
       "added": "2026-11-12",
       "address": "1682 University Avenue, Berkeley, CA 94702",
@@ -10719,6 +10967,28 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "sweetgreen": {
+      "added": "2026-12-03",
+      "address": "831 Broadway, Oakland, CA 94612",
+      "evidence": [
+        "map: Sweetgreen in Alameda County (building, node/2328402797)",
+        "text: Emeryville",
+        "name matches"
+      ],
+      "lat": 37.800828,
+      "lng": -122.273632,
+      "name": "Sweetgreen",
+      "osm": "node/2328402797",
+      "possible_duplicates": [
+        "nosso",
+        "chapter-510",
+        "opl-asian-branch",
+        "oakland-asian-cultural-center"
+      ],
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "sweeties-art-bar": {
@@ -11122,6 +11392,22 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "the-check-in-lounge": {
+      "added": "2026-12-03",
+      "address": "201 Ocean Avenue, San Francisco, CA 94112",
+      "evidence": [
+        "map: 201 in San Francisco County (building, way/37555378)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.723433,
+      "lng": -122.441217,
+      "name": "The Check-In Lounge",
+      "osm": "way/37555378",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "the-cigar-bar-grill": {
       "added": "2026-10-02",
