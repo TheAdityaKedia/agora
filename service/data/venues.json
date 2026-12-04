@@ -1566,6 +1566,27 @@
       "region": "sf",
       "status": "verified"
     },
+    "610-22nd-st": {
+      "added": "2026-12-04",
+      "address": "610 22nd Street, San Francisco, CA 94107",
+      "evidence": [
+        "map: 610 in San Francisco County (building, way/255170275)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.758069,
+      "lng": -122.387534,
+      "name": "610 22nd St",
+      "osm": "way/255170275",
+      "possible_duplicates": [
+        "volcano-kimchi",
+        "sohn",
+        "paper-son-coffee-dogpatch"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "724-brazil-ave": {
       "added": "2026-10-18",
       "address": "724 Brazil Avenue, San Francisco, CA 94112",
@@ -6701,6 +6722,26 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "lingersf": {
+      "added": "2026-12-04",
+      "address": "2843 California St, San Francisco, CA 94115",
+      "evidence": [
+        "map: 2843;2845 in San Francisco County (building, way/263404869)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.787788,
+      "lng": -122.44118,
+      "name": "lingerSF",
+      "osm": "way/263404869",
+      "possible_duplicates": [
+        "scopo-divino",
+        "timeout-tavern"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "lions-den-bar-lounge": {
       "added": "2026-10-02",
@@ -12275,6 +12316,35 @@
       "region": "eastbay",
       "status": "auto"
     },
+    "the-vita-brevis-club": {
+      "added": "2026-12-04",
+      "address": "969 Market Street, San Francisco, CA 94102",
+      "evidence": [
+        "map: 969 in San Francisco County (building, way/332517080)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.78253,
+      "lng": -122.409241,
+      "name": "The Vita Brevis Club",
+      "osm": "way/332517080",
+      "possible_duplicates": [
+        "saluhall",
+        "frontier-tower-berlinhouse",
+        "warfield-theatre",
+        "pandora-karaoke-bar",
+        "jollibee",
+        "golden-gate-theater",
+        "144-taylor-st",
+        "monarch",
+        "200-channels",
+        "447-minna",
+        "the-felix"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "the-westin-st-francis": {
       "added": "2026-10-05",
       "address": "335 Powell Street, San Francisco, CA 94102",
@@ -12745,6 +12815,23 @@
       "region": "sf",
       "status": "verified"
     },
+    "visual-and-performing-arts-center": {
+      "added": "2026-12-04",
+      "address": "21250 Stevens Creek Boulevard, Cupertino, CA 95014",
+      "evidence": [
+        "map: Visual and Performing Arts Center in Santa Clara County (building, node/8766048570)",
+        "text: Cupertino",
+        "name matches",
+        "ai: proposed Visual and Performing Arts Center at De Anza College, 21250 Stevens Creek Boulevard, Cupertino"
+      ],
+      "lat": 37.321752,
+      "lng": -122.043705,
+      "name": "Visual and Performing Arts Center",
+      "osm": "node/8766048570",
+      "precision": "building",
+      "region": "southbay",
+      "status": "auto"
+    },
     "vogue-theatre": {
       "added": "2026-10-02",
       "address": "3290 Sacramento Street, San Francisco, CA 94115",
@@ -13059,6 +13146,26 @@
       "osm": "way/6362542",
       "precision": "building",
       "region": "eastbay",
+      "status": "auto"
+    },
+    "william-mckinley-monument": {
+      "added": "2026-12-04",
+      "address": "1400 Fell Street, San Francisco, CA 94117",
+      "evidence": [
+        "map: 1400 in San Francisco County (building, way/24335460)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.773696,
+      "lng": -122.441092,
+      "name": "William McKinley Monument",
+      "osm": "way/24335460",
+      "possible_duplicates": [
+        "425-broderick-st",
+        "1250-fell-st"
+      ],
+      "precision": "building",
+      "region": "sf",
       "status": "auto"
     },
     "wine-down": {
