@@ -8447,6 +8447,25 @@
       "region": "eastbay",
       "status": "verified"
     },
+    "oakland-public-library-eastmont-branch": {
+      "added": "2026-12-05",
+      "address": "7200 Bancroft Avenue, Oakland, CA 94605",
+      "evidence": [
+        "map: Burger King in Alameda County (building, way/392696555)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.767415,
+      "lng": -122.178387,
+      "name": "Oakland Public Library Eastmont Branch",
+      "osm": "way/392696555",
+      "possible_duplicates": [
+        "opl-eastmont-branch"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "oakland-united-beerworks": {
       "added": "2026-10-08",
       "address": "262 2nd St, Oakland, CA 94607",
@@ -12645,6 +12664,28 @@
       "precision": "building",
       "region": "eastbay",
       "status": "verified"
+    },
+    "transamerica-redwood-park": {
+      "added": "2026-12-05",
+      "address": "600 Montgomery Street, San Francisco, CA 94111",
+      "evidence": [
+        "map: Transamerica Pyramid in San Francisco County (building, way/24222973)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.795188,
+      "lng": -122.40279,
+      "name": "Transamerica Redwood Park",
+      "osm": "way/24222973",
+      "possible_duplicates": [
+        "kearny-st-clay-st",
+        "international-hotel-manilatown-center",
+        "the-cigar-bar-grill",
+        "punch-line-comedy-club"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "transmission-gallery": {
       "added": "2026-10-02",
