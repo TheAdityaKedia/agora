@@ -461,6 +461,31 @@
       "region": "sf",
       "status": "auto"
     },
+    "1535-folsom-st": {
+      "added": "2026-12-06",
+      "address": "1535 Folsom Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: 1535 in San Francisco County (building, way/617990572)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.77146,
+      "lng": -122.41433,
+      "name": "1535 Folsom St",
+      "osm": "way/617990572",
+      "possible_duplicates": [
+        "audio-nightclub",
+        "oasis",
+        "the-willows",
+        "buzzworks",
+        "the-foundry-sf",
+        "eagle-tavern",
+        "st-josephs-art-society"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "1550-mission-st": {
       "added": "2026-11-04",
       "address": "1550 Mission Street, San Francisco, CA 94103",
@@ -1565,6 +1590,25 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "600-larkin-st": {
+      "added": "2026-12-06",
+      "address": "600 Larkin Street, San Francisco, CA 94109",
+      "evidence": [
+        "map: 600 in San Francisco County (building, node/11148773777)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.783672,
+      "lng": -122.416961,
+      "name": "600 Larkin St",
+      "osm": "node/11148773777",
+      "possible_duplicates": [
+        "great-american-music-hall"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "610-22nd-st": {
       "added": "2026-12-04",
