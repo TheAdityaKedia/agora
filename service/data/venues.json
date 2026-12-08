@@ -557,6 +557,28 @@
       "region": "sf",
       "status": "verified"
     },
+    "1600-haight-st": {
+      "added": "2026-12-08",
+      "address": "1600 Haight Street, San Francisco, CA 94117",
+      "evidence": [
+        "map: 1600 in San Francisco County (building, node/6797808372)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.769896,
+      "lng": -122.448757,
+      "name": "1600 Haight St",
+      "osm": "node/6797808372",
+      "possible_duplicates": [
+        "the-green-heron",
+        "the-deluxe",
+        "park-branch-library",
+        "the-booksmith"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "1605-church-st": {
       "added": "2026-11-15",
       "address": "1605 Church Street, San Francisco, CA 94110",
@@ -5641,6 +5663,23 @@
       "region": "sf",
       "status": "verified"
     },
+    "guild": {
+      "added": "2026-12-08",
+      "address": "949 El Camino Real, Menlo Park, CA 94025",
+      "evidence": [
+        "map: Guild in San Mateo County (building, way/111762120)",
+        "text: Menlo Park",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.452408,
+      "lng": -122.181279,
+      "name": "Guild",
+      "osm": "way/111762120",
+      "precision": "building",
+      "region": "peninsula",
+      "status": "auto"
+    },
     "guildhouse": {
       "added": "2026-10-02",
       "address": "420 S 1st St, San Jose, CA 95113",
@@ -5664,6 +5703,33 @@
       ],
       "name": "Haight-Ashbury",
       "precision": "city",
+      "region": "sf",
+      "status": "auto"
+    },
+    "halcyon": {
+      "added": "2026-12-08",
+      "address": "314 11th Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: Halcyon in San Francisco County (building, way/148175385)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.771445,
+      "lng": -122.413928,
+      "name": "Halcyon",
+      "osm": "way/148175385",
+      "possible_duplicates": [
+        "audio-nightclub",
+        "1535-folsom-st",
+        "oasis",
+        "buzzworks",
+        "the-willows",
+        "the-foundry-sf",
+        "eagle-tavern",
+        "st-josephs-art-society"
+      ],
+      "precision": "building",
       "region": "sf",
       "status": "auto"
     },
@@ -9429,6 +9495,25 @@
       "region": "sf",
       "status": "auto"
     },
+    "pier-80-warehouse": {
+      "added": "2026-12-08",
+      "address": "401 Cesar Chavez Street, San Francisco, CA 94124",
+      "evidence": [
+        "map: 401 in San Francisco County (building, way/8919908)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.750389,
+      "lng": -122.38415,
+      "name": "Pier 80 Warehouse",
+      "osm": "way/8919908",
+      "possible_duplicates": [
+        "the-midway"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "pittsburghs-pub": {
       "added": "2026-10-02",
       "address": "4207 Judah Street, San Francisco, CA 94166",
@@ -9747,6 +9832,33 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "radio-valencia": {
+      "added": "2026-12-08",
+      "address": "3227 22nd Street, San Francisco, CA 94110",
+      "evidence": [
+        "map: Radio Valencia in San Francisco County (building, node/13741206073)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.755299,
+      "lng": -122.419393,
+      "name": "Radio Valencia",
+      "osm": "node/13741206073",
+      "possible_duplicates": [
+        "make-out-room",
+        "alamo-drafthouse-cinema",
+        "grand-coffee-too",
+        "gray-area",
+        "laszlo",
+        "arcana",
+        "1018-valencia-st",
+        "holey-moley"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "refined-interiors": {
       "added": "2026-11-06",
@@ -10597,6 +10709,32 @@
       "lng": -122.41399,
       "name": "Southern Pacific Brewing",
       "osm": "node/1805750179",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "southside-spirit-house": {
+      "added": "2026-12-08",
+      "address": "575 Howard Street, San Francisco, CA 94105",
+      "evidence": [
+        "map: Southside Spirit House in San Francisco County (building, way/148288778)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.787111,
+      "lng": -122.397439,
+      "name": "Southside Spirit House",
+      "osm": "way/148288778",
+      "possible_duplicates": [
+        "zo",
+        "temple-nightclub-san-francisco",
+        "111-minna-gallery",
+        "madarae",
+        "19-clementina-st",
+        "101-2nd-st",
+        "salesforce-park"
+      ],
       "precision": "building",
       "region": "sf",
       "status": "auto"
@@ -11928,6 +12066,31 @@
       "region": "sf",
       "status": "verified"
     },
+    "the-hibernia": {
+      "added": "2026-12-08",
+      "address": "1 Jones Street, San Francisco, CA 94102, San Francisco, CA, San Francisco, CA",
+      "evidence": [
+        "map: The Hibernia in San Francisco County (building, node/11702137858)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.78141,
+      "lng": -122.41244,
+      "name": "The Hibernia",
+      "osm": "node/11702137858",
+      "possible_duplicates": [
+        "arsicault",
+        "1059-market-st",
+        "golden-gate-theater",
+        "lines-dance-center",
+        "warfield-theatre",
+        "frontier-tower-berlinhouse"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "the-independent": {
       "added": "2026-10-02",
       "address": "628 Divisadero Street, San Francisco, CA 94117",
@@ -12203,6 +12366,26 @@
       "region": "sf",
       "status": "auto"
     },
+    "the-ramp": {
+      "added": "2026-12-08",
+      "address": "855 Terry A. Francois Boulevard, San Francisco, CA 94158",
+      "evidence": [
+        "map: The Ramp in San Francisco County (building, node/2453601267)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.764218,
+      "lng": -122.386768,
+      "name": "The Ramp",
+      "osm": "node/2453601267",
+      "possible_duplicates": [
+        "crane-cove-park"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "the-realreal": {
       "added": "2026-10-02",
       "address": "253 Post Street, San Francisco, CA 94108",
@@ -12280,6 +12463,29 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "the-ritz": {
+      "added": "2026-12-08",
+      "address": "400 South 1st Street, San Jose, CA 95113",
+      "evidence": [
+        "map: The Ritz in Santa Clara County (building, way/959615527)",
+        "text: San Jose",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.330135,
+      "lng": -121.885471,
+      "name": "The Ritz",
+      "osm": "way/959615527",
+      "possible_duplicates": [
+        "era-lounge",
+        "guildhouse",
+        "the-continental",
+        "nirvana-soul"
+      ],
+      "precision": "building",
+      "region": "southbay",
+      "status": "auto"
     },
     "the-royale": {
       "added": "2026-10-28",
@@ -13442,6 +13648,38 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "z-y-restaurant": {
+      "added": "2026-12-08",
+      "address": "655 Jackson Street, San Francisco, CA 94113",
+      "evidence": [
+        "map: Z & Y Restaurant in San Francisco County (building, node/3189511930)",
+        "text: San Francisco",
+        "name matches"
+      ],
+      "lat": 37.796008,
+      "lng": -122.406051,
+      "name": "Z & Y Restaurant",
+      "osm": "node/3189511930",
+      "possible_duplicates": [
+        "lions-den-bar-lounge",
+        "great-star-theater",
+        "international-hotel-manilatown-center",
+        "on-waverly",
+        "160-waverly-pl",
+        "bow-hon-restaurant",
+        "specs-bar",
+        "kerouac-alley",
+        "city-lights-booksellers",
+        "paname",
+        "paris-75",
+        "kearny-st-clay-st",
+        "keys-jazz-bistro",
+        "mabuhay-gardens"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "zekis-bar": {
       "added": "2026-11-23",
