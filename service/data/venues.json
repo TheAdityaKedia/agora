@@ -3591,6 +3591,23 @@
       "region": "sf",
       "status": "verified"
     },
+    "childrens-fairyland": {
+      "added": "2026-12-08",
+      "address": "699 Bellevue Avenue, Oakland, CA 94610",
+      "evidence": [
+        "map: Children's Fairyland in Alameda County (building, way/25169933)",
+        "text: Oakland",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.808823,
+      "lng": -122.26025,
+      "name": "Children's Fairyland",
+      "osm": "way/25169933",
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "childrens-garden": {
       "added": "2026-10-05",
       "address": "799 Howard Street, San Francisco, CA 94103",
@@ -6022,6 +6039,23 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "hopmonk-tavern-novato": {
+      "added": "2026-12-08",
+      "address": "224 Vintage Way, Novato, CA 94945",
+      "evidence": [
+        "map: HopMonk Tavern Novato in Marin County (building, way/90671582)",
+        "text: Novato",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 38.088488,
+      "lng": -122.553452,
+      "name": "HopMonk Tavern Novato",
+      "osm": "way/90671582",
+      "precision": "building",
+      "region": "northbay",
       "status": "auto"
     },
     "hotel-utah-saloon": {
