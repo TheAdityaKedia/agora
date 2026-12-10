@@ -63,8 +63,14 @@
     "1288 15th ave, san francisco, ca": {
       "venue": "problem-library"
     },
+    "130 e 12th st, oakland, ca": {
+      "venue": "130-e-12th-st"
+    },
     "1355 market st, san francisco, ca": {
       "venue": "x"
+    },
+    "1385 46th ave, san francisco, ca": {
+      "venue": "1385-46th-ave"
     },
     "1397 46th ave, san francisco, ca": {
       "venue": "1397-46th-ave"
@@ -159,6 +165,9 @@
     "200 serra way, milpitas, ca": {
       "venue": "little-flowers-montessori"
     },
+    "2000 milvia st, berkeley, ca": {
+      "venue": "sobo-ramen"
+    },
     "201 washington st, oakland, ca": {
       "venue": "201-washington-st"
     },
@@ -186,6 +195,9 @@
     "2201 sutter st, san francisco, ca": {
       "venue": "wheel-house-clay"
     },
+    "2211 bush st, san francisco, ca": {
+      "venue": "2211-bush-st"
+    },
     "2266 chestnut st, san francisco, ca": {
       "venue": "2266-chestnut-st"
     },
@@ -200,6 +212,9 @@
     },
     "2310 marinship way, sausalito, ca": {
       "venue": "2310-marinship-way"
+    },
+    "236 2nd st, oakland, ca": {
+      "venue": "236-2nd-st"
     },
     "2369 market st, san francisco, ca": {
       "venue": "the-caf"
@@ -216,6 +231,12 @@
     "2440 leghorn st, mountain view, ca": {
       "venue": "2440-leghorn-st"
     },
+    "2525 3rd st, san francisco, ca": {
+      "venue": "2525-3rd-st"
+    },
+    "255 2nd st, oakland, ca": {
+      "venue": "tesla-supercharger"
+    },
     "26th ave & cabrillo st, san francisco, ca": {
       "venue": "26th-ave-cabrillo-st"
     },
@@ -225,8 +246,14 @@
     "2727 california st, berkeley, ca": {
       "venue": "2727-california-street"
     },
+    "2751 21st st, san francisco, ca": {
+      "venue": "2751-21st-st"
+    },
     "2831 mission st, san francisco, ca": {
       "venue": "2831-mission-st"
+    },
+    "2940 16th st, san francisco, ca": {
+      "venue": "redstone-building"
     },
     "2946 turk blvd, san francisco, ca": {
       "venue": "2946-turk-blvd"
@@ -243,27 +270,18 @@
           "url": "https://partiful.com/e/ySWqxNHmAptnZZjRplcr"
         },
         "first_seen": "2026-11-18",
-        "last_tried": "2026-12-02",
+        "last_tried": "2026-12-09",
         "reason": "map result 'Diamond Street & 29th Street' doesn't match the name or street number",
         "sources": [
           "Partiful"
-        ],
-        "suggestion": {
-          "city": "San Francisco",
-          "kind": "venue",
-          "map": {
-            "label": "Diamond Street & 29th Street",
-            "lat": 37.743065,
-            "lng": -122.435487,
-            "osm": "node/6389800602"
-          },
-          "name": "29th St & Diamond St",
-          "street_address": "29th Street and Diamond Street"
-        }
+        ]
       }
     },
     "2nd st, san francisco, ca": {
       "venue": "2nd-st"
+    },
+    "301 8th st, san francisco, ca": {
+      "venue": "301-8th-st"
     },
     "301 great hwy, san francisco, ca": {
       "venue": "301-great-hwy"
@@ -304,11 +322,17 @@
     "34 s b st, san mateo, ca": {
       "venue": "34-s-b-st"
     },
+    "3435 cesar chavez st, san francisco, ca": {
+      "venue": "3435-cesar-chavez-st"
+    },
     "349 s 1st st, san jose, ca": {
       "venue": "the-continental"
     },
     "36 hillsdale mall, san mateo, ca": {
       "venue": "hillsdale-shopping-center"
+    },
+    "360 ritch st, san francisco, ca": {
+      "venue": "360-ritch-st"
     },
     "3630 telegraph ave, oakland, ca 94609-2427, united states, 3630 telegraph ave, oakland, ca": {
       "venue": "mosswood-chapel"
@@ -507,6 +531,9 @@
     "75 hagiwara tea garden dr, san francisco, ca": {
       "venue": "japanese-tea-garden"
     },
+    "781 beach st, san francisco, ca": {
+      "venue": "781-beach-st"
+    },
     "782 columbus ave, san francisco, ca": {
       "venue": "dylans-tours"
     },
@@ -548,6 +575,9 @@
     },
     "968 valencia st, san francisco, ca": {
       "venue": "big-time-vintage"
+    },
+    "988 oak st, san francisco, ca": {
+      "venue": "988-oak-st"
     },
     "991 oak st, san francisco, ca": {
       "venue": "991-oak-st"
@@ -749,6 +779,9 @@
     },
     "blondie's, 540 valencia street, san francisco, ca": {
       "venue": "blondies"
+    },
+    "blue bottle coffee, 2453 fillmore st, san francisco, ca": {
+      "venue": "blue-bottle-coffee"
     },
     "bluestream wines, 555 grant ave, san francisco, ca": {
       "venue": "bluestream-wines"
@@ -1134,6 +1167,22 @@
     "el rio, 3158 mission st, san francisco, ca, san francisco, ca": {
       "venue": "el-rio"
     },
+    "elaichi co., 360 3rd st, ste 101, san francisco, ca": {
+      "pending": {
+        "events": 1,
+        "example": {
+          "date": "2026-12-18",
+          "title": "SF Chai Hour",
+          "url": "https://partiful.com/e/LV276fkq7plpx6iWPbP1"
+        },
+        "first_seen": "2026-12-09",
+        "last_tried": "2026-12-09",
+        "reason": "text says San Francisco (San Francisco County), map result 'Elaichi' is in Alameda County",
+        "sources": [
+          "Partiful"
+        ]
+      }
+    },
     "elevate salon, 615 w orange ave, south san francisco, ca": {
       "venue": "elevate-salon"
     },
@@ -1425,6 +1474,9 @@
     "gray area theater, 2665 mission st, san francisco": {
       "venue": "gray-area"
     },
+    "gray area, 2665 mission st, san francisco, ca": {
+      "venue": "gray-area"
+    },
     "great american music hall, 859 o'farrell st, san francisco, ca": {
       "venue": "great-american-music-hall"
     },
@@ -1631,14 +1683,23 @@
     "kinfolx, 1951 telegraph ave, ste 4, oakland, ca": {
       "venue": "kinfolx"
     },
+    "koho creative hub, 1675 post st, fl 2, san francisco, ca": {
+      "venue": "koho-creative-hub"
+    },
     "kqed commons, 2601 mariposa st, san francisco, ca": {
       "venue": "kqed-commons"
     },
     "la pista, 3450 3rd st, san francisco, ca": {
       "venue": "la-pista"
     },
+    "la promenade cafe, 3643 balboa st, san francisco, ca": {
+      "venue": "la-promenade-cafe"
+    },
     "la reyna bakery, 3114 24th st, san francisco": {
       "venue": "la-reyna-bakery"
+    },
+    "lafayette park, gough and washington street, san francisco, ca": {
+      "venue": "lafayette-park"
     },
     "lafayette park, san francisco, ca": {
       "venue": "lafayette-park"
@@ -1848,6 +1909,9 @@
     "meski, 1000 larkin st, san francisco, ca": {
       "venue": "meski"
     },
+    "metro dog, 3117 pierce st, richmond, ca": {
+      "venue": "metro-dog"
+    },
     "mighty mighty studio, 480 23rd st, oakland, ca": {
       "venue": "mighty-mighty-studio"
     },
@@ -2011,6 +2075,22 @@
     "nosso, 532 8th st, oakland, ca": {
       "venue": "nosso"
     },
+    "number 1 broadway, 102 s santa cruz ave, unit b, los gatos, ca": {
+      "pending": {
+        "events": 1,
+        "example": {
+          "date": "2026-12-22",
+          "title": "Boots and Bows",
+          "url": "https://partiful.com/e/Wz3HyA69zl0oLDVbY74Y"
+        },
+        "first_seen": "2026-12-09",
+        "last_tried": "2026-12-09",
+        "reason": "text says Los Gatos (Santa Clara County), map result 'Broadway' is in Alameda County",
+        "sources": [
+          "Partiful"
+        ]
+      }
+    },
     "o'reilly's pub, 1840 haight st, san francisco, ca": {
       "venue": "oreillys-pub"
     },
@@ -2163,6 +2243,9 @@
     "opera house, san francisco, ca": {
       "venue": "war-memorial-opera-house"
     },
+    "ordinaire, 3354 grand ave, oakland, ca": {
+      "venue": "ordinaire"
+    },
     "orinda public library, orinda": {
       "venue": "orinda-library"
     },
@@ -2190,23 +2273,11 @@
           "url": "https://partiful.com/e/l5kWbYNRoxuIdixy6Z89"
         },
         "first_seen": "2026-11-18",
-        "last_tried": "2026-12-02",
+        "last_tried": "2026-12-09",
         "reason": "text says Larkspur (Marin County), map result 'Outerknown' is in Santa Clara County",
         "sources": [
           "Partiful"
-        ],
-        "suggestion": {
-          "city": "Larkspur",
-          "kind": "venue",
-          "map": {
-            "label": "Larkspur Landing Circle",
-            "lat": 37.946892,
-            "lng": -122.512018,
-            "osm": "way/1073032098"
-          },
-          "name": "Outerknown",
-          "street_address": "1009 Larkspur Landing Cir, Unit 5A"
-        }
+        ]
       }
     },
     "pacific pipe, 2140 mandela pkwy, oakland, ca": {
@@ -2304,11 +2375,17 @@
     "pier 80 warehouse, 401 cesar chavez street, san francisco, ca": {
       "venue": "pier-80-warehouse"
     },
+    "plock, 3101 fillmore st, san francisco, ca": {
+      "venue": "plock"
+    },
     "polish club, 3040 22nd st, san francisco, ca": {
       "venue": "polish-club-of-san-francisco"
     },
     "potrero del sol park (la raza), portrero avenue and 25th street, san francisco, ca": {
       "venue": "potrero-del-sol-park"
+    },
+    "powell and market cable car turnaround, powell st, san francisco, ca": {
+      "venue": "cable-car-turntable-powell-market"
     },
     "presidio terrace, san francisco, ca": {
       "venue": "presidio-terrace"
@@ -2539,6 +2616,9 @@
     "scott st & page st, san francisco, ca": {
       "venue": "scott-st-page-st"
     },
+    "scrap&sip, 3292 22nd st, san francisco, ca": {
+      "venue": "scrap-sip"
+    },
     "sf moma, 151 3rd st, san francisco, ca": {
       "venue": "sf-moma"
     },
@@ -2752,6 +2832,10 @@
     "specs', 12 saroyan place, san francisco, ca": {
       "venue": "specs-bar"
     },
+    "sports basement - presidio, 610 old mason st, san francisco, ca": {
+      "room": "Presidio",
+      "venue": "sports-basement-presidio"
+    },
     "sports basement berkeley, 2727 milvia st, berkeley, ca": {
       "venue": "sports-basement-berkeley"
     },
@@ -2912,6 +2996,9 @@
     "the back room, 1984 bonita ave, berkeley, ca": {
       "venue": "the-back-room"
     },
+    "the bank at amador, 550 montgomery st, san francisco, ca": {
+      "venue": "the-bank-at-amador"
+    },
     "the barn, 13024 green valley rd, sebastopol, ca": {
       "place": "region",
       "region": "northbay"
@@ -2965,6 +3052,9 @@
     },
     "the castro theatre, 429 castro st, san francisco, ca": {
       "venue": "castro-theatre"
+    },
+    "the castro, san francisco, ca": {
+      "venue": "the-castro"
     },
     "the check-in lounge, 201 ocean ave, san francisco, ca": {
       "venue": "the-check-in-lounge"
@@ -3216,6 +3306,9 @@
     "to be announced, oakland theater project at flax art & design, 1501 martin luther king jr way, oakland, ca": {
       "place": "none"
     },
+    "to be announced, san francisco": {
+      "place": "none"
+    },
     "toast novato, 5800 nave drive, novato, ca": {
       "venue": "toast-novato"
     },
@@ -3365,6 +3458,9 @@
     },
     "wheelhouse clay studio, 2201 sutter st, san francisco, ca": {
       "venue": "wheel-house-clay"
+    },
+    "white horse inn, 6551 telegraph ave, oakland, ca": {
+      "venue": "white-horse-inn"
     },
     "wild side west, 424 cortland ave, san francisco, ca": {
       "venue": "wild-side-west"
