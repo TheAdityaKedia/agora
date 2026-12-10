@@ -362,6 +362,44 @@
       "region": "sf",
       "status": "verified"
     },
+    "130-e-12th-st": {
+      "added": "2026-12-10",
+      "address": "130 East 12th Street, Oakland, CA 94606",
+      "evidence": [
+        "map: 130 in Alameda County (building, way/416161543)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.797771,
+      "lng": -122.257644,
+      "name": "130 E 12th St",
+      "osm": "way/416161543",
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
+    "1385-46th-ave": {
+      "added": "2026-12-10",
+      "address": "1385 46th Ave, San Francisco, CA 94122",
+      "evidence": [
+        "map: 1385;1399 in San Francisco County (building, way/611336244)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.760661,
+      "lng": -122.506138,
+      "name": "1385 46th Ave",
+      "osm": "way/611336244",
+      "possible_duplicates": [
+        "1397-46th-ave",
+        "4114-judah-st",
+        "black-bird-bookstore",
+        "pittsburghs-pub"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "1397-46th-ave": {
       "added": "2026-11-25",
       "address": "1397 46th Avenue, San Francisco, CA 94122",
@@ -943,6 +981,28 @@
       "region": "peninsula",
       "status": "verified"
     },
+    "2211-bush-st": {
+      "added": "2026-12-10",
+      "address": "2211 Bush Street, San Francisco, CA 94115",
+      "evidence": [
+        "map: 2211 in San Francisco County (building, way/263268099)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.786738,
+      "lng": -122.433977,
+      "name": "2211 Bush St",
+      "osm": "way/263268099",
+      "possible_duplicates": [
+        "1870-fillmore-st",
+        "harrys-bar",
+        "festa-wine-cocktail-lounge",
+        "boom-boom-room"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "2266-chestnut-st": {
       "added": "2026-11-04",
       "address": "2266 Chestnut St, San Francisco, CA 94123",
@@ -1036,6 +1096,26 @@
       "region": "northbay",
       "status": "auto"
     },
+    "236-2nd-st": {
+      "added": "2026-12-10",
+      "address": "236 2nd Street, Oakland, CA 94607",
+      "evidence": [
+        "map: 236 in Alameda County (building, way/310309363)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.794235,
+      "lng": -122.271084,
+      "name": "236 2nd St",
+      "osm": "way/310309363",
+      "possible_duplicates": [
+        "oakland-united-beerworks",
+        "tesla-supercharger"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "2428-whipple-rd": {
       "added": "2026-10-02",
       "address": "2428 Whipple Road, Hayward, CA 94544",
@@ -1068,6 +1148,28 @@
       "region": "southbay",
       "status": "auto"
     },
+    "2525-3rd-st": {
+      "added": "2026-12-10",
+      "address": "2525 3rd Street, San Francisco, CA 94107",
+      "evidence": [
+        "map: 2525 in San Francisco County (building, way/283523314)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.75755,
+      "lng": -122.388048,
+      "name": "2525 3rd St",
+      "osm": "way/283523314",
+      "possible_duplicates": [
+        "sohn",
+        "610-22nd-st",
+        "volcano-kimchi",
+        "paper-son-coffee-dogpatch"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "26th-ave-cabrillo-st": {
       "added": "2026-10-08",
       "address": "26th Ave & Cabrillo St, San Francisco, CA 94121",
@@ -1096,6 +1198,25 @@
       "osm": "node/9880060255",
       "precision": "building",
       "region": "eastbay",
+      "status": "auto"
+    },
+    "2751-21st-st": {
+      "added": "2026-12-10",
+      "address": "2751 21st St, San Francisco, CA 94110",
+      "evidence": [
+        "map: 2751;2759;2761;2763 in San Francisco County (building, way/259923900)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.757449,
+      "lng": -122.409908,
+      "name": "2751 21st St",
+      "osm": "way/259923900",
+      "possible_duplicates": [
+        "el-chato"
+      ],
+      "precision": "building",
+      "region": "sf",
       "status": "auto"
     },
     "2831-mission-st": {
@@ -1160,6 +1281,31 @@
       "lng": -122.38958,
       "name": "2nd St",
       "precision": "street",
+      "region": "sf",
+      "status": "auto"
+    },
+    "301-8th-st": {
+      "added": "2026-12-10",
+      "address": "301 8th Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: 301 in San Francisco County (building, node/2583157491)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.774809,
+      "lng": -122.409631,
+      "name": "301 8th St",
+      "osm": "node/2583157491",
+      "possible_duplicates": [
+        "f8-nightclub",
+        "cat-club",
+        "1175-folsom-st",
+        "decentered-arts-studio",
+        "arc-gallery-studios",
+        "the-stud",
+        "nosh-box"
+      ],
+      "precision": "building",
       "region": "sf",
       "status": "auto"
     },
@@ -1266,6 +1412,44 @@
       "precision": "building",
       "region": "peninsula",
       "status": "verified"
+    },
+    "3435-cesar-chavez-st": {
+      "added": "2026-12-10",
+      "address": "3435 Cesar Chavez Street, San Francisco, CA 94110",
+      "evidence": [
+        "map: 3435 in San Francisco County (building, node/13714901235)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.747808,
+      "lng": -122.419366,
+      "name": "3435 Cesar Chavez St",
+      "osm": "node/13714901235",
+      "possible_duplicates": [
+        "roccapulco",
+        "mothership",
+        "el-rio",
+        "endgames-improv"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "360-ritch-st": {
+      "added": "2026-12-10",
+      "address": "360 Ritch Street, San Francisco, CA 94017",
+      "evidence": [
+        "map: 360 in San Francisco County (building, way/148325242)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.77883,
+      "lng": -122.39408,
+      "name": "360 Ritch St",
+      "osm": "way/148325242",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "377-geary-st": {
       "added": "2026-10-16",
@@ -1669,6 +1853,26 @@
       "region": "sf",
       "status": "auto"
     },
+    "781-beach-st": {
+      "added": "2026-12-10",
+      "address": "781 Beach Street, San Francisco, CA 94109",
+      "evidence": [
+        "map: 781 in San Francisco County (building, node/5038430321)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.806377,
+      "lng": -122.421787,
+      "name": "781 Beach St",
+      "osm": "node/5038430321",
+      "possible_duplicates": [
+        "ghirardelli-square",
+        "national-maritime-museum"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "826-valencia-st": {
       "added": "2026-11-12",
       "address": "826 Valencia Street, San Francisco, CA 94110",
@@ -1825,6 +2029,28 @@
       "osm": "way/426678884",
       "precision": "building",
       "region": "eastbay",
+      "status": "auto"
+    },
+    "988-oak-st": {
+      "added": "2026-12-10",
+      "address": "988 Oak Street, San Francisco, CA 95115",
+      "evidence": [
+        "map: 988 in San Francisco County (building, node/2819256144)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.773507,
+      "lng": -122.43545,
+      "name": "988 Oak St",
+      "osm": "node/2819256144",
+      "possible_duplicates": [
+        "991-oak-st",
+        "scott-st-page-st",
+        "madrone-art-bar",
+        "club-waziema"
+      ],
+      "precision": "building",
+      "region": "sf",
       "status": "auto"
     },
     "991-oak-st": {
@@ -2911,6 +3137,25 @@
       "region": "sf",
       "status": "auto"
     },
+    "blue-bottle-coffee": {
+      "added": "2026-12-10",
+      "address": "2453 Fillmore St, San Francisco, CA 94115",
+      "evidence": [
+        "map: 2431;2453;2455 in San Francisco County (building, way/262142286)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.792038,
+      "lng": -122.434765,
+      "name": "Blue Bottle Coffee",
+      "osm": "way/262142286",
+      "possible_duplicates": [
+        "calvary-presbyterian"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "bluestream-wines": {
       "added": "2026-11-25",
       "address": "555 Grant Avenue, San Francisco, CA 94108",
@@ -3339,6 +3584,31 @@
         "the-foundry-sf",
         "eagle-tavern",
         "oasis"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "cable-car-turntable-powell-market": {
+      "added": "2026-12-10",
+      "address": "Powell Street, San Francisco, CA 94102",
+      "evidence": [
+        "map: Cable Car Turntable (Powell & Market) in San Francisco County (building, node/8641952045)",
+        "text: San Francisco",
+        "name matches"
+      ],
+      "lat": 37.784711,
+      "lng": -122.407699,
+      "name": "Cable Car Turntable (Powell & Market)",
+      "osm": "node/8641952045",
+      "possible_duplicates": [
+        "833-market-st",
+        "jollibee",
+        "the-felix",
+        "pandora-karaoke-bar",
+        "tiat-place",
+        "feinsteins-at-the-nikko",
+        "saluhall"
       ],
       "precision": "building",
       "region": "sf",
@@ -6668,6 +6938,27 @@
       "region": "eastbay",
       "status": "auto"
     },
+    "koho-creative-hub": {
+      "added": "2026-12-10",
+      "address": "1675 Post St, FL 2, San Francisco, CA 94115",
+      "evidence": [
+        "map: Koho Creative Hub in San Francisco County (building, way/1084548886)",
+        "text: San Francisco",
+        "name matches"
+      ],
+      "lat": 37.785472,
+      "lng": -122.429317,
+      "name": "Koho Creative Hub",
+      "osm": "way/1084548886",
+      "possible_duplicates": [
+        "japanese-cultural-and-community-center-of-northern-california",
+        "1469-webster-st",
+        "festa-wine-cocktail-lounge"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "kqed-commons": {
       "added": "2026-10-02",
       "address": "2601 Mariposa Street, San Francisco, CA 94110",
@@ -6700,6 +6991,26 @@
       "lng": -122.387349,
       "name": "La Pista",
       "osm": "way/255351741",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "la-promenade-cafe": {
+      "added": "2026-12-10",
+      "address": "3643 Balboa Street, San Francisco, CA 94121",
+      "evidence": [
+        "map: La Promenade Cafe in San Francisco County (building, node/2074158507)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.775551,
+      "lng": -122.49816,
+      "name": "La Promenade Cafe",
+      "osm": "node/2074158507",
+      "possible_duplicates": [
+        "balboa-theatre"
+      ],
       "precision": "building",
       "region": "sf",
       "status": "auto"
@@ -7692,6 +8003,23 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "metro-dog": {
+      "added": "2026-12-10",
+      "address": "3117 Pierce Street, Richmond, CA 98404",
+      "evidence": [
+        "map: Metro Dog in Contra Costa County (building, node/6141499416)",
+        "text: Richmond",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.900626,
+      "lng": -122.309721,
+      "name": "Metro Dog",
+      "osm": "node/6141499416",
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "mighty-mighty-studio": {
@@ -9001,6 +9329,25 @@
       "region": "eastbay",
       "status": "verified"
     },
+    "ordinaire": {
+      "added": "2026-12-10",
+      "address": "3354 Grand Avenue, Oakland, CA 94610",
+      "evidence": [
+        "map: Ordinaire Wine Shop & Wine Bar in Alameda County (building, node/4432119635)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.813563,
+      "lng": -122.246435,
+      "name": "Ordinaire",
+      "osm": "node/4432119635",
+      "possible_duplicates": [
+        "alkali-rye"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "oreillys-pub": {
       "added": "2026-10-02",
       "address": "1840 Haight Street, San Francisco, CA 94117",
@@ -9567,6 +9914,29 @@
       "region": "sf",
       "status": "verified"
     },
+    "plock": {
+      "added": "2026-12-10",
+      "address": "3101 Fillmore Street, San Francisco, CA 94123",
+      "evidence": [
+        "map: 3101 in San Francisco County (building, way/85562546)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.79813,
+      "lng": -122.435805,
+      "name": "Plock",
+      "osm": "way/85562546",
+      "possible_duplicates": [
+        "mellow-barbers-cow-hollow",
+        "the-brixton",
+        "telve-cafe",
+        "rick-roxys",
+        "westwood"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "polish-club-of-san-francisco": {
       "added": "2026-10-08",
       "address": "3040 22nd Street, San Francisco, CA 94110",
@@ -9889,6 +10259,27 @@
         "arcana",
         "1018-valencia-st",
         "holey-moley"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "redstone-building": {
+      "added": "2026-12-10",
+      "address": "2940 16th Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: Redstone Building in San Francisco County (building, way/256853335)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.765413,
+      "lng": -122.418355,
+      "name": "Redstone Building",
+      "osm": "way/256853335",
+      "possible_duplicates": [
+        "the-secret-alley",
+        "mission-bowling-club",
+        "lore-speakeasy-and-escape-room"
       ],
       "precision": "building",
       "region": "sf",
@@ -10453,6 +10844,36 @@
       "region": "sf",
       "status": "verified"
     },
+    "scrap-sip": {
+      "added": "2026-12-10",
+      "address": "3292 22nd St, San Francisco, CA 94110",
+      "evidence": [
+        "map: 3282;3286;3290;3292;3296 in San Francisco County (building, way/258975970)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.755477,
+      "lng": -122.420698,
+      "name": "Scrap&Sip",
+      "osm": "way/258975970",
+      "possible_duplicates": [
+        "alamo-drafthouse-cinema",
+        "radio-valencia",
+        "make-out-room",
+        "1018-valencia-st",
+        "grand-coffee-too",
+        "laszlo",
+        "artists-television-access",
+        "arcana",
+        "frenchie-wine-bar",
+        "big-time-vintage",
+        "gray-area",
+        "the-liberties"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "sf-moma": {
       "added": "2026-11-19",
       "address": "151 3rd Street, San Francisco, CA 94103",
@@ -10612,6 +11033,29 @@
       "osm": "way/192565889",
       "precision": "building",
       "region": "southbay",
+      "status": "auto"
+    },
+    "sobo-ramen": {
+      "added": "2026-12-10",
+      "address": "2000 Milvia Street, Berkeley, CA 94704",
+      "evidence": [
+        "map: Sobo Ramen in Alameda County (building, node/12550873893)",
+        "text: Berkeley",
+        "street number matches"
+      ],
+      "lat": 37.871643,
+      "lng": -122.270908,
+      "name": "Sobo Ramen",
+      "osm": "node/12550873893",
+      "possible_duplicates": [
+        "the-uc-theatre",
+        "impossible-stage",
+        "the-back-room",
+        "berkeley-rep",
+        "martin-luther-king-jr-civic-center-park"
+      ],
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "society-of-thumbs": {
@@ -11480,6 +11924,26 @@
       "region": "sf",
       "status": "verified"
     },
+    "tesla-supercharger": {
+      "added": "2026-12-10",
+      "address": "255 2nd Street, Oakland, CA 94607",
+      "evidence": [
+        "map: Tesla Supercharger in Alameda County (building, node/12944743533)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.79415,
+      "lng": -122.27258,
+      "name": "Tesla Supercharger",
+      "osm": "node/12944743533",
+      "possible_duplicates": [
+        "oakland-united-beerworks",
+        "jack-london-market"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "the-alembic": {
       "added": "2026-10-02",
       "address": "2820 Seventh Street, Berkeley, CA 94710",
@@ -11547,6 +12011,26 @@
       ],
       "precision": "building",
       "region": "eastbay",
+      "status": "auto"
+    },
+    "the-bank-at-amador": {
+      "added": "2026-12-10",
+      "address": "550 Montgomery Street, San Francisco, CA 94111",
+      "evidence": [
+        "map: The Shops at 550 in San Francisco County (building, node/3661044804)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.794425,
+      "lng": -122.402942,
+      "name": "The Bank at Amador",
+      "osm": "node/3661044804",
+      "possible_duplicates": [
+        "transamerica-redwood-park",
+        "kearny-st-clay-st"
+      ],
+      "precision": "building",
+      "region": "sf",
       "status": "auto"
     },
     "the-bitter-end": {
@@ -11668,6 +12152,18 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "the-castro": {
+      "added": "2026-12-10",
+      "address": "",
+      "evidence": [
+        "map: Castro District in San Francisco County (city, node/3111994564)",
+        "text: San Francisco"
+      ],
+      "name": "The Castro",
+      "precision": "city",
+      "region": "sf",
+      "status": "auto"
     },
     "the-check-in-lounge": {
       "added": "2026-12-03",
@@ -13419,6 +13915,22 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "white-horse-inn": {
+      "added": "2026-12-10",
+      "address": "6551 Telegraph Avenue, Oakland, CA 94609",
+      "evidence": [
+        "map: 6551 in Alameda County (building, way/416105082)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.8517,
+      "lng": -122.260481,
+      "name": "White Horse Inn",
+      "osm": "way/416105082",
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "wild-side-west": {
