@@ -231,6 +231,22 @@
     "2440 leghorn st, mountain view, ca": {
       "venue": "2440-leghorn-st"
     },
+    "24th st & harrison st, san francisco, ca": {
+      "pending": {
+        "events": 1,
+        "example": {
+          "date": "2026-12-12",
+          "title": "Enoki x Konbini",
+          "url": "https://partiful.com/e/0ekvjNlrzG3gAz3Y7FG2"
+        },
+        "first_seen": "2026-12-10",
+        "last_tried": "2026-12-10",
+        "reason": "map result '24th Street & Harrison Street' doesn't match the name or street number",
+        "sources": [
+          "Partiful"
+        ]
+      }
+    },
     "2525 3rd st, san francisco, ca": {
       "venue": "2525-3rd-st"
     },
@@ -479,6 +495,22 @@
     },
     "55 harrison st, oakland, ca": {
       "venue": "jack-london-market"
+    },
+    "550 laguna st + full studio": {
+      "pending": {
+        "events": 1,
+        "example": {
+          "date": "2027-03-08",
+          "title": "Conscious Connection for builders, leaders, and creatives [public]",
+          "url": "https://luma.com/the-za8b"
+        },
+        "first_seen": "2026-12-10",
+        "last_tried": "2026-12-10",
+        "reason": "no map result in the Bay Area",
+        "sources": [
+          "The Commons (SF)"
+        ]
+      }
     },
     "550 laguna st, san francisco + full studio": {
       "venue": "550-laguna-st"
@@ -1354,6 +1386,10 @@
     },
     "frontier tower @ 16th floor coffee meetup 995 market street, san francisco": {
       "room": "16th Floor Coffee Meetup",
+      "venue": "frontier-tower-berlinhouse"
+    },
+    "frontier tower @ 16th floor teahouse": {
+      "room": "16th Floor Teahouse",
       "venue": "frontier-tower-berlinhouse"
     },
     "frontier tower @ 16th floor teahouse, 995 market street, san francisco": {
@@ -2914,6 +2950,9 @@
     "sunset commons, 1600 irving st, san francisco, ca": {
       "venue": "sunset-commons"
     },
+    "sunset village music hall, 4114 judah st, san francisco, ca": {
+      "venue": "4114-judah-st"
+    },
     "sunshine art house, 4338 california st, san francisco, ca": {
       "venue": "sunshine-art-house"
     },
@@ -3345,6 +3384,9 @@
     "up the creek records, 2042 mount diablo blvd, walnut creek, ca": {
       "venue": "up-the-creek-records"
     },
+    "upcider, 1160 polk st, fl 2, san francisco, ca": {
+      "venue": "upcider"
+    },
     "verdi club, 2424 mariposa st, san francisco, ca": {
       "venue": "verdi-club"
     },
@@ -3385,23 +3427,11 @@
           "url": "https://partiful.com/e/byi8MEc3aigdQfFOZNVb"
         },
         "first_seen": "2026-12-03",
-        "last_tried": "2026-12-03",
+        "last_tried": "2026-12-10",
         "reason": "no map result in the Bay Area",
         "sources": [
           "Partiful"
-        ],
-        "suggestion": {
-          "city": "San Francisco",
-          "kind": "venue",
-          "map": {
-            "label": "Baker Street",
-            "lat": 37.798504,
-            "lng": -122.445962,
-            "osm": "way/1086254990"
-          },
-          "name": "Walter S. Johnson Park",
-          "street_address": "Baker St"
-        }
+        ]
       }
     },
     "war memorial opera house": {
