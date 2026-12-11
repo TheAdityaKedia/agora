@@ -13571,6 +13571,35 @@
       "region": "eastbay",
       "status": "auto"
     },
+    "upcider": {
+      "added": "2026-12-11",
+      "address": "1160 Polk Street, San Francisco, CA 94164",
+      "evidence": [
+        "map: upcider in San Francisco County (building, node/9354806822)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.787671,
+      "lng": -122.419968,
+      "name": "upcider",
+      "osm": "node/9354806822",
+      "possible_duplicates": [
+        "decodance-bar",
+        "lower-polk-cbd",
+        "xex",
+        "mayes-oyster-house",
+        "el-lopo",
+        "meski",
+        "le-mils",
+        "providence",
+        "moth-belly-gallery",
+        "alchemy-springs"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "verdi-club": {
       "added": "2026-10-02",
       "address": "2424 Mariposa Street, San Francisco, CA 94110",
