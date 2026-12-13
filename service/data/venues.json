@@ -2806,6 +2806,26 @@
       "region": "sf",
       "status": "auto"
     },
+    "beach-chalet-brewery-restaurant": {
+      "added": "2026-12-13",
+      "address": "1000 Great Highway, San Francisco, CA 94121",
+      "evidence": [
+        "map: Beach Chalet Brewery & Restaurant in San Francisco County (building, node/417235974)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.769474,
+      "lng": -122.509984,
+      "name": "Beach Chalet Brewery & Restaurant",
+      "osm": "node/417235974",
+      "possible_duplicates": [
+        "ocean-beach-parking-lot"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "beaux": {
       "added": "2026-10-02",
       "address": "2344 Market Street, San Francisco, CA 94114",
@@ -11234,6 +11254,29 @@
       "region": "sf",
       "status": "verified"
     },
+    "spats": {
+      "added": "2026-12-13",
+      "address": "1974 Shattuck Avenue, Berkeley, CA 94704",
+      "evidence": [
+        "map: Spats in Alameda County (building, node/3781573621)",
+        "text: Berkeley",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.872653,
+      "lng": -122.268658,
+      "name": "Spats",
+      "osm": "node/3781573621",
+      "possible_duplicates": [
+        "impossible-stage",
+        "the-uc-theatre",
+        "berkeley-rep",
+        "sobo-ramen"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "specs-bar": {
       "added": "2026-10-02",
       "address": "12 William Saroyan Place, San Francisco, CA 94133",
@@ -12162,6 +12205,30 @@
       ],
       "name": "The Castro",
       "precision": "city",
+      "region": "sf",
+      "status": "auto"
+    },
+    "the-chapel": {
+      "added": "2026-12-13",
+      "address": "777 Valencia Street, San Francisco, CA 94110",
+      "evidence": [
+        "map: The Chapel in San Francisco County (building, way/260188930)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.760488,
+      "lng": -122.421201,
+      "name": "The Chapel",
+      "osm": "way/260188930",
+      "possible_duplicates": [
+        "etcetera-wine-bar",
+        "826-valencia-st",
+        "828-valencia-st",
+        "teeth",
+        "3370-19th-st"
+      ],
+      "precision": "building",
       "region": "sf",
       "status": "auto"
     },
