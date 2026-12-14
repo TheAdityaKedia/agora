@@ -6365,6 +6365,26 @@
       "region": "sf",
       "status": "verified"
     },
+    "hotel-via": {
+      "added": "2026-12-14",
+      "address": "138 King Street, San Francisco, CA 94107",
+      "evidence": [
+        "map: Hotel VIA in San Francisco County (building, way/148547438)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.779342,
+      "lng": -122.39094,
+      "name": "Hotel VIA",
+      "osm": "way/148547438",
+      "possible_duplicates": [
+        "2nd-st"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "impossible-stage": {
       "added": "2026-10-07",
       "address": "2033 University Avenue, Berkeley, CA 94704",
@@ -11788,6 +11808,23 @@
       "precision": "building",
       "region": "eastbay",
       "status": "verified"
+    },
+    "sweetwater-music-hall": {
+      "added": "2026-12-14",
+      "address": "19 Corte Madera Avenue, Mill Valley, CA 94941",
+      "evidence": [
+        "map: Sweetwater Music Hall in Marin County (building, way/629297057)",
+        "text: Mill Valley",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.906995,
+      "lng": -122.548144,
+      "name": "Sweetwater Music Hall",
+      "osm": "way/629297057",
+      "precision": "building",
+      "region": "northbay",
+      "status": "auto"
     },
     "sydney-goldstein-theater": {
       "added": "2026-10-02",
