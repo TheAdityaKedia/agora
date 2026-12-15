@@ -307,6 +307,27 @@
       "region": "sf",
       "status": "auto"
     },
+    "1206-fulton-st": {
+      "added": "2026-12-15",
+      "address": "1206 Fulton Street, San Francisco, CA 95115",
+      "evidence": [
+        "map: 1206 in San Francisco County (building, way/261400937)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.777219,
+      "lng": -122.43715,
+      "name": "1206 Fulton St",
+      "osm": "way/261400937",
+      "possible_duplicates": [
+        "fly-bar-restaurant",
+        "the-independent",
+        "alamo-square"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "123-main-st": {
       "added": "2026-10-03",
       "address": "123 Main Street, San Francisco, CA 94105",
@@ -416,6 +437,29 @@
         "4114-judah-st",
         "black-bird-bookstore",
         "pittsburghs-pub"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "142-10th-st": {
+      "added": "2026-12-15",
+      "address": "142 10th Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: 142 in San Francisco County (building, way/27029264)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.77469,
+      "lng": -122.415326,
+      "name": "142 10th St",
+      "osm": "way/27029264",
+      "possible_duplicates": [
+        "melifolla-studio",
+        "st-josephs-art-society",
+        "1560-mission-st",
+        "gospel-sf",
+        "x"
       ],
       "precision": "building",
       "region": "sf",
@@ -2539,6 +2583,31 @@
       "region": "eastbay",
       "status": "verified"
     },
+    "art-house-sf": {
+      "added": "2026-12-15",
+      "address": "3623 16th Street, San Francisco, CA 94114",
+      "evidence": [
+        "map: Art House SF in San Francisco County (building, node/14314086772)",
+        "text: San Francisco",
+        "name matches"
+      ],
+      "lat": 37.763778,
+      "lng": -122.434001,
+      "name": "Art House SF",
+      "osm": "node/14314086772",
+      "possible_duplicates": [
+        "beaux",
+        "lookout",
+        "the-caf",
+        "the-love-potion-library",
+        "eureka-valley-harvey-milk-memorial-branch-library",
+        "castro-theatre",
+        "hi-tops"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "artists-television-access": {
       "added": "2026-10-05",
       "address": "992 Valencia Street, San Francisco, CA 94110",
@@ -2734,6 +2803,26 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "bar-part-time": {
+      "added": "2026-12-15",
+      "address": "496 14th Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: Bar Part Time in San Francisco County (building, node/9684320117)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.768153,
+      "lng": -122.424176,
+      "name": "Bar Part Time",
+      "osm": "node/9684320117",
+      "possible_duplicates": [
+        "studio-aurora"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "bats-improv": {
       "added": "2026-10-02",
@@ -7861,6 +7950,29 @@
       "region": "sf",
       "status": "verified"
     },
+    "marys-on-haight": {
+      "added": "2026-12-15",
+      "address": "1437 Haight Street, San Francisco, CA 94117, San Francisco, CA, San Francisco, CA",
+      "evidence": [
+        "map: 1437;1439;1441;1443;1445 in San Francisco County (building, way/264356948)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.769987,
+      "lng": -122.44611,
+      "name": "Mary's on Haight",
+      "osm": "way/264356948",
+      "possible_duplicates": [
+        "the-mellow-haight",
+        "magnolia-sf",
+        "the-deluxe",
+        "the-green-heron",
+        "1600-haight-st"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "mayes-oyster-house": {
       "added": "2026-10-02",
       "address": "1233 Polk Street, San Francisco, CA 94164",
@@ -10407,6 +10519,29 @@
       "region": "sf",
       "status": "verified"
     },
+    "richmond-republic-draught-house": {
+      "added": "2026-12-15",
+      "address": "642 Clement Street, San Francisco, CA 94118",
+      "evidence": [
+        "map: Richmond Republic Draught House in San Francisco County (building, node/4814206526)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.783017,
+      "lng": -122.466235,
+      "name": "Richmond Republic Draught House",
+      "osm": "node/4814206526",
+      "possible_duplicates": [
+        "lost-marbles",
+        "the-bitter-end",
+        "richmond-branch-san-francisco-public-library",
+        "neck-of-the-woods"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "rick-roxys": {
       "added": "2026-10-02",
       "address": "2131 Lombard Street, San Francisco, CA 94123",
@@ -11096,6 +11231,22 @@
       ],
       "precision": "building",
       "region": "eastbay",
+      "status": "auto"
+    },
+    "societea-teahouse-eatery": {
+      "added": "2026-12-15",
+      "address": "446 San Mateo Avenue, San Bruno, CA 94066",
+      "evidence": [
+        "map: 446 in San Mateo County (building, way/90526713)",
+        "text: San Bruno",
+        "street number matches"
+      ],
+      "lat": 37.622755,
+      "lng": -122.411138,
+      "name": "Societea Teahouse & Eatery",
+      "osm": "way/90526713",
+      "precision": "building",
+      "region": "peninsula",
       "status": "auto"
     },
     "society-of-thumbs": {
