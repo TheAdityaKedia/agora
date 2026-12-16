@@ -4976,6 +4976,28 @@
       "region": "sf",
       "status": "auto"
     },
+    "embarcadero-plaza": {
+      "added": "2026-12-16",
+      "address": "1 Market Street, San Francisco, CA 94105",
+      "evidence": [
+        "map: Southern Pacific Building in San Francisco County (building, way/132238425)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.79382,
+      "lng": -122.394814,
+      "name": "Embarcadero Plaza",
+      "osm": "way/132238425",
+      "possible_duplicates": [
+        "whack-donuts",
+        "the-commonwealth-club-of-california",
+        "embarcadero",
+        "san-francisco-ferry-building"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "emotion-potion": {
       "added": "2026-11-25",
       "address": "591 Guerrero Street, San Francisco, CA 94143",
@@ -5517,6 +5539,18 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "fort-point-national-historic-site": {
+      "added": "2026-12-16",
+      "address": "",
+      "evidence": [
+        "map: Fort Point National Historic Site in San Francisco County (city, relation/21597568)",
+        "text: San Francisco"
+      ],
+      "name": "Fort Point National Historic Site",
+      "precision": "city",
+      "region": "sf",
+      "status": "auto"
     },
     "fox-oakland-theater": {
       "added": "2026-10-07",
@@ -10168,6 +10202,25 @@
       "region": "sf",
       "status": "verified"
     },
+    "presidio-of-san-francisco": {
+      "added": "2026-12-16",
+      "address": "220 Halleck Street, San Francisco, CA 94129",
+      "evidence": [
+        "map: 220 in San Francisco County (building, way/288363574)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.801879,
+      "lng": -122.455013,
+      "name": "Presidio of San Francisco",
+      "osm": "way/288363574",
+      "possible_duplicates": [
+        "presidio-tunnel-tops"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "presidio-terrace": {
       "added": "2026-10-28",
       "address": "",
@@ -10970,6 +11023,31 @@
       "osm": "node/12116738734",
       "precision": "building",
       "region": "northbay",
+      "status": "auto"
+    },
+    "savoy-tivoli": {
+      "added": "2026-12-16",
+      "address": "1434 Grant Avenue, San Francisco, CA 94113",
+      "evidence": [
+        "map: Savoy Tivoli in San Francisco County (building, node/9536469191)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.800275,
+      "lng": -122.407418,
+      "name": "Savoy Tivoli",
+      "osm": "node/9536469191",
+      "possible_duplicates": [
+        "telegraph-hill-books",
+        "524-union",
+        "columbus-cafe",
+        "tupelo",
+        "belle-cora",
+        "washington-square-park"
+      ],
+      "precision": "building",
+      "region": "sf",
       "status": "auto"
     },
     "scarlett-cocktail-room-and-lounge": {
