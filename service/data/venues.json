@@ -11616,6 +11616,29 @@
       "region": "sf",
       "status": "verified"
     },
+    "st-dominics-catholic-church": {
+      "added": "2026-12-21",
+      "address": "2390 Bush Street, San Francisco, CA 94115",
+      "evidence": [
+        "map: Saint Dominic's Roman Catholic Church in San Francisco County (building, way/32964914)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.787022,
+      "lng": -122.435753,
+      "name": "St. Dominic's Catholic Church",
+      "osm": "way/32964914",
+      "possible_duplicates": [
+        "2211-bush-st",
+        "wheel-house-clay",
+        "1870-fillmore-st",
+        "perine-pl",
+        "harrys-bar"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "st-gregory-of-nyssa-episcopal-church": {
       "added": "2026-10-02",
       "address": "500 De Haro Street, San Francisco, CA 94107",
@@ -12353,6 +12376,25 @@
       "possible_duplicates": [
         "transamerica-redwood-park",
         "kearny-st-clay-st"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "the-barbary-stage": {
+      "added": "2026-12-21",
+      "address": "215 Jackson Street, San Francisco, CA 94111",
+      "evidence": [
+        "map: Gateway Theatre in San Francisco County (building, node/1617289728)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.79677,
+      "lng": -122.400018,
+      "name": "The Barbary Stage",
+      "osm": "node/1617289728",
+      "possible_duplicates": [
+        "punch-line-comedy-club"
       ],
       "precision": "building",
       "region": "sf",
