@@ -1047,6 +1047,29 @@
       "region": "sf",
       "status": "auto"
     },
+    "222-jefferson-st": {
+      "added": "2026-12-22",
+      "address": "222 Jefferson Street, Oakland, CA 94607",
+      "evidence": [
+        "map: 222 in Alameda County (building, way/37721100)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.797593,
+      "lng": -122.279776,
+      "name": "222 Jefferson St",
+      "osm": "way/37721100",
+      "possible_duplicates": [
+        "the-grand-gallery",
+        "studios-11",
+        "215-washington-st",
+        "yoshis-oakland",
+        "201-washington-st"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "2266-chestnut-st": {
       "added": "2026-11-04",
       "address": "2266 Chestnut St, San Francisco, CA 94123",
@@ -2055,6 +2078,22 @@
         "the-cigar-bar-grill",
         "mabuhay-gardens"
       ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "88-chilton-ave": {
+      "added": "2026-12-22",
+      "address": "88 Chilton Avenue, San Francisco, CA 94112",
+      "evidence": [
+        "map: 88 in San Francisco County (building, way/271562058)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.734388,
+      "lng": -122.436782,
+      "name": "88 Chilton Ave",
+      "osm": "way/271562058",
       "precision": "building",
       "region": "sf",
       "status": "auto"
