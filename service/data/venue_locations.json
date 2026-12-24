@@ -475,6 +475,9 @@
     "49a municipal wharf, santa cruz, ca": {
       "place": "outside"
     },
+    "500 club, 500 guerrero st, san francisco, ca": {
+      "venue": "500-club"
+    },
     "504 balboa st, san francisco, ca": {
       "venue": "504-balboa-st"
     },
@@ -517,7 +520,7 @@
           "url": "https://luma.com/the-za8b"
         },
         "first_seen": "2026-12-10",
-        "last_tried": "2026-12-17",
+        "last_tried": "2026-12-24",
         "reason": "no map result in the Bay Area",
         "sources": [
           "The Commons (SF)"
@@ -673,6 +676,9 @@
     "alma community center, 136 w alma ave, san jose, ca": {
       "venue": "alma-community-center"
     },
+    "alta plaza park, steiner st & jackson st, san francisco, ca": {
+      "venue": "alta-plaza-park"
+    },
     "alta vina, 420 3rd st, oakland, ca": {
       "venue": "alta-vina"
     },
@@ -736,12 +742,19 @@
     "august hall, 420 mason street, san francisco, ca": {
       "venue": "august-hall"
     },
+    "bacchus wine bar, 1954 hyde st, san francisco, ca": {
+      "venue": "bacchus-wine-bar"
+    },
     "bach dancing & dynamite society (douglas beach house), 311 mirada rd, half moon bay, ca": {
       "room": "Douglas Beach House",
       "venue": "bach-dancing-dynamite-society"
     },
     "balboa park, san jose ave & ocean ave, san francisco, ca": {
       "venue": "balboa-park"
+    },
+    "balboa st, san francisco, ca": {
+      "place": "region",
+      "region": "sf"
     },
     "balboa theatre, 3630 balboa st, san francisco, ca": {
       "venue": "balboa-theatre"
@@ -844,6 +857,9 @@
     },
     "bluestream wines, 555 grant ave, san francisco, ca": {
       "venue": "bluestream-wines"
+    },
+    "bones bagels, 741 diamond st, san francisco, ca": {
+      "venue": "bones-bagels"
     },
     "book club of california, 47 kearny st, san francisco, ca": {
       "venue": "book-club-of-california"
@@ -1563,6 +1579,10 @@
     "grand coffee \"too\", 2544 mission st, san francisco, ca": {
       "venue": "grand-coffee-too"
     },
+    "grant ave, san francisco, ca": {
+      "place": "region",
+      "region": "sf"
+    },
     "grattan tennis court, 1192 stanyan st, san francisco, ca": {
       "venue": "grattan-tennis-court"
     },
@@ -1818,6 +1838,22 @@
       "place": "region",
       "region": "sf"
     },
+    "lands end trailhead, san francisco, ca": {
+      "pending": {
+        "events": 1,
+        "example": {
+          "date": "2027-03-26",
+          "title": "trails and tables",
+          "url": "https://partiful.com/e/3tuwPT469driXzbvtpMk"
+        },
+        "first_seen": "2026-12-24",
+        "last_tried": "2026-12-24",
+        "reason": "no map result in the Bay Area",
+        "sources": [
+          "Partiful"
+        ]
+      }
+    },
     "laszlo, 2526 mission st, san francisco, ca": {
       "venue": "laszlo"
     },
@@ -2032,6 +2068,9 @@
       "room": "Miner Auditorium",
       "venue": "sfjazz-center"
     },
+    "minnesota street project, 1275 minnesota st, san francisco, ca": {
+      "venue": "minnesota-street-project"
+    },
     "mirage tattoo, 687 mcallister st, san francisco, ca": {
       "venue": "mirage-tattoo"
     },
@@ -2134,6 +2173,9 @@
     },
     "muttville, 750 florida st, san francisco, ca": {
       "venue": "muttville"
+    },
+    "natoma cabana, 90 natoma st, san francisco, ca": {
+      "venue": "natoma-cabana"
     },
     "neck of the woods, 406 clement street, san francisco, 94118, san francisco, ca": {
       "venue": "neck-of-the-woods"
@@ -2425,6 +2467,9 @@
     "paname sf, 523 broadway, san francisco, ca 94133, san francisco, ca, san francisco, ca": {
       "venue": "paname"
     },
+    "paname, 523 broadway, san francisco, ca": {
+      "venue": "paname"
+    },
     "pandora karaoke & bar, 50 mason street, san francisco, 94102, san francisco, ca": {
       "venue": "pandora-karaoke-bar"
     },
@@ -2445,6 +2490,9 @@
     },
     "patriot house pub, 2 embarcadero center, san francisco, 94111, san francisco, ca": {
       "venue": "patriot-house-pub"
+    },
+    "peacekeeper, 925 bush st, san francisco, ca": {
+      "venue": "peacekeeper"
     },
     "pegasus books, 2349 shattuck ave, berkeley, ca": {
       "venue": "pegasus-books"
@@ -2911,6 +2959,9 @@
     "shark boy fish & chips, 1100 n first st, san jose, ca": {
       "venue": "shark-boy-fish-and-chips"
     },
+    "shotski's, 239 kearny st, san francisco, ca": {
+      "venue": "nightingale"
+    },
     "silver cloud restaurant & karaoke bar, 1994 lombard street, san francisco, 94123, san francisco, ca": {
       "venue": "silver-cloud-restaurant-karaoke-bar"
     },
@@ -3151,6 +3202,9 @@
       "place": "region",
       "region": "northbay"
     },
+    "the beer hall, 34 mason st, san francisco, ca": {
+      "venue": "the-beer-hall"
+    },
     "the berkeley alembic (exclusive), 2820 seventh street, berkeley, ca": {
       "room": "Exclusive",
       "venue": "the-alembic"
@@ -3356,6 +3410,9 @@
     },
     "the new parkway theater, 474 24th st, oakland, ca": {
       "venue": "new-parkway-theater"
+    },
+    "the oakland grove, 3630 telegraph ave, oakland, ca": {
+      "venue": "mosswood-chapel"
     },
     "the orbit room, 1900 market street, san francisco, ca": {
       "venue": "the-orbit-room"
