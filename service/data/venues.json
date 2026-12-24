@@ -1790,6 +1790,33 @@
       "region": "eastbay",
       "status": "auto"
     },
+    "500-club": {
+      "added": "2026-12-24",
+      "address": "500 Guerrero Street, San Francisco, CA 94110",
+      "evidence": [
+        "map: 500 Club in San Francisco County (building, way/260322174)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.763021,
+      "lng": -122.424157,
+      "name": "500 Club",
+      "osm": "way/260322174",
+      "possible_duplicates": [
+        "emotion-potion",
+        "elixir",
+        "soundtrack",
+        "blondies",
+        "kilowatt",
+        "roxie-theater",
+        "dalva",
+        "the-drawing-room-annex"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "504-balboa-st": {
       "added": "2026-10-02",
       "address": "504 Balboa Street, San Francisco, CA 94118",
@@ -2386,6 +2413,22 @@
       "region": "eastbay",
       "status": "verified"
     },
+    "alta-plaza-park": {
+      "added": "2026-12-24",
+      "address": "San Francisco, CA",
+      "evidence": [
+        "map: Alta Plaza Park in San Francisco County (building, way/16751737)",
+        "text: San Francisco",
+        "name matches"
+      ],
+      "lat": 37.791181,
+      "lng": -122.437674,
+      "name": "Alta Plaza Park",
+      "osm": "way/16751737",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "alta-vina": {
       "added": "2026-10-28",
       "address": "420 3rd Street, Oakland, CA 94607",
@@ -2767,6 +2810,22 @@
         "starlite-room",
         "feinsteins-at-the-nikko"
       ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "bacchus-wine-bar": {
+      "added": "2026-12-24",
+      "address": "1954 Hyde St, San Francisco, CA 94109",
+      "evidence": [
+        "map: 1954;1958;1960;1964 in San Francisco County (building, way/262690622)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.799043,
+      "lng": -122.418783,
+      "name": "Bacchus Wine Bar",
+      "osm": "way/262690622",
       "precision": "building",
       "region": "sf",
       "status": "auto"
@@ -3318,6 +3377,26 @@
       "osm": "node/13762262896",
       "possible_duplicates": [
         "a-p-giannini-plaza"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "bones-bagels": {
+      "added": "2026-12-24",
+      "address": "741 Diamond Street, San Francisco, CA 94114",
+      "evidence": [
+        "map: Bones Bagels in San Francisco County (building, node/14007724731)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.751373,
+      "lng": -122.436187,
+      "name": "Bones Bagels",
+      "osm": "node/14007724731",
+      "possible_duplicates": [
+        "noe-valley-sally-brunn-branch-library"
       ],
       "precision": "building",
       "region": "sf",
@@ -8302,6 +8381,22 @@
       "region": "northbay",
       "status": "verified"
     },
+    "minnesota-street-project": {
+      "added": "2026-12-24",
+      "address": "1275 Minnesota Street, San Francisco, CA 94107",
+      "evidence": [
+        "map: 1275 in San Francisco County (building, way/274325036)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.754254,
+      "lng": -122.38939,
+      "name": "Minnesota Street Project",
+      "osm": "way/274325036",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "mirage-tattoo": {
       "added": "2026-10-02",
       "address": "687 McAllister Street, San Francisco, CA 94102",
@@ -8757,6 +8852,32 @@
       "lng": -122.423897,
       "name": "National Maritime Museum",
       "osm": "way/32839686",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "natoma-cabana": {
+      "added": "2026-12-24",
+      "address": "90 Natoma Street, San Francisco, CA 94105",
+      "evidence": [
+        "map: Natoma Cabana in San Francisco County (building, node/3642090340)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.787568,
+      "lng": -122.398547,
+      "name": "Natoma Cabana",
+      "osm": "node/3642090340",
+      "possible_duplicates": [
+        "111-minna-gallery",
+        "101-2nd-st",
+        "zo",
+        "southside-spirit-house",
+        "madarae",
+        "temple-nightclub-san-francisco",
+        "salesforce-park"
+      ],
       "precision": "building",
       "region": "sf",
       "status": "auto"
@@ -9990,6 +10111,27 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "peacekeeper": {
+      "added": "2026-12-24",
+      "address": "925 Bush Street, San Francisco, CA 94108",
+      "evidence": [
+        "map: Peacekeeper in San Francisco County (building, way/71515257)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.78951,
+      "lng": -122.412536,
+      "name": "Peacekeeper",
+      "osm": "way/71515257",
+      "possible_duplicates": [
+        "glass-rice",
+        "the-masonic"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "pegasus-books": {
       "added": "2026-10-02",
@@ -12434,6 +12576,37 @@
       "osm": "node/1617289728",
       "possible_duplicates": [
         "punch-line-comedy-club"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "the-beer-hall": {
+      "added": "2026-12-24",
+      "address": "34 Mason St, San Francisco, CA 94102",
+      "evidence": [
+        "map: 34;36;38 in San Francisco County (building, way/35176128)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.783989,
+      "lng": -122.409006,
+      "name": "The Beer Hall",
+      "osm": "way/35176128",
+      "possible_duplicates": [
+        "pandora-karaoke-bar",
+        "jollibee",
+        "the-felix",
+        "saluhall",
+        "cable-car-turntable-powell-market",
+        "144-taylor-st",
+        "the-vita-brevis-club",
+        "warfield-theatre",
+        "feinsteins-at-the-nikko",
+        "frontier-tower-berlinhouse",
+        "833-market-st",
+        "golden-gate-theater",
+        "tiat-place"
       ],
       "precision": "building",
       "region": "sf",
