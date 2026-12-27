@@ -3773,6 +3773,20 @@
       "region": "sf",
       "status": "auto"
     },
+    "bromley-pl": {
+      "added": "2026-12-27",
+      "address": "",
+      "evidence": [
+        "map: Bromley Place in San Francisco County (street, way/8920738)",
+        "text: San Francisco"
+      ],
+      "lat": 37.793181,
+      "lng": -122.432557,
+      "name": "Bromley Pl",
+      "precision": "street",
+      "region": "sf",
+      "status": "auto"
+    },
     "brunos": {
       "added": "2026-12-03",
       "address": "2389 Mission Street, San Francisco, CA 94110",
@@ -6226,6 +6240,37 @@
       "precision": "building",
       "region": "sf",
       "status": "verified"
+    },
+    "groundfloor": {
+      "added": "2026-12-27",
+      "address": "455 Valencia Street, San Francisco, CA 94103",
+      "evidence": [
+        "map: 455 in San Francisco County (building, way/1183851226)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.765604,
+      "lng": -122.421849,
+      "name": "Groundfloor",
+      "osm": "way/1183851226",
+      "possible_duplicates": [
+        "455-valencia-st",
+        "eclectic-box",
+        "mannys",
+        "mother",
+        "dalva",
+        "roxie-theater",
+        "lore-speakeasy-and-escape-room",
+        "muddy-waters-coffee-lounge",
+        "kilowatt",
+        "blondies",
+        "soundtrack",
+        "elixir",
+        "the-drawing-room-annex"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
     },
     "guild": {
       "added": "2026-12-08",
