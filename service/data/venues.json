@@ -4885,6 +4885,29 @@
       "region": "sf",
       "status": "auto"
     },
+    "e14-gallery": {
+      "added": "2026-12-28",
+      "address": "461 9th Street, Oakland, CA 94607",
+      "evidence": [
+        "map: E14 Gallery in Alameda County (building, node/12331993631)",
+        "text: Oakland",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.800951,
+      "lng": -122.273869,
+      "name": "E14 Gallery",
+      "osm": "node/12331993631",
+      "possible_duplicates": [
+        "sweetgreen",
+        "nosso",
+        "chapter-510",
+        "opl-asian-branch"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
     "eagle-tavern": {
       "added": "2026-10-02",
       "address": "398 12th Street, San Francisco, CA 94103",
@@ -7405,6 +7428,22 @@
       "osm": "way/16751838",
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "lake-elizabeth-park": {
+      "added": "2026-12-28",
+      "address": "40000 Paseo Padre Pkwy, Fremont, CA 94538",
+      "evidence": [
+        "map: 40000;40200;40210;40224 in Alameda County (building, way/316768354)",
+        "text: Fremont",
+        "street number matches"
+      ],
+      "lat": 37.548401,
+      "lng": -121.957543,
+      "name": "Lake Elizabeth Park",
+      "osm": "way/316768354",
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "lake-merritt-amphitheater": {
