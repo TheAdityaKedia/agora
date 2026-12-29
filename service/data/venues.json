@@ -1727,6 +1727,35 @@
       "region": "eastbay",
       "status": "auto"
     },
+    "443-broadway": {
+      "added": "2026-12-29",
+      "address": "443 Broadway, San Francisco, CA 94133",
+      "evidence": [
+        "map: 443 in San Francisco County (building, way/598020854)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.79806,
+      "lng": -122.404487,
+      "name": "443 Broadway",
+      "osm": "way/598020854",
+      "possible_duplicates": [
+        "mabuhay-gardens",
+        "keys-jazz-bistro",
+        "paris-75",
+        "paname",
+        "the-cigar-bar-grill",
+        "specs-bar",
+        "847-sansome-st",
+        "kerouac-alley",
+        "city-lights-booksellers",
+        "international-hotel-manilatown-center",
+        "great-star-theater"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "447-minna": {
       "added": "2026-10-02",
       "address": "447 Minna Street, San Francisco, CA 94103",
@@ -4097,6 +4126,23 @@
       "precision": "building",
       "region": "eastbay",
       "status": "verified"
+    },
+    "charlie-may-coffee": {
+      "added": "2026-12-29",
+      "address": "11200 Golf Links Road, Oakland, CA 94605",
+      "evidence": [
+        "map: Charlie May Coffee in Alameda County (building, node/14311559252)",
+        "text: Oakland",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.749795,
+      "lng": -122.12277,
+      "name": "Charlie May Coffee",
+      "osm": "node/14311559252",
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
     },
     "cheaper-than-therapy": {
       "added": "2026-10-02",
