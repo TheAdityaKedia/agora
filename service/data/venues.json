@@ -3920,6 +3920,22 @@
       "region": "sf",
       "status": "auto"
     },
+    "cafe-venetia": {
+      "added": "2026-12-30",
+      "address": "417 University Avenue, Palo Alto, CA 94301",
+      "evidence": [
+        "map: 417 in Santa Clara County (building, way/675214189)",
+        "text: Palo Alto",
+        "street number matches"
+      ],
+      "lat": 37.447401,
+      "lng": -122.160248,
+      "name": "Café Venetia",
+      "osm": "way/675214189",
+      "precision": "building",
+      "region": "southbay",
+      "status": "auto"
+    },
     "cafenated-coffee-co": {
       "added": "2026-11-19",
       "address": "2085 Vine Street, Berkeley, CA 94709",
@@ -4568,6 +4584,23 @@
       "osm": "way/32649967",
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "cupertino-senior-center": {
+      "added": "2026-12-30",
+      "address": "21251 Stevens Creek Boulevard, Cupertino, CA 95014",
+      "evidence": [
+        "map: Cupertino Senior Center in Santa Clara County (building, way/122543344)",
+        "text: Cupertino",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.323287,
+      "lng": -122.045792,
+      "name": "Cupertino Senior Center",
+      "osm": "way/122543344",
+      "precision": "building",
+      "region": "southbay",
       "status": "auto"
     },
     "curran-theatre": {
@@ -7591,6 +7624,23 @@
       "region": "sf",
       "status": "auto"
     },
+    "legion-of-honor": {
+      "added": "2026-12-30",
+      "address": "100 Legion of Honor Drive, San Francisco, CA 94121",
+      "evidence": [
+        "map: Legion of Honor in San Francisco County (building, relation/21115818)",
+        "text: San Francisco",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.784556,
+      "lng": -122.500962,
+      "name": "Legion of Honor",
+      "osm": "relation/21115818",
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "lines-dance-center": {
       "added": "2026-10-02",
       "address": "26 7th Street, San Francisco, CA 94103",
@@ -7691,6 +7741,28 @@
         "mission-hill-saloon",
         "kqed-commons",
         "kindred-studio"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
+    "lobalita": {
+      "added": "2026-12-30",
+      "address": "2231 Chestnut Street, San Francisco, CA 94123",
+      "evidence": [
+        "map: 2231 in San Francisco County (building, way/330960864)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.800044,
+      "lng": -122.440034,
+      "name": "Lobalita",
+      "osm": "way/330960864",
+      "possible_duplicates": [
+        "books-inc-in-the-marina",
+        "2266-chestnut-st",
+        "2300-chestnut-st",
+        "marina-theatre"
       ],
       "precision": "building",
       "region": "sf",
@@ -10344,6 +10416,34 @@
       "region": "northbay",
       "status": "verified"
     },
+    "phonobar": {
+      "added": "2026-12-30",
+      "address": "370 Grove Street, San Francisco, CA 94102",
+      "evidence": [
+        "map: Phonobar & Om Sabor in San Francisco County (building, node/9719718040)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.777986,
+      "lng": -122.42286,
+      "name": "Phonobar",
+      "osm": "node/9719718040",
+      "possible_duplicates": [
+        "424-hayes-st",
+        "anina",
+        "war-memorial-opera-house",
+        "mirage-tattoo",
+        "sydney-goldstein-theater",
+        "sfjazz-center",
+        "louise-m-davies-symphony-hall",
+        "patricias-green-in-hayes-valley",
+        "the-green-room",
+        "war-memorial-veterans-building-herbst-theatre"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "pickleball-city": {
       "added": "2026-10-17",
       "address": "39161 Farwell Drive, Fremont, CA 94538",
@@ -10737,6 +10837,37 @@
       "region": "sf",
       "status": "auto"
     },
+    "punk-majesty": {
+      "added": "2026-12-30",
+      "address": "1124 Sutter Street, San Francisco, CA 94109",
+      "evidence": [
+        "map: 1124 in San Francisco County (building, way/254297763)",
+        "text: San Francisco",
+        "street number matches"
+      ],
+      "lat": 37.787989,
+      "lng": -122.418941,
+      "name": "Punk Majesty",
+      "osm": "way/254297763",
+      "possible_duplicates": [
+        "lower-polk-cbd",
+        "upcider",
+        "decodance-bar",
+        "meski",
+        "xex",
+        "mayes-oyster-house",
+        "alchemy-springs",
+        "el-lopo",
+        "le-mils",
+        "moth-belly-gallery",
+        "providence",
+        "the-regency-ballroom",
+        "propagation"
+      ],
+      "precision": "building",
+      "region": "sf",
+      "status": "auto"
+    },
     "pure-night-club": {
       "added": "2026-11-23",
       "address": "146 South Murphy Avenue, Sunnyvale, CA 94086",
@@ -11082,6 +11213,26 @@
       ],
       "precision": "building",
       "region": "sf",
+      "status": "auto"
+    },
+    "round-table-pizza": {
+      "added": "2026-12-30",
+      "address": "40831 Fremont Boulevard, Fremont, CA 94538",
+      "evidence": [
+        "map: Round Table Pizza in Alameda County (building, node/12726502417)",
+        "text: Fremont",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.534223,
+      "lng": -121.962375,
+      "name": "Round Table Pizza",
+      "osm": "node/12726502417",
+      "possible_duplicates": [
+        "moka-co"
+      ],
+      "precision": "building",
+      "region": "eastbay",
       "status": "auto"
     },
     "roxie-theater": {
