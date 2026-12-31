@@ -13742,6 +13742,45 @@
       "region": "sf",
       "status": "verified"
     },
+    "the-oakland-grove": {
+      "added": "2026-12-31",
+      "address": "499 37th Street, Oakland, CA 94609",
+      "evidence": [
+        "map: 499 in Alameda County (building, way/6403096)",
+        "text: Oakland",
+        "street number matches"
+      ],
+      "lat": 37.825237,
+      "lng": -122.265328,
+      "name": "The Oakland Grove",
+      "osm": "way/6403096",
+      "possible_duplicates": [
+        "mosswood-chapel"
+      ],
+      "precision": "building",
+      "region": "eastbay",
+      "status": "auto"
+    },
+    "the-old-wagon-saloon-grill": {
+      "added": "2026-12-31",
+      "address": "73 North San Pedro Street, San Jose, CA 95110",
+      "evidence": [
+        "map: The Old Wagon Saloon & Grill in Santa Clara County (building, node/4882433705)",
+        "text: San Jose",
+        "name matches",
+        "street number matches"
+      ],
+      "lat": 37.336402,
+      "lng": -121.894048,
+      "name": "The Old Wagon Saloon & Grill",
+      "osm": "node/4882433705",
+      "possible_duplicates": [
+        "el-dorado-building"
+      ],
+      "precision": "building",
+      "region": "southbay",
+      "status": "auto"
+    },
     "the-orbit-room": {
       "added": "2026-10-02",
       "address": "1900 Market Street, San Francisco, CA 94102",
